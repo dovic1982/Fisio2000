@@ -23,7 +23,7 @@
       top: 0;
       height: 100%;
       width: 4px;
-      background-color: var(--accent-color);
+      background-color: var(--accent-strong-color);
       transform: scaleY(0);
       transform-origin: bottom;
       transition: transform 0.4s cubic-bezier(0.65, 0, 0.35, 1);
@@ -38,8 +38,8 @@
       }
 
       .service-icon {
-        background-color: var(--accent-color);
-        color: var(--contrast-color);
+        background-color: var(--accent-strong-color);
+        color: var(--accent-button-text-color);
         transform: rotateY(180deg);
 
         i {

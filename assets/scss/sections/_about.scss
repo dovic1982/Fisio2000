@@ -53,9 +53,9 @@
 
         &:hover,
         &:focus {
-          color: var(--contrast-color);
-          background: var(--accent-color);
-          border-color: var(--accent-color);
+          color: var(--accent-button-text-color);
+          background: var(--accent-strong-color);
+          border-color: var(--accent-strong-color);
           outline: none;
           box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color), transparent 70%);
         }

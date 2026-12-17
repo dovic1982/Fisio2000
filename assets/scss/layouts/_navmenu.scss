@@ -23,7 +23,7 @@
     a:focus {
       color: var(--nav-color);
       padding: 18px 15px;
-      font-size: 15px;
+      font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem);
       font-family: var(--nav-font);
       font-weight: 400;
       display: flex;
@@ -72,7 +72,7 @@
 
         a {
           padding: 10px 20px;
-          font-size: 15px;
+          font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem);
           text-transform: none;
           color: var(--nav-dropdown-color);
 
@@ -119,6 +119,9 @@
     font-size: 28px;
     line-height: 0;
     margin-right: 10px;
+    padding: 12px;
+    border: 0;
+    background: transparent;
     cursor: pointer;
     transition: color 0.3s;
   }
@@ -147,7 +150,7 @@
       color: var(--nav-dropdown-color);
       padding: 10px 20px;
       font-family: var(--nav-font);
-      font-size: 17px;
+      font-size: clamp(1rem, 0.94rem + 0.25vw, 1.0625rem);
       font-weight: 500;
       display: flex;
       align-items: center;
@@ -169,8 +172,8 @@
         background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
 
         &:hover {
-          background-color: var(--accent-color);
-          color: var(--contrast-color);
+          background-color: var(--accent-strong-color);
+          color: var(--accent-button-text-color);
         }
       }
     }
@@ -183,8 +186,8 @@
 
     .active i,
     .active:focus i {
-      background-color: var(--accent-color);
-      color: var(--contrast-color);
+      background-color: var(--accent-strong-color);
+      color: var(--accent-button-text-color);
       transform: rotate(180deg);
     }
 

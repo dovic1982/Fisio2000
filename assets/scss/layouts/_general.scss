@@ -8,6 +8,40 @@ body {
   font-family: var(--default-font);
 }
 
+.skip-link {
+  position: absolute;
+  top: 0.5rem;
+  left: 0.5rem;
+  z-index: 10000;
+  padding: 0.75rem 1rem;
+  color: var(--contrast-color);
+  background: var(--surface-color);
+  border: 2px solid var(--accent-color);
+  border-radius: 0.25rem;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
+p {
+  font-size: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+  line-height: 1.6;
+}
+
+.btn,
+button {
+  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+}
+
+label,
+input,
+select,
+textarea {
+  font-size: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+}
+
 a {
   color: var(--accent-color);
   text-decoration: none;
@@ -19,6 +53,30 @@ a:hover {
   text-decoration: none;
 }
 
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 3px solid var(--accent-color);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  [data-aos] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
 h1,
 h2,
 h3,

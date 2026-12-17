@@ -20,12 +20,24 @@
   const mobileNavToggleBtn = document.querySelector('.mobile-nav-toggle');
 
   function mobileNavToogle() {
-    document.querySelector('body').classList.toggle('mobile-nav-active');
+    const isOpen = document.querySelector('body').classList.toggle('mobile-nav-active');
     mobileNavToggleBtn.classList.toggle('bi-list');
     mobileNavToggleBtn.classList.toggle('bi-x');
+    mobileNavToggleBtn.setAttribute('aria-expanded', String(isOpen));
+    mobileNavToggleBtn.setAttribute('aria-label', isOpen ? 'Chiudi menu' : 'Apri menu');
+    if (isOpen) {
+      document.querySelector('#navmenu-links a')?.focus();
+    }
   }
   if (mobileNavToggleBtn) {
     mobileNavToggleBtn.addEventListener('click', mobileNavToogle);
+
+    document.addEventListener('keydown', (event) => {
+      if (event.key === 'Escape' && document.body.classList.contains('mobile-nav-active')) {
+        mobileNavToogle();
+        mobileNavToggleBtn.focus();
+      }
+    });
   }
 
   /**
@@ -87,7 +99,8 @@
    * Animation on scroll function and init
    */
   function aosInit() {
-    AOS.init({
+    if (!window.AOS) return;
+    window.AOS.init({
       duration: 600,
       easing: 'ease-in-out',
       once: true,
@@ -132,7 +145,9 @@
   /**
    * Initiate Pure Counter
    */
-  new PureCounter();
+  if (window.PureCounter && document.querySelector('.purecounter')) {
+    new window.PureCounter();
+  }
 
   /**
    * Init swiper sliders
@@ -189,9 +204,11 @@
   /**
    * Initiate glightbox
    */
-  const glightbox = GLightbox({
-    selector: '.glightbox'
-  });
+  if (window.GLightbox && document.querySelector('.glightbox')) {
+    window.GLightbox({
+      selector: '.glightbox'
+    });
+  }
 
   /**
    * Correct scrolling position upon page load for URLs containing hash links.
@@ -219,6 +236,7 @@
   function navmenuScrollspy() {
     navmenulinks.forEach(navmenulink => {
       if (!navmenulink.hash) return;
+      if (navmenulink.hash === '#') return;
       let section = document.querySelector(navmenulink.hash);
       if (!section) return;
       let position = window.scrollY + 200;

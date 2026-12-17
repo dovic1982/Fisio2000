@@ -20,7 +20,7 @@
         display: block;
         width: 50px;
         height: 3px;
-        background: var(--accent-color);
+        background: var(--accent-strong-color);
         bottom: 0;
         left: 0;
       }
@@ -110,7 +110,7 @@
       overflow: visible;
 
       .progress-bar {
-        background-color: var(--accent-color);
+        background-color: var(--accent-strong-color);
         position: relative;
         border-radius: 1rem;
         width: 0;

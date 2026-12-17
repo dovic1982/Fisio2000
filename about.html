@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="it">
 
 <head>
   <meta charset="utf-8">
@@ -31,40 +31,23 @@
 
 <body class="about-page">
 
+  <a class="skip-link" href="#main-content">Salta al contenuto</a>
   <header id="header" class="header d-flex align-items-center sticky-top">
     <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
-      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0">
+      <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO 2000 - Home">
         <img src="assets/img/uploads/fisio_2000.png" alt="FISIO2000">
-        <h1 class="sitename"></h1>
       </a>
 
-      <nav id="navmenu" class="navmenu">
-        <ul>
+      <nav id="navmenu" class="navmenu" aria-label="Navigazione principale">
+        <ul id="navmenu-links">
           <li><a href="index.html">Home</a></li>
-          <li><a href="about.html" class="active">Chi sono</a></li>
-          <!-- <li><a href="services.html">Servizi</a></li>-->
+          <li><a href="about.html" class="active" aria-current="page">Chi sono</a></li>
           <li><a href="portfolio.html">Formazione</a></li>
-          <li class="dropdown"><a href="#"><span>Servizi</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-            <ul>
-              <li><a href="#">Dropdown 1</a></li>
-              <li class="dropdown"><a href="#"><span>Deep Dropdown</span> <i class="bi bi-chevron-down toggle-dropdown"></i></a>
-                <ul>
-                  <li><a href="#">Deep Dropdown 1</a></li>
-                  <li><a href="#">Deep Dropdown 2</a></li>
-                  <li><a href="#">Deep Dropdown 3</a></li>
-                  <li><a href="#">Deep Dropdown 4</a></li>
-                  <li><a href="#">Deep Dropdown 5</a></li>
-                </ul>
-              </li>
-              <li><a href="#">Dropdown 2</a></li>
-              <li><a href="#">Dropdown 3</a></li>
-              <li><a href="#">Dropdown 4</a></li>
-            </ul>
-          </li>
+          <li><a href="services.html">Servizi</a></li>
           <li><a href="contact.html">Contatti</a></li>
         </ul>
-        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        <button class="mobile-nav-toggle d-xl-none bi bi-list" type="button" aria-label="Apri menu" aria-controls="navmenu-links" aria-expanded="false"></button>
       </nav>
 
       <a class="btn-getstarted" href="index.html#about">Prenota</a>
@@ -72,7 +55,7 @@
     </div>
   </header>
 
-  <main class="main">
+  <main id="main-content" class="main" tabindex="-1">
 
     <!-- About Section -->
     <section id="about" class="about section">
@@ -478,7 +461,7 @@
   </footer>
 
   <!-- Scroll Top -->
-  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"><i class="bi bi-arrow-up-short"></i></a>
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Torna all'inizio della pagina"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
   <!-- Preloader -->
   <div id="preloader"></div>

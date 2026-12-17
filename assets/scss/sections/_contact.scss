@@ -60,7 +60,11 @@
     }
 
     &:hover .icon-box {
-      background-color: var(--accent-color);
+      background-color: var(--accent-strong-color);
+    }
+
+    &:hover .icon-box i {
+      color: var(--accent-button-text-color);
     }
 
     .content {

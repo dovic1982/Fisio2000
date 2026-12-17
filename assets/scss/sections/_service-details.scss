@@ -112,11 +112,11 @@
       }
 
       &:hover .benefit-icon {
-        background: var(--accent-color);
+        background: var(--accent-strong-color);
         transform: translateY(-2px);
 
         i {
-          color: var(--contrast-color);
+          color: var(--accent-button-text-color);
         }
       }
 
@@ -438,8 +438,8 @@
     }
 
     .btn-consultation {
-      background: var(--accent-color);
-      color: var(--contrast-color);
+      background: var(--accent-strong-color);
+      color: var(--accent-button-text-color);
       border: none;
       padding: 1rem 2rem;
       border-radius: 4px;
@@ -454,7 +454,7 @@
       text-transform: none;
 
       &:hover {
-        background: color-mix(in srgb, var(--accent-color), transparent 10%);
+        background: color-mix(in srgb, var(--accent-strong-color), black 10%);
         transform: translateY(-1px);
       }
 
