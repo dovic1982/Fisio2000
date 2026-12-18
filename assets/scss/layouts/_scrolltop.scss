@@ -13,7 +13,7 @@
   width: 44px;
   height: 44px;
   border-radius: 50px;
-  transition: all 0.4s;
+  transition: all 0.3s ease;
 
   i {
     font-size: 24px;
@@ -24,6 +24,7 @@
   &:hover {
     background-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
     color: var(--accent-button-text-color);
+    transform: translateY(-2px);
   }
 
   &.active {

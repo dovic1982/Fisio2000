@@ -23,7 +23,7 @@
     a:focus {
       color: var(--nav-color);
       padding: 18px 15px;
-      font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem);
+      font-size: clamp(1.0625rem, 1rem + 0.25vw, 1.125rem);
       font-family: var(--nav-font);
       font-weight: 400;
       display: flex;
@@ -48,6 +48,11 @@
     .active,
     .active:focus {
       color: var(--nav-hover-color);
+    }
+
+    li:hover > a,
+    a:focus-visible {
+      transform: translateY(-2px);
     }
 
     .dropdown {
@@ -134,15 +139,22 @@
       display: none;
       list-style: none;
       position: absolute;
-      inset: 60px 20px 20px 20px;
+      inset: 60px 20px auto;
+      height: min(460px, calc(100vh - 80px));
+      height: min(460px, calc(100dvh - 80px));
       padding: 10px 0;
       margin: 0;
       border-radius: 6px;
       background-color: var(--nav-mobile-background-color);
       overflow-y: auto;
+      overflow-x: hidden;
       transition: 0.3s;
       z-index: 9998;
       box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.1);
+    }
+
+    .mobile-menu-social-item {
+      display: none;
     }
 
     a,
@@ -172,7 +184,7 @@
         background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
 
         &:hover {
-          background-color: var(--accent-strong-color);
+          background-color: var(--accent-color);
           color: var(--accent-button-text-color);
         }
       }
@@ -182,6 +194,11 @@
     .active,
     .active:focus {
       color: var(--nav-dropdown-hover-color);
+    }
+
+    a:hover,
+    a:focus-visible {
+      transform: translateX(2px);
     }
 
     .active i,
@@ -221,9 +238,15 @@
     .mobile-nav-toggle {
       color: #fff;
       position: absolute;
-      font-size: 32px;
-      top: 15px;
-      right: 15px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 44px;
+      height: 44px;
+      padding: 0;
+      font-size: 28px;
+      top: 70px;
+      right: 30px;
       margin-right: 0;
       z-index: 9999;
     }
@@ -236,8 +259,62 @@
       transition: 0.3s;
 
       >ul {
+        display: flex;
+        flex-direction: column;
+        padding-top: 56px;
+      }
+
+      .mobile-menu-social-item {
         display: block;
+        margin-top: auto;
+        padding: 1rem 1.25rem 0.75rem;
+        border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+
+        .header-social-links {
+          display: flex;
+          justify-content: center;
+          gap: 1rem;
+
+          a {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 44px;
+            height: 44px;
+            padding: 0;
+            border-radius: 50%;
+            color: var(--nav-dropdown-color);
+            font-size: 1.25rem;
+            transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+
+            &:hover,
+            &:focus-visible {
+              color: var(--accent-color);
+              transform: translateY(-2px);
+            }
+
+            i {
+              display: block;
+              width: auto;
+              height: auto;
+              margin: 0;
+              border-radius: 0;
+              background: transparent;
+              font-size: 1.25rem;
+              line-height: 1;
+              pointer-events: none;
+            }
+          }
+        }
       }
     }
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .navmenu a:hover,
+  .navmenu a:focus-visible,
+  .navmenu li:hover > a {
+    transform: none !important;
   }
 }

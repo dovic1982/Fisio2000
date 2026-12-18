@@ -4,8 +4,8 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Resume - Fisio 2000</title>
-  <meta name="description" content="">
+  <title>Curriculum Vitae | FISIO 2000</title>
+  <meta name="description" content="Curriculum vitae e profilo professionale del fisioterapista Antonello Viceconti di FISIO 2000.">
   <meta name="keywords" content="">
 
   <!-- Favicons -->
@@ -15,14 +15,11 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
-  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
-  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
-  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -36,21 +33,32 @@
     <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO 2000 - Home">
-        <img src="assets/img/uploads/fisio_2000.png" alt="FISIO2000">
+        <img src="assets/img/logo/fisio2000.webp" alt="FISIO 2000" width="162" height="36">
       </a>
 
       <nav id="navmenu" class="navmenu" aria-label="Navigazione principale">
         <ul id="navmenu-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">Chi sono</a></li>
-          <li><a href="portfolio.html">Formazione</a></li>
+          <li><a href="resume.html" class="active" aria-current="page">Formazione</a></li>
           <li><a href="services.html">Servizi</a></li>
           <li><a href="contact.html">Contatti</a></li>
+          <li class="mobile-menu-social-item">
+            <div class="header-social-links" aria-label="Seguici sui social">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            </div>
+          </li>
         </ul>
         <button class="mobile-nav-toggle d-xl-none bi bi-list" type="button" aria-label="Apri menu" aria-controls="navmenu-links" aria-expanded="false"></button>
       </nav>
 
-      <a class="btn-getstarted" href="index.html#about">Prenota</a>
+      <div class="header-social-links desktop-social-links" aria-label="Seguici sui social">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+      </div>
 
     </div>
   </header>
@@ -61,18 +69,18 @@
     <section id="resume" class="resume section">
 
       <!-- Section Title -->
-      <div class="container section-title" data-aos="fade-up">
+      <div class="container section-title">
         <h2>Resume</h2>
         <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam</p>
       </div><!-- End Section Title -->
 
-      <div class="container" data-aos="fade-up" data-aos-delay="100">
+      <div class="container">
 
         <div class="row">
           <div class="col-lg-6">
 
             <!-- Education Section -->
-            <div class="resume-item" data-aos="fade-up">
+            <div class="resume-item">
               <h3 class="resume-title">Education</h3>
 
               <div class="resume-content">
@@ -93,35 +101,35 @@
             </div><!-- End Education Section -->
 
             <!-- Professional Skills Section -->
-            <div class="resume-item skills-animation" data-aos="fade-up">
+            <div class="resume-item">
               <h3 class="resume-title">Professional Skills</h3>
 
               <div class="resume-content">
                 <div class="skill-item">
                   <h4>Frontend Development</h4>
                   <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100"></div>
+                    <div class="progress-bar" role="progressbar" aria-label="Frontend Development" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" style="width: 95%"></div>
                   </div>
                 </div>
 
                 <div class="skill-item">
                   <h4>Backend Development</h4>
                   <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
+                    <div class="progress-bar" role="progressbar" aria-label="Backend Development" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 85%"></div>
                   </div>
                 </div>
 
                 <div class="skill-item">
                   <h4>UI/UX Design</h4>
                   <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
+                    <div class="progress-bar" role="progressbar" aria-label="UI/UX Design" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
                   </div>
                 </div>
 
                 <div class="skill-item">
                   <h4>Project Management</h4>
                   <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
+                    <div class="progress-bar" role="progressbar" aria-label="Project Management" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%"></div>
                   </div>
                 </div>
               </div>
@@ -130,7 +138,7 @@
 
           <div class="col-lg-6">
             <!-- Experience Section -->
-            <div class="resume-item" data-aos="fade-up" data-aos-delay="100">
+            <div class="resume-item">
               <h3 class="resume-title">Professional Experience</h3>
 
               <div class="resume-content">
@@ -193,23 +201,8 @@
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Torna all'inizio della pagina"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
-  <!-- Vendor JS Files -->
-  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/vendor/php-email-form/validate.js"></script>
-  <script src="assets/vendor/aos/aos.js"></script>
-  <script src="assets/vendor/typed.js/typed.umd.js"></script>
-  <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
-  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
-  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
-  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
-  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
-
   <!-- Main JS File -->
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/main.js" defer></script>
 
 </body>
 

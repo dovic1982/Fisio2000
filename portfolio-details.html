@@ -15,7 +15,7 @@
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
   <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
@@ -36,21 +36,32 @@
     <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO 2000 - Home">
-        <img src="assets/img/uploads/fisio_2000.png" alt="FISIO2000">
+        <img src="assets/img/logo/fisio2000.webp" alt="FISIO2000">
       </a>
 
       <nav id="navmenu" class="navmenu" aria-label="Navigazione principale">
         <ul id="navmenu-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">Chi sono</a></li>
-          <li><a href="portfolio.html">Formazione</a></li>
+          <li><a href="resume.html">Formazione</a></li>
           <li><a href="services.html">Servizi</a></li>
           <li><a href="contact.html">Contatti</a></li>
+          <li class="mobile-menu-social-item">
+            <div class="header-social-links" aria-label="Seguici sui social">
+              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+            </div>
+          </li>
         </ul>
         <button class="mobile-nav-toggle d-xl-none bi bi-list" type="button" aria-label="Apri menu" aria-controls="navmenu-links" aria-expanded="false"></button>
       </nav>
 
-      <a class="btn-getstarted" href="index.html#about">Prenota</a>
+      <div class="header-social-links desktop-social-links" aria-label="Seguici sui social">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+      </div>
 
     </div>
   </header>

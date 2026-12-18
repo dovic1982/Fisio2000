@@ -23,7 +23,8 @@
       color: var(--accent-color);
 
       &:hover {
-        background-color: color-mix(in srgb, var(--accent-color), transparent 80%);
+        background-color: var(--accent-color);
+        color: var(--accent-button-text-color);
       }
 
       &.filter-active {
@@ -94,7 +95,7 @@
 
           &:hover {
             background-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
-            transform: translateY(-5px);
+            transform: translateY(-2px);
           }
         }
       }
@@ -144,8 +145,7 @@
     &:hover {
       background-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
       border-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
-      transform: translateY(-3px);
-      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      transform: translateY(-2px);
     }
   }
 }

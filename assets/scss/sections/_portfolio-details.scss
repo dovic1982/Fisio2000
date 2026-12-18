@@ -42,7 +42,8 @@
           }
 
           &:hover {
-            background-color: var(--accent-strong-color);
+            background-color: var(--accent-color);
+            color: var(--accent-button-text-color);
 
             &:after {
               color: var(--accent-button-text-color);
@@ -85,7 +86,8 @@
         transition: all 0.3s ease;
 
         &:hover {
-          background-color: color-mix(in srgb, var(--heading-color), transparent 70%);
+          background-color: var(--accent-color);
+          color: var(--accent-button-text-color);
           transform: translateY(-2px);
         }
       }
@@ -281,32 +283,29 @@
 
         &:hover {
           background-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
-          transform: translateY(-3px);
-          box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+          transform: translateY(-2px);
         }
       }
 
       .btn-next-project {
         padding: 12px 28px;
-        background-color: color-mix(in srgb, var(--heading-color), transparent 90%);
-        color: var(--heading-color);
+        background-color: #1F3438;
+        color: var(--accent-color);
         border-radius: 30px;
         font-weight: 500;
         transition: all 0.3s ease;
         display: flex;
         align-items: center;
         gap: 8px;
+        border: 0;
 
         i {
           transition: transform 0.3s ease;
         }
 
         &:hover {
-          background-color: color-mix(in srgb, var(--heading-color), transparent 80%);
-
-          i {
-            transform: translateX(3px);
-          }
+          background-color: color-mix(in srgb, #1F3438, black 10%);
+          transform: translateY(-2px);
         }
       }
     }

@@ -3,6 +3,12 @@
 # Resume Section
 --------------------------------------------------------------*/
 .resume {
+  .section-title p {
+    padding-inline: 0.35rem;
+    text-align: justify;
+    hyphens: auto;
+  }
+
   .resume-item {
     margin-bottom: 3rem;
 
@@ -29,6 +35,19 @@
     .resume-content {
       padding-left: 1.25rem;
       border-left: 2px solid color-mix(in srgb, var(--accent-color), transparent 85%);
+
+      p,
+      li,
+      h4,
+      h5 {
+        padding-inline: 0.35rem;
+      }
+
+      p,
+      li {
+        text-align: justify;
+        hyphens: auto;
+      }
     }
 
     article {
@@ -113,7 +132,6 @@
         background-color: var(--accent-strong-color);
         position: relative;
         border-radius: 1rem;
-        width: 0;
         transition: width 1s ease;
 
         &::after {
@@ -136,12 +154,25 @@
   }
 
   @media (max-width: 767.98px) {
+    .section-title p,
+    .resume-content p,
+    .resume-content li,
+    .resume-content h4,
+    .resume-content h5 {
+      padding-inline: 0.5rem;
+    }
+
     .resume-content {
       padding-left: 1rem !important;
     }
 
-    article::before {
-      left: -2rem !important;
+    .resume-content > .education-item {
+      width: 100%;
+      margin-inline: 0;
+    }
+
+    .resume-content > article::before {
+      left: -1.5rem;
     }
   }
 }

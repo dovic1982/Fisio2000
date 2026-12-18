@@ -112,7 +112,7 @@
       }
 
       &:hover .benefit-icon {
-        background: var(--accent-strong-color);
+        background: var(--accent-color);
         transform: translateY(-2px);
 
         i {
@@ -235,7 +235,7 @@
     transition: all 0.3s ease;
 
     &:hover {
-      border-color: color-mix(in srgb, var(--accent-color), transparent 80%);
+      border-color: var(--accent-color);
     }
   }
 
@@ -455,7 +455,8 @@
 
       &:hover {
         background: color-mix(in srgb, var(--accent-strong-color), black 10%);
-        transform: translateY(-1px);
+        color: var(--accent-button-text-color);
+        transform: translateY(-2px);
       }
 
       i {

@@ -35,7 +35,7 @@
 
   .info-item {
     display: flex;
-    gap: 1.5rem;
+    gap: clamp(0.75rem, 3vw, 1.5rem);
     margin-bottom: 2rem;
 
     &:last-child {
@@ -60,7 +60,7 @@
     }
 
     &:hover .icon-box {
-      background-color: var(--accent-strong-color);
+      background-color: var(--accent-color);
     }
 
     &:hover .icon-box i {
@@ -68,21 +68,37 @@
     }
 
     .content {
+      flex: 1 1 0;
+      min-width: 0;
+
       h4 {
         color: var(--contrast-color);
-        font-size: 1.25rem;
+        font-size: clamp(1rem, 0.95rem + 0.5vw, 1.25rem);
         margin-bottom: 0.5rem;
         font-weight: 700;
       }
 
       p {
         margin-bottom: 0.25rem;
-        font-size: 0.95rem;
+        font-size: clamp(0.875rem, 0.82rem + 0.25vw, 0.95rem);
+        overflow-wrap: anywhere;
 
         &:last-child {
           margin-bottom: 0;
         }
       }
+    }
+  }
+
+  @media (max-width: 380px) {
+    .info-box,
+    .contact-form {
+      padding: 1rem;
+    }
+
+    .info-item .icon-box {
+      width: 2.75rem;
+      height: 2.75rem;
     }
   }
 
@@ -144,7 +160,10 @@
       }
 
       &:hover {
-        background-color: color-mix(in srgb, var(--surface-color), transparent 70%);
+        background-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
+        color: var(--accent-button-text-color);
+        font-weight: 500;
+        transform: translateY(-2px);
       }
     }
   }
