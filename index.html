@@ -10,6 +10,132 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://www.fisio2000.it/">
 
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "MedicalClinic",
+        "@id": "https://www.fisio2000.it/#clinic",
+        "name": "FISIO2000",
+        "url": "https://www.fisio2000.it/",
+        "telephone": "+393467643906",
+        "email": "info@fisio2000.it",
+        "priceRange": "€€",
+        "medicalSpecialty": "https://schema.org/Physiotherapy",
+        "founder": {
+          "@id": "https://www.fisio2000.it/#antonello-viceconti"
+        },
+        "sameAs": [
+          "https://x.com/Anto_Viceconti",
+          "https://www.linkedin.com/in/antonello-viceconti-35b17452/",
+          "https://www.facebook.com/dott.viceconti",
+          "https://www.instagram.com/dott.viceconti/"
+        ],
+        "department": [
+          { "@id": "https://www.fisio2000.it/#clinic-genova" },
+          { "@id": "https://www.fisio2000.it/#clinic-savona" }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.fisio2000.it/#antonello-viceconti",
+        "name": "Antonello Viceconti",
+        "jobTitle": "Fisioterapista",
+        "worksFor": { "@id": "https://www.fisio2000.it/#clinic" }
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": "https://www.fisio2000.it/#clinic-genova",
+        "name": "FISIO2000 Genova",
+        "url": "https://www.fisio2000.it/",
+        "telephone": "+393467643906",
+        "email": "info@fisio2000.it",
+        "parentOrganization": { "@id": "https://www.fisio2000.it/#clinic" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Trebisonda, 2/A",
+          "addressLocality": "Genova",
+          "addressRegion": "GE",
+          "postalCode": "16129",
+          "addressCountry": "IT"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.40096607813994,
+          "longitude": 8.954430314795774
+        },
+        "availableService": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "Riabilitazione sportiva"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Terapia manuale"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Trattamento disturbi cranio-cervicali"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Gestione del dolore persistente"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Trattamento delle cefalee cervicali"
+          }
+        ]
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": "https://www.fisio2000.it/#clinic-savona",
+        "name": "FISIO2000 Savona",
+        "url": "https://www.fisio2000.it/",
+        "telephone": "+393467643906",
+        "email": "info@fisio2000.it",
+        "parentOrganization": { "@id": "https://www.fisio2000.it/#clinic" },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via San Giovanni Bosco 3",
+          "addressLocality": "Savona",
+          "addressRegion": "SV",
+          "postalCode": "17100",
+          "addressCountry": "IT"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.3110003581204,
+          "longitude": 8.4769025
+        },
+        "availableService": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "Riabilitazione sportiva"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Terapia manuale"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Trattamento disturbi cranio-cervicali"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Gestione del dolore persistente"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Trattamento delle cefalee cervicali"
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="it_IT">
@@ -23,6 +149,12 @@
   <meta property="og:image:width" content="512">
   <meta property="og:image:height" content="256">
   <meta property="og:image:alt" content="FISIO2000">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dott. Antonello Viceconti | FISIO2000">
+  <meta name="twitter:description" content="Dott. Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico a Genova, Savona e Cogoleto. Riabilitazione muscoloscheletrica e sportiva.">
+  <meta name="twitter:image" content="https://www.fisio2000.it/assets/img/favicon/fisio2000-favicon.webp">
 
   <!-- Favicons -->
   <link href="assets/img/favicon/fisio2000-favicon.webp" rel="icon" type="image/webp">
@@ -61,9 +193,10 @@
           <li><a href="contact.html">Contatti</a></li>
           <li class="mobile-menu-social-item">
             <div class="header-social-links" aria-label="Seguici sui social">
-              <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
-              <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
-              <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+              <a href="https://www.facebook.com/dott.viceconti" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+              <a href="https://www.instagram.com/dott.viceconti/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+              <a href="https://x.com/Anto_Viceconti" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+              <a href="https://www.linkedin.com/in/antonello-viceconti-35b17452/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
             </div>
           </li>
         </ul>
@@ -71,9 +204,10 @@
       </nav>
 
       <div class="header-social-links desktop-social-links" aria-label="Seguici sui social">
-        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
-        <a href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
-        <a href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
+        <a href="https://www.facebook.com/dott.viceconti" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
+        <a href="https://www.instagram.com/dott.viceconti/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
+        <a href="https://x.com/Anto_Viceconti" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
+        <a href="https://www.linkedin.com/in/antonello-viceconti-35b17452/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="bi bi-linkedin" aria-hidden="true"></i></a>
       </div>
 
     </div>
@@ -92,7 +226,7 @@
               <div data-aos="fade-up" data-aos-delay="400">
                 <p>
                   Specialista in riabilitazione dei disturbi muscoloscheletrici
-                  del rachide e degli infortuni traumatici e da sovrauso nello sport.
+                  del rachide e in riabilitazione post infortuni traumatici e da sovrauso nello sport.
                 </p>
               </div>
               <p class="hero-locations-label" data-aos="fade-up" data-aos-delay="450">
@@ -132,6 +266,29 @@
   <footer id="footer" class="footer">
 
     <div class="container">
+      <div class="footer-nap">
+        <div class="footer-nap-grid">
+          <div class="footer-nap-professional">
+            <strong>Dott. Antonello Viceconti</strong>
+            <p>
+              Iscrizione Albo n.32<br>
+              Ordine Regionale Liguria<br>
+              +39 346 764 3906<br>
+              P.IVA 02369740069
+            </p>
+          </div>
+          <address class="footer-nap-location">
+            <strong>Genova</strong><br>
+            Via Trebisonda, 2/A<br>
+            16129 Genova GE
+          </address>
+          <address class="footer-nap-location">
+            <strong>Savona</strong><br>
+            Via San Giovanni Bosco 3<br>
+            17100 Savona SV
+          </address>
+        </div>
+      </div>
       <div class="copyright text-center ">
         <p>© <strong class="px-1 sitename">FISIO2000</strong> - Tutti i diritti riservati</p>
       </div>
