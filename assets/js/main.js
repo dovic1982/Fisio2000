@@ -1,6 +1,15 @@
 (function() {
   "use strict";
 
+  if ('scrollRestoration' in history) {
+    history.scrollRestoration = 'manual';
+  }
+
+  window.addEventListener('load', () => {
+    window.scrollTo(0, 0);
+    requestAnimationFrame(() => window.scrollTo(0, 0));
+  });
+
   /**
    * Apply .scrolled class to the body as the page is scrolled down
    */
