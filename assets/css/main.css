@@ -1012,7 +1012,7 @@ section,
 }
 
 .section-title h2 {
-  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
   font-weight: 400;
   line-height: 1.2;
   color: var(--heading-color);
@@ -1020,14 +1020,15 @@ section,
   letter-spacing: -1px;
 }
 
+body:not(.about-page):not(.resume-page) .section-title h2 {
+  padding-top: 2.5rem;
+}
+
 @media (min-width: 1200px) {
-  .section-title {
+  body:not(.about-page):not(.resume-page) .section-title h2 {
     padding-top: 3rem;
   }
 
-  .section-title h2 {
-    font-size: clamp(1.75rem, 3vw, 2.75rem);
-  }
 }
 
 .section-title p {
@@ -1770,6 +1771,7 @@ section,
   display: flex;
   align-items: center;
   justify-content: flex-end;
+  gap: 1.5rem;
   min-height: 58px;
   padding: 18px 0;
 }
