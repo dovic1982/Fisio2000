@@ -7,10 +7,12 @@
   <title>Curriculum Vitae | FISIO2000</title>
   <meta name="description" content="Curriculum vitae e profilo professionale del fisioterapista Antonello Viceconti di FISIO2000.">
   <meta name="keywords" content="">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.fisio2000.it/resume.html">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/favicon/fisio2000-favicon.webp" rel="icon" type="image/webp">
+  <link href="assets/img/apple-touch-icon/apple-touch-icon.webp" rel="apple-touch-icon" type="image/webp">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -20,6 +22,7 @@
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -33,14 +36,16 @@
     <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO2000 - Home">
-        <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000">
+        <div class="logo-lockup">
+          <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000">
+        </div>
       </a>
 
       <nav id="navmenu" class="navmenu" aria-label="Navigazione principale">
         <ul id="navmenu-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html">Chi sono</a></li>
-          <li><a href="resume.html" class="active" aria-current="page">Formazione</a></li>
+          <li><a href="resume.html" class="active" aria-current="page">Percorso</a></li>
           <li><a href="services.html">Servizi</a></li>
           <li><a href="contact.html">Contatti</a></li>
           <li class="mobile-menu-social-item">
@@ -71,113 +76,132 @@
     <section id="resume" class="resume section">
 
       <!-- Section Title -->
-      <div class="container section-title">
-        <h2>Resume</h2>
-        <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit. Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium totam rem aperiam</p>
+      <div class="container section-title" data-aos="fade-up">
+        <h2 class="visually-hidden">Percorso</h2>
+        <div class="cv-download text-center">
+          <a href="assets/pdf/cv/CV_viceconti_antonello.pdf" class="link-underline" download>
+            Download CV <i class="bi bi-download" aria-hidden="true"></i>
+          </a>
+        </div>
       </div><!-- End Section Title -->
 
-      <div class="container">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
 
         <div class="row">
           <div class="col-lg-6">
 
             <!-- Education Section -->
-            <div class="resume-item">
-              <h3 class="resume-title">Education</h3>
+            <div class="resume-item" data-aos="fade-right" data-aos-delay="150">
+              <h3 class="resume-title">Formazione</h3>
 
               <div class="resume-content">
                 <article class="education-item">
-                  <h4>Master of Computer Science</h4>
-                  <h5>2019 - 2021</h5>
-                  <p class="institution"><em>Stanford University, California</em></p>
-                  <p>Qui deserunt veniam. Et sed aliquam labore tempore sed quisquam iusto autem sit. Ea vero voluptatum qui ut dignissimos deleniti nerada porti sand markend</p>
+                  <h4>Master di I livello in Exercise Physiology and Endurance Performance</h4>
+                  <h5>In corso</h5>
+                  <p class="institution"><em>Università degli Studi di Pavia</em></p>
                 </article>
 
                 <article class="education-item">
-                  <h4>Bachelor of Computer Science</h4>
-                  <h5>2015 - 2019</h5>
-                  <p class="institution"><em>Massachusetts Institute of Technology</em></p>
-                  <p>Quia nobis sequi est occaecati aut. Repudiandae et iusto quae reiciendis et quis delectus nihil temporibus sapiente</p>
+                  <h4>Dottorato di Ricerca in Neuroscienze – Curriculum di Scienze delle Attività Motorie e Sportive</h4>
+                  <h5>26 Maggio 2020</h5>
+                  <p class="institution"><em>Università degli Studi di Genova</em></p>
+                  <p>Tesi: Body Perception Dysfunctions in Musculoskeletal Disorders and Rheumatic Diseases.</p>
+                  <p>Temi principali: dolore cronico, percezione corporea, neuropatie delle piccole fibre, fibromialgia.</p>
+                </article>
+
+                <article class="education-item">
+                  <h4>Laurea Magistrale in Scienze delle Professioni Riabilitative (110/110 con lode)</h4>
+                  <h5>23 Marzo 2016</h5>
+                  <p class="institution"><em>Università degli Studi di Genova</em></p>
+                  <p>Tesi: Differenze nella performance motoria del morso misurata con celle di carico in pazienti con emicrania e soggetti sani. Studio pilota.</p>
+                  <p>Temi principali: celle di carico, mal di testa, cefalea, articolazione temporo-mandibolare, muscoli masticatori, morso, controllo motorio.</p>
+                </article>
+
+                <article class="education-item">
+                  <h4>Borsa Erasmus Placement</h4>
+                  <h5>1 Ottobre 2014</h5>
+                  <p class="institution"><em>Georg-August Universität, Göttingen (Germania)</em></p>
+                  <p>Università degli Studi di Genova – accordo di collaborazione bilaterale Germania-Italia.</p>
+                  <p>Neurorehabilitation Engineering Department, University Medical Center Göttingen.</p>
+                  <p>Supervisori: Prof. Dr. Dario Farina e Prof.ssa Dr. Deborah Falla, Pt, PhD.</p>
+                  <p>Settore: ricerca scientifica.</p>
+                  <p>Attività: tecniche sperimentali per la valutazione dell'attività mioelettrica di superficie e collaborazione allo sviluppo di una guida operativa per un dispositivo portatile di biofeedback EMG di superficie.</p>
+                </article>
+
+                <article class="education-item">
+                  <h4>Master Universitario in Riabilitazione dei Disordini Muscoloscheletrici (110/110 e lode)</h4>
+                  <h5>4 Ottobre 2014</h5>
+                  <p class="institution"><em>Università degli Studi di Genova - Campus Universitario di Savona, in collaborazione con la Vrije Universiteit di Brussel (Belgio)</em></p>
+                  <p>Percorso formativo aderente agli standard dell'International Federation of Orthopaedic Manipulative Physiotherapists (105/110).</p>
+                  <p>Tesi: Riabilitazione Vestibolare delle Vertigini Parossistiche Posizionali Benigne: Revisione Sistematica della Letteratura.</p>
+                  <p>Temi principali: vertigini, disequilibrio, riabilitazione vestibolare, vertigini posizionali.</p>
+                </article>
+
+                <article class="education-item">
+                  <h4>Laurea Triennale in Fisioterapia (110/110 con lode)</h4>
+                  <h5>11 Novembre 2010</h5>
+                  <p class="institution"><em>Università degli Studi di Genova</em></p>
+                  <p>Tesi: Dolore Cervicale e Alterazione del Controllo Posturale: revisione della letteratura.</p>
+                  <p>Temi principali: terapia manuale, vertigine cervicale, instabilità posturale.</p>
                 </article>
               </div>
             </div><!-- End Education Section -->
 
-            <!-- Professional Skills Section -->
-            <div class="resume-item">
-              <h3 class="resume-title">Professional Skills</h3>
-
-              <div class="resume-content">
-                <div class="skill-item">
-                  <h4>Frontend Development</h4>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-label="Frontend Development" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" style="width: 95%"></div>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <h4>Backend Development</h4>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-label="Backend Development" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" style="width: 85%"></div>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <h4>UI/UX Design</h4>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-label="UI/UX Design" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" style="width: 90%"></div>
-                  </div>
-                </div>
-
-                <div class="skill-item">
-                  <h4>Project Management</h4>
-                  <div class="progress">
-                    <div class="progress-bar" role="progressbar" aria-label="Project Management" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" style="width: 80%"></div>
-                  </div>
-                </div>
-              </div>
-            </div><!-- End Professional Skills Section -->
           </div>
 
-          <div class="col-lg-6">
+          <div class="col-lg-6 experience-column">
             <!-- Experience Section -->
-            <div class="resume-item">
-              <h3 class="resume-title">Professional Experience</h3>
+            <div class="resume-item" data-aos="fade-left" data-aos-delay="200">
+              <h3 class="resume-title">Esperienza Professionale</h3>
 
               <div class="resume-content">
                 <article class="experience-item">
-                  <h4>Senior Software Engineer</h4>
-                  <h5>2021 - Present</h5>
-                  <p class="company"><em>Google, Mountain View, CA</em></p>
-                  <ul>
-                    <li>Lead in the development, implementation, and optimization of web applications using modern technologies</li>
-                    <li>Delegate tasks to the 7 members of the development team and provide counsel on all aspects of the project</li>
-                    <li>Supervise the assessment of all web applications, mobile apps, and software platforms for quality and efficiency</li>
-                    <li>Oversee the efficient use of production project budgets ranging from $2,000 - $25,000</li>
-                  </ul>
+                  <h4>Docente a contratto - Master in Riabilitazione dei Disturbi Muscoloscheletrici</h4>
+                  <h5>1 Gennaio 2021 - in corso</h5>
+                  <p class="company"><em>Università degli Studi di Genova - Campus Universitario di Savona</em></p>
+                  <p>Responsabile del gruppo didattico per il distretto Rachide Cervicale Superiore.</p>
+                  <p>Settore: didattica, tutoraggio formativo, valutazione della formazione.</p>
+                  <p>Attività principali: lezioni frontali in aula sulla teoria e pratica della riabilitazione dei disturbi muscoloscheletrici, in particolare riguardo il ragionamento clinico e l'approccio terapeutico alle cefalee, alle sindromi vertiginose e alle disfunzioni delle arterie cervicali. Coordinatore e supervisore delle attività didattiche. Tutor clinico e supervisore di tesi. Esaminatore formativo.</p>
+                  <p>Riferimenti contrattuali: contratti per lo svolgimento di attività di docenza per l'insegnamento di Teoria, metodologia e pratica clinica della terapia manuale – Rachide cervicale inferiore e superiore (Prot. 6651 del 14/12/2022, n° 60 ore; Prot. 179 del 18/01/2021, n° 57 ore; Prot. 5853 del 29/12/2021, n° 62 ore). Contratti per l'insegnamento di Teoria, metodologia e pratica clinica della terapia manuale – Periodo clinico I (Prot. 0000911 del 09/01/2024, n° 34 ore; Prot. 6084 del 08/11/2022, n° 34 ore; Prot. 5631 del 20/12/2021, n° 34 ore; Prot. 3037 del 29/07/2021, n° 34 ore).</p>
                 </article>
 
                 <article class="experience-item">
-                  <h4>Software Engineer</h4>
-                  <h5>2019 - 2021</h5>
-                  <p class="company"><em>Microsoft, Redmond, WA</em></p>
-                  <ul>
-                    <li>Developed numerous marketing programs (logos, brochures, infographics, presentations, and advertisements)</li>
-                    <li>Managed up to 5 projects or tasks at a given time while under pressure</li>
-                    <li>Recommended and consulted with clients on the most appropriate software platforms</li>
-                    <li>Created 4+ design presentations and proposals a month for clients and account managers</li>
-                  </ul>
+                  <h4>Incarico di attività di supporto alla didattica - Master in Riabilitazione dei Disturbi Muscoloscheletrici</h4>
+                  <h5>1 Gennaio 2015 - 31 Dicembre 2021</h5>
+                  <p class="company"><em>Università degli Studi di Genova - Campus Universitario di Savona</em></p>
+                  <p>Collaboratore didattico per il distretto Rachide Cervicale Superiore e Inferiore.</p>
+                  <p>Settore: didattica, tutoraggio formativo, valutazione della formazione.</p>
+                  <p>Attività principali: collaborazione alla didattica.</p>
+                  <p>Riferimenti contrattuali: contratti per l'affidamento di incarico di attività di supporto alla didattica per il corso di Teoria, metodologia e pratica clinica della terapia manuale (Prot. 99 del 09/01/2020, n°36 ore; Prot. 100 del 09/01/2020, n°40 ore; Prot. 5568 del 20/11/2019, n°40 ore; Prot. 6720 del 13/12/2018, n°22 ore; Prot. 579 del 29/01/2018, n°30 ore; Prot. 5734 del 23/11/2018, n°8 ore).</p>
                 </article>
 
                 <article class="experience-item">
-                  <h4>Junior Software Developer</h4>
-                  <h5>2017 - 2019</h5>
-                  <p class="company"><em>Apple Inc., Cupertino, CA</em></p>
-                  <ul>
-                    <li>Implemented responsive websites and web applications using modern JavaScript frameworks</li>
-                    <li>Collaborated with senior developers to maintain and optimize existing applications</li>
-                    <li>Participated in code reviews and contributed to team documentation efforts</li>
-                    <li>Assisted in the development of RESTful APIs and microservices</li>
-                  </ul>
+                  <h4>Assegnista di Ricerca, Laboratorio di Analisi del Movimento (REHELab)</h4>
+                  <h5>1 Marzo 2020 - 1 Marzo 2022</h5>
+                  <p class="company"><em>Campus di Savona, Università degli Studi di Genova</em></p>
+                  <p>Attività di ricerca nell'ambito delle tecnologie applicate alla riabilitazione dei disturbi muscoloscheletrici.</p>
+                  <p>Attività principali: assistenza alla progettazione, sviluppo e implementazione di un dispositivo elettronico per il monitoraggio e la misurazione dei movimenti della spalla.</p>
+                </article>
+
+                <article class="experience-item">
+                  <h4>Fondatore dello Studio Fisioterapico "FISIO2000" - Savona</h4>
+                  <h5>Febbraio 2018 - in corso</h5>
+                  <p>Attività clinica fisioterapica con interesse speciale per la riabilitazione dei disturbi muscoloscheletrici del rachide e della spalla, e per il trattamento degli infortuni traumatici e da sovrauso dello sport.</p>
+                  <p>Attività principali: terapia manuale, terapia manipolativa ortopedica, esercizio terapeutico, riabilitazione vestibolare.</p>
+                </article>
+
+                <article class="experience-item">
+                  <h4>Fondatore dello Studio Fisioterapico "FISIO2000" - Genova</h4>
+                  <h5>Ottobre 2014 - in corso</h5>
+                  <p>Attività clinica fisioterapica con interesse speciale per la riabilitazione dei disturbi muscoloscheletrici del rachide e della spalla, e per il trattamento degli infortuni traumatici e da sovrauso dello sport.</p>
+                  <p>Attività principali: terapia manuale, terapia manipolativa ortopedica, esercizio terapeutico, riabilitazione vestibolare.</p>
+                </article>
+
+                <article class="experience-item">
+                  <h4>Fisioterapista Sportivo, Coordinatore dei Fisioterapisti del Settore Giovanile dell'Alessandria Calcio 1912</h4>
+                  <h5>1 Agosto 2014 - 1 Agosto 2016</h5>
+                  <p>Settore: calcio, fisioterapia sportiva, prevenzione degli infortuni.</p>
+                  <p>Attività principali: primo soccorso sportivo sul campo di gioco, programmi specifici di prevenzione degli infortuni.</p>
                 </article>
               </div>
             </div><!-- End Experience Section -->
@@ -201,7 +225,7 @@
         </div>
       </div>
       <div class="copyright text-center ">
-        <p>© <strong class="px-1 sitename">FISIO2000</strong> - Tutti i diritti riservati</p>
+        <p>© <strong class="sitename">FISIO2000</strong> - <strong>Fisioterapia e Riabilitazione.</strong> Tutti i diritti riservati</p>
       </div>
     </div>
 
@@ -209,6 +233,12 @@
 
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Torna all'inizio della pagina"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/aos/aos.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js" defer></script>

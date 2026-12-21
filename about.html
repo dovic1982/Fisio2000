@@ -7,10 +7,12 @@
   <title>Chi sono | Dott.Antonello Viceconti - FISIO2000</title>
   <meta name="description" content="Conosci Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico, fondatore dello Studio Fisioterapico FISIO2000.">
   <meta name="keywords" content="">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://www.fisio2000.it/about.html">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/favicon/fisio2000-favicon.webp" rel="icon" type="image/webp">
+  <link href="assets/img/apple-touch-icon/apple-touch-icon.webp" rel="apple-touch-icon" type="image/webp">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -20,6 +22,7 @@
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
   <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
 
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet">
@@ -32,14 +35,16 @@
     <div class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
 
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO2000 - Home">
-        <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000">
+        <div class="logo-lockup">
+          <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000">
+        </div>
       </a>
 
       <nav id="navmenu" class="navmenu" aria-label="Navigazione principale">
         <ul id="navmenu-links">
           <li><a href="index.html">Home</a></li>
           <li><a href="about.html" class="active" aria-current="page">Chi sono</a></li>
-          <li><a href="resume.html">Formazione</a></li>
+          <li><a href="resume.html">Percorso</a></li>
           <li><a href="services.html">Servizi</a></li>
           <li><a href="contact.html">Contatti</a></li>
           <li class="mobile-menu-social-item">
@@ -68,45 +73,49 @@
 
     <section id="about" class="about section">
       <div class="container section-title">
-        <h1>Chi sono</h1>
-        </div>
+        <h1 class="visually-hidden">Chi sono</h1>
+        <blockquote class="personal-quote text-center mb-0" data-aos="fade-down" data-aos-delay="200">
+          <p>«La salute non è tutto, ma senza salute tutto è niente»</p>
+          <cite>(Arthur Schopenhauer)</cite>
+        </blockquote>
+      </div>
 
-      <div class="container">
-        <div class="row align-items-center justify-content-between gy-5 mb-5">
-          <div class="col-lg-7">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-start justify-content-between gy-5 mb-5">
+          <div class="col-lg-7" data-aos="fade-right" data-aos-delay="150">
             <div class="intro-content">
-              <span class="eyebrow">Profilo professionale</span>
-              <h2 class="headline">Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico</h2>
-              <p class="lead">
-                Specialista nella riabilitazione dei disturbi muscoloscheletrici del rachide e negli infortuni traumatici e da sovraccarico nello sport.
+              <span class="eyebrow">Benvenuti nella pagina professionale di </span>
+              <h2 class="headline">Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico.</h2>
+              <p>
+                <strong>Specialista</strong> nella riabilitazione dei disturbi muscoloscheletrici del rachide e negli infortuni traumatici e da sovraccarico nello sport.
               </p>
               <p>
-                Si occupa della gestione delle condizioni dolorose croniche, tra cui cefalee, fibromialgia e mal di schiena cronico, oltre alla diagnosi differenziale delle condizioni caratterizzate da dolore neuropatico.
+                <strong>Esperto</strong> nella gestione delle condizioni dolorose croniche (tra cui cefalee, fibromialgia e mal di schiena cronico) e di diagnosi differenziale delle condizioni cliniche caratterizzate da dolore neuropatico (neuropatie delle piccole fibre, neuropatie da intrappolamento).
               </p>
               <p>
-                È fondatore dello Studio Fisioterapico <strong>FISIO2000</strong>, con sedi a Genova e Savona.
+              <strong>Fondatore</strong> del progetto Fisio 2000 - Fisioterapia e Riabilitazione, con l'obiettivo di applicare i principi della EBP (Evidence-Based Practice) alla riabilitazione fisioterapica.
               </p>
               <p>
-                È docente a contratto nel Master in Riabilitazione dei Disturbi Muscoloscheletrici del distretto cervicale presso l'Università degli Studi di Genova, Campus Universitario di Savona.
+              <strong>Docente</strong> a contratto nel Master in Riabilitazione dei Disturbi Muscoloscheletrici del distretto Cervicale presso l'Università degli Studi di Genova (Campus Universitario di Savona).
               </p>
               <p>
-                È autore di pubblicazioni scientifiche su riviste indicizzate.
+              <strong>Autore</strong> di 17 pubblicazioni scientifiche su riviste indicizzate (h Index: 10).
               </p>
 
               <div class="cta-group">
                 <a href="resume.html" class="btn-ghost">
-                  Formazione <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+                  Percorso <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                 </a>
-                <a href="contact.html" class="link-underline">
-                  Contatti <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                <a href="https://www.scopus.com/authid/detail.uri?authorId=57195324161" class="link-underline" target="_blank" rel="noopener noreferrer">
+                  Pubblicazioni <i class="bi bi-arrow-right" aria-hidden="true"></i>
                 </a>
               </div>
             </div>
           </div>
 
-          <div class="col-lg-5">
+          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="250">
             <figure class="profile-figure text-center text-lg-end">
-              <img src="assets/img/profile/profile-square-11.webp" alt="Antonello Viceconti" class="img-fluid profile-photo" width="1024" height="1024" loading="eager" fetchpriority="high" decoding="async">
+              <img src="assets/img/profile/dott_antonello_viceconti.webp" alt="Antonello Viceconti" class="img-fluid profile-photo" width="855" height="1024" loading="eager" fetchpriority="high" decoding="async">
             </figure>
           </div>
         </div>
@@ -128,13 +137,19 @@
         </div>
       </div>
       <div class="copyright text-center ">
-        <p>© <strong class="px-1 sitename">FISIO2000</strong> - Tutti i diritti riservati</p>
+        <p>© <strong class="sitename">FISIO2000</strong> - <strong>Fisioterapia e Riabilitazione.</strong> Tutti i diritti riservati</p>
       </div>
     </div>
   </footer>
 
   <!-- Scroll Top -->
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center" aria-label="Torna all'inizio della pagina"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS Files -->
+  <script src="assets/vendor/aos/aos.js"></script>
 
   <!-- Main JS File -->
   <script src="assets/js/main.js" defer></script>
