@@ -860,6 +860,38 @@ h6 {
   text-align: center;
 }
 
+.footer,
+.footer a {
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+}
+
+.footer-nap i {
+  margin-right: 0.4rem;
+}
+
+.footer-nap a {
+  display: inline-block;
+  vertical-align: top;
+  transition: color 0.3s ease, transform 0.3s ease;
+}
+
+.footer-nap strong {
+  color: var(--accent-strong-color); /* #eab696 */
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+  color: var(--accent-color);
+  transform: translateX(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer a:hover,
+  .footer a:focus-visible {
+    transform: none;
+  }
+}
+
 /*--------------------------------------------------------------
 # Preloader
 --------------------------------------------------------------*/
