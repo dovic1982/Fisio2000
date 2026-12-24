@@ -12,3 +12,6 @@
 @import './layouts/_aos.scss';
 @import './layouts/_page-titles.scss';
 @import './_sections.scss';
+
+// Deve restare l'ultimo import: sovrascrive le regole precedenti
+@import './layouts/_typography-scale.scss';

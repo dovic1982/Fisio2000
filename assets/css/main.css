@@ -1088,7 +1088,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   color: color-mix(in srgb, var(--default-color), transparent 25%);
   max-width: 900px;
   margin: 0 auto;
-  text-wrap: balance;
+  text-wrap: auto;
 }
 
 /*--------------------------------------------------------------
@@ -3274,7 +3274,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 
 .contact .info-item .icon-box {
   width: 3rem;
-  height: 3em;
+  height: 3rem;
   background-color: var(--surface-color);
   border-radius: 50%;
   display: flex;
@@ -3416,7 +3416,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   border-radius: 0; 
   display: none;
   color: var(--default-color);  
-  background-color: color-mix(in srgb, var(--surface-color) 65%, transparent);
+  background-color: color-mix(in srgb, var(--surface-color) 70%, transparent);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);

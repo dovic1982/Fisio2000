@@ -1,0 +1,51 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Cookie Banner Section
+--------------------------------------------------------------*/
+#cb-cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  border-radius: 0;
+  display: none;
+  color: var(--default-color);
+  background-color: color-mix(in srgb, var(--surface-color) 65%, transparent);
+  backdrop-filter: blur(4px);
+  -webkit-backdrop-filter: blur(4px);
+  box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
+  border: none;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 1rem 2rem;
+
+  span {
+    margin-bottom: 0.5rem;
+    font-size: 0.8rem;
+  }
+
+  a {
+    color: var(--default-color);
+    text-decoration: underline;
+    transition: color 0.2s ease-in-out;
+  }
+}
+
+.cb-close-btn {
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 0.7rem;
+  font-weight: 700; /* Rende la X in bold */
+  line-height: 1;
+  padding: 0;
+  margin-left: 0.35rem;
+  vertical-align: top;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+
+  &:hover,
+  &:focus {
+    color: #a4e8d8;
+  }
+}

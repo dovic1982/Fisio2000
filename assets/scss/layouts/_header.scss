@@ -13,16 +13,31 @@
   .header-container {
     background: var(--surface-color);
     border-radius: 50px;
-    padding: 5px 25px;
+    padding: 9px 25px;
     box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.10);
   }
 
   .logo {
     line-height: 1;
+    padding-left: 12px;
+    padding-right: 12px;
+  }
 
+  .logo-lockup {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    line-height: 1;
+    width: auto;
+  }
+
+  .logo {
     img {
-      max-height: 36px;
-      margin-right: 8px;
+      width: 195px;
+      height: 60px;
+      max-height: 60px;
+      margin-right: 0;
+      object-fit: contain;
     }
 
     h1 {
@@ -85,7 +100,7 @@
     .header-container {
       margin-left: 10px;
       margin-right: 10px;
-      padding: 10px 5px 10px 15px;
+      padding: 14px 5px 14px 15px;
     }
 
     .logo {
@@ -111,13 +126,14 @@
 
     .logo {
       min-width: 0;
-      padding-left: 4px;
+      padding-left: 12px;
+      padding-right: 12px;
       margin-right: auto !important;
 
       img {
-        width: clamp(88px, 30vw, 112px);
-        height: auto;
-        max-height: 28px;
+        width: 156px;
+        height: 48px;
+        max-height: 48px;
         margin-right: 0;
         object-fit: contain;
       }

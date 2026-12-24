@@ -3,19 +3,70 @@
 # Global Footer
 --------------------------------------------------------------*/
 .footer {
-  color: var(--default-color);
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
   background-color: var(--background-color);
-  font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem);
-  padding: 40px 0;
+  font-size: 0.75rem;
+  padding: 20px 0;
   position: relative;
-  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
 
   .copyright {
     p {
       margin-bottom: 0;
+      font-size: 0.825rem;
+      color: var(--default-color);
     }
   }
+}
 
+.footer-nap {
+  margin-bottom: 1rem;
+  padding: 1rem 0;
+  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+  border-bottom: 1px solid color-mix(in srgb, var(--default-color), transparent 92%);
+}
+
+.footer-nap-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 2rem;
+  align-items: start;
+  margin-bottom: 0;
+}
+
+.footer-nap-professional p,
+.footer-nap-location {
+  margin-bottom: 0;
+  font-style: normal;
+}
+
+.footer-nap-professional,
+.footer-nap-location,
+.footer-nap-professional p {
+  font-size: 0.825rem;
+  line-height: 1.5;
+}
+
+@media (max-width: 576px) {
+  .footer-nap-professional p,
+  .footer-nap-location {
+    font-size: 0.825rem !important;
+  }
+
+  .footer-nap-grid {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: 1rem;
+  }
+
+  .footer-nap-professional,
+  .footer-nap-professional p,
+  .footer-nap-location {
+    font-size: 0.825rem;
+    line-height: 1.5;
+  }
+}
+
+.footer {
   .social-links {
     margin-top: 20px;
 
@@ -43,5 +94,39 @@
     margin-top: 10px;
     font-size: clamp(0.8125rem, 0.78rem + 0.12vw, 0.875rem);
     text-align: center;
+  }
+}
+
+.footer,
+.footer a {
+  color: color-mix(in srgb, var(--default-color), transparent 30%);
+}
+
+.footer-nap {
+  i {
+    margin-right: 0.4rem;
+  }
+
+  a {
+    display: inline-block;
+    vertical-align: top;
+    transition: color 0.3s ease, transform 0.3s ease;
+  }
+
+  strong {
+    color: var(--accent-color);
+  }
+}
+
+.footer a:hover,
+.footer a:focus-visible {
+  color: var(--accent-color);
+  transform: translateX(2px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .footer a:hover,
+  .footer a:focus-visible {
+    transform: none;
   }
 }

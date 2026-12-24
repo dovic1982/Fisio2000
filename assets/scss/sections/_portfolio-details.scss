@@ -43,7 +43,6 @@
 
           &:hover {
             background-color: var(--accent-color);
-            color: var(--accent-button-text-color);
 
             &:after {
               color: var(--accent-button-text-color);
@@ -170,7 +169,7 @@
 
       .lead {
         font-size: 1.1rem;
-        line-height: 1.7;
+        line-height: 1.5;
         color: color-mix(in srgb, var(--default-color), transparent 15%);
         margin-bottom: 1.5rem;
       }
@@ -224,7 +223,7 @@
             p {
               margin-bottom: 0;
               color: color-mix(in srgb, var(--default-color), transparent 25%);
-              line-height: 1.6;
+              line-height: 1.5;
             }
           }
         }

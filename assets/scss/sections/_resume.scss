@@ -3,10 +3,91 @@
 # Resume Section
 --------------------------------------------------------------*/
 .resume {
-  .section-title p {
-    padding-inline: 0.35rem;
-    text-align: justify;
-    hyphens: auto;
+  .section-title {
+    p {
+      padding-inline: 0.35rem;
+      text-align: left;
+    }
+
+    .personal-quote {
+      padding: 0;
+
+      p {
+        font-family: var(--heading-font);
+        font-weight: 300;
+        font-size: clamp(18px, 2.5vw, 26px);
+        line-height: 1.5;
+        font-style: italic;
+        min-height: 1.4em;
+        margin: 0 auto;
+      }
+    }
+
+    .cv-download {
+      a {
+        text-decoration: none;
+        transition: 0.3s ease-in-out;
+        font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.8rem);
+      }
+
+      .btn-ghost {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 12px 18px;
+        border-radius: 50px;
+        color: var(--accent-color);
+        background: color-mix(in srgb, var(--accent-color), transparent 92%);
+        border: 1px solid color-mix(in srgb, var(--accent-color), transparent 70%);
+        transition: 0.3s ease-in-out;
+
+        &:hover,
+        &:focus {
+          color: var(--accent-button-text-color);
+          background: var(--accent-color);
+          border-color: var(--accent-color);
+          outline: none;
+          box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color), transparent 70%);
+        }
+      }
+    }
+
+    .cv-download {
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      gap: 1.5rem;
+      min-height: 58px;
+
+      .link-underline {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        position: relative;
+        color: var(--accent-color);
+        padding: 12px 18px;
+        text-decoration: none;
+        transition: color 0.3s ease;
+
+        &:hover,
+        &:focus-visible {
+          color: color-mix(in srgb, var(--accent-color), white 15%);
+        }
+
+        i {
+          transition: transform 0.3s ease;
+        }
+
+        &:hover i,
+        &:focus-visible i {
+          transform: translateY(2px);
+        }
+      }
+    }
+  }
+
+  .section-title {
+    padding: 40px 0;
   }
 
   .resume-item {
@@ -26,7 +107,7 @@
         display: block;
         width: 50px;
         height: 3px;
-        background: var(--accent-strong-color);
+        background: var(--accent-color);
         bottom: 0;
         left: 0;
       }
@@ -45,8 +126,7 @@
 
       p,
       li {
-        text-align: justify;
-        hyphens: auto;
+        text-align: left;
       }
     }
 
@@ -88,11 +168,13 @@
       .company {
         font-size: 1rem;
         margin-bottom: 1rem;
-        color: color-mix(in srgb, var(--default-color), transparent 25%);
+        color: color-mix(in srgb, var(--default-color), transparent 30%);
       }
 
       p {
+        font-size: 0.95rem;
         margin-bottom: 1rem;
+        color: color-mix(in srgb, var(--default-color), transparent 30%);
       }
 
       ul {
@@ -102,6 +184,7 @@
         li {
           padding-bottom: 0.75rem;
           position: relative;
+          color: color-mix(in srgb, var(--default-color), transparent 30%);
 
           &:last-child {
             padding-bottom: 0;
@@ -129,7 +212,7 @@
       overflow: visible;
 
       .progress-bar {
-        background-color: var(--accent-strong-color);
+        background-color: var(--accent-color);
         position: relative;
         border-radius: 1rem;
         transition: width 1s ease;
@@ -150,6 +233,14 @@
   @media (max-width: 991.98px) {
     .resume-item {
       margin-bottom: 2rem;
+    }
+
+    .experience-column {
+      padding-top: 3rem;
+    }
+
+    .section-title .cv-download {
+      min-height: 0;
     }
   }
 
