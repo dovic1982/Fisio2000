@@ -9,8 +9,8 @@
   <meta name="keywords" content="">
 
   <!-- Favicons -->
-  <link href="assets/img/favicon.png" rel="icon">
-  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <link href="assets/img/favicon/fisio2000-favicon.webp" rel="icon" type="image/webp">
+  <link href="assets/img/apple-touch-icon/apple-touch-icon.webp" rel="apple-touch-icon" type="image/webp">
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect">
@@ -47,9 +47,8 @@
           <li><a href="about.html">Chi sono</a></li>
           <li><a href="resume.html">Percorso</a></li>
           <li><a href="services.html">Servizi</a></li>
-          <li><a href="contact.html">Contatti</a></li>
           <li class="mobile-menu-social-item">
-            <div class="header-social-links" aria-label="Seguici sui social">
+            <div class="header-social-links" aria-label="Segui sui Social">
               <a href="https://www.facebook.com/dott.viceconti" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
               <a href="https://www.instagram.com/dott.viceconti/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
               <a href="https://x.com/Anto_Viceconti" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
@@ -60,7 +59,7 @@
         <button class="mobile-nav-toggle d-xl-none bi bi-list" type="button" aria-label="Apri menu" aria-controls="navmenu-links" aria-expanded="false"></button>
       </nav>
 
-      <div class="header-social-links desktop-social-links" aria-label="Seguici sui social">
+      <div class="header-social-links desktop-social-links" aria-label="Segui sui social">
         <a href="https://www.facebook.com/dott.viceconti" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="bi bi-facebook" aria-hidden="true"></i></a>
         <a href="https://www.instagram.com/dott.viceconti/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="bi bi-instagram" aria-hidden="true"></i></a>
         <a href="https://x.com/Anto_Viceconti" target="_blank" rel="noopener noreferrer" aria-label="X"><i class="bi bi-twitter-x" aria-hidden="true"></i></a>
@@ -342,7 +341,8 @@
       </div>
     </div>
     <div class="copyright text-center">
-      <p>© <strong class="sitename">FISIO2000</strong> - <strong>Fisioterapia e Riabilitazione.</strong> Tutti i diritti riservati</p>
+      <p>© <strong class="sitename">FISIO2000</strong> - <strong>Fisioterapia e Riabilitazione | <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a></strong>
+      <br>Tutti i diritti riservati</p>
     </div>
   </div>
 </footer>
@@ -352,6 +352,12 @@
 
   <!-- Preloader -->
   <div id="preloader"></div>
+
+  <div id="cb-cookie-banner" class="alert alert-dark text-center mb-0" role="alert">
+      <span>Questo sito utilizza unicamente cookie tecnici. Per saperne di più accedi alla <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a> oppure chiudi per proseguire la navigazione.</span>
+      <button type="button" class="cb-close-btn" aria-label="Chiudi" onclick="window.cb_hideCookieBanner()">✕</button>
+    </div>
+  <script src="assets/vendor/cookie-banner/cookie-banner.js"></script>
 
   <!-- Vendor JS Files -->
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>

@@ -779,6 +779,11 @@ h6 {
   color: var(--default-color);
 }
 
+.footer .copyright p a {
+  color: var(--default-color);
+  transition: color 0.3s, transform 0.3s;
+}
+
 .footer-nap {
   margin-bottom: 1rem;
   padding: 1rem 0;
@@ -970,7 +975,7 @@ h6 {
 .scroll-top.active {
   visibility: visible;
   opacity: 1;
-  bottom: 15px;
+  bottom: 6px;
 }
 
 /*--------------------------------------------------------------
@@ -1083,10 +1088,10 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .section-title p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+  font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
   line-height: 1.5;
   color: color-mix(in srgb, var(--default-color), transparent 25%);
-  max-width: 900px;
+  max-width: 1000px;
   margin: 0 auto;
   text-wrap: auto;
 }
@@ -2150,7 +2155,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 .services .service-content p {
   margin-bottom: 1.25rem;
   color: color-mix(in srgb, var(--default-color), transparent 20%);
-}
+  font-size: 0.95rem;}
 
 .services .service-link {
   display: inline-flex;
@@ -3493,12 +3498,12 @@ h6 {
 
 /* Ensure heading sizes stay strictly hierarchical on desktop and mobile. */
 h1 {
-  font-size: clamp(1.75rem, 1.85vw, 2rem) !important;
+  font-size: clamp(1.5rem, 1.85vw, 2rem) !important;
   line-height: 1.5 !important;
 }
 
 h2 {
-  font-size: clamp(1.45rem, 1.5vw, 1.6rem) !important;
+  font-size: clamp(1.2rem, 1.5vw, 1.6rem) !important;
   line-height: 1.5 !important;
 }
 
