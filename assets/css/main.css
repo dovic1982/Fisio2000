@@ -1072,12 +1072,6 @@ section,
   }
 }
 
-@media (max-width: 767px) {
-  main .section p {
-    padding-inline: 1rem;
-  }
-}
-
 /*--------------------------------------------------------------
 # Global Section Titles
 --------------------------------------------------------------*/
@@ -1830,9 +1824,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
-#resume .container {
-  padding: 0 40px;
-}
 
 .resume .section-title p {
   padding-inline: 0.35rem;
@@ -3549,4 +3540,11 @@ h5 {
 h6 {
   font-size: 0.75rem !important;
   line-height: 1.5 !important;
+}
+
+/* Padding laterale dei contenitori su mobile */
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 30px;
+  }
 }
