@@ -1830,6 +1830,10 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
+#resume .container {
+  padding: 0 40px;
+}
+
 .resume .section-title p {
   padding-inline: 0.35rem;
   text-align: left;
