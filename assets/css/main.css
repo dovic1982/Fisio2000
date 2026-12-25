@@ -765,6 +765,14 @@ h6 {
 /*--------------------------------------------------------------
 # Global Footer
 --------------------------------------------------------------*/
+#footer {
+  scroll-margin-top: 100px;
+
+  @media (max-width: 1199px) {
+    scroll-margin-top: 66px;
+  }
+}
+
 .footer {
   color: color-mix(in srgb, var(--default-color), transparent 30%);
   background-color: var(--background-color);
@@ -774,12 +782,24 @@ h6 {
 }
 
 .footer .copyright p {
+  margin-top: 10px;
   margin-bottom: 0;
-  font-size: 0.825rem;
+  font-size: 0.75rem;
   color: var(--default-color);
 }
 
 .footer .copyright p a {
+  color: var(--default-color);
+  transition: color 0.3s, transform 0.3s;
+}
+
+.footer .legal p {
+  margin-bottom: 0;
+  font-size: 0.8rem;
+  color: var(--default-color);
+}
+
+.footer .legal p a {
   color: var(--default-color);
   transition: color 0.3s, transform 0.3s;
 }
@@ -807,13 +827,13 @@ h6 {
 
 .footer-nap-professional,
 .footer-nap-location {
-  font-size: 0.825rem;
+  font-size: 0.9rem;
   line-height: 1.5;
 }
 
 .footer-nap-professional p,
 .footer-nap-location {
-  font-size: 0.825rem;
+  font-size: 0.85rem;
   line-height: 1.5;
 }
 
@@ -3498,12 +3518,12 @@ h6 {
 
 /* Ensure heading sizes stay strictly hierarchical on desktop and mobile. */
 h1 {
-  font-size: clamp(1.5rem, 1.85vw, 2rem) !important;
+  font-size: clamp(1.75rem, 1.85vw, 2rem) !important;
   line-height: 1.5 !important;
 }
 
 h2 {
-  font-size: clamp(1.2rem, 1.5vw, 1.6rem) !important;
+  font-size: clamp(1.45rem, 1.5vw, 1.6rem) !important;
   line-height: 1.5 !important;
 }
 

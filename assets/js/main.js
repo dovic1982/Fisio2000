@@ -246,6 +246,7 @@
     navmenulinks.forEach(navmenulink => {
       if (!navmenulink.hash) return;
       if (navmenulink.hash === '#') return;
+      if (navmenulink.hash === '#footer') return;
       let section = document.querySelector(navmenulink.hash);
       if (!section) return;
       let position = window.scrollY + 200;
@@ -259,5 +260,31 @@
   }
   window.addEventListener('load', navmenuScrollspy);
   document.addEventListener('scroll', navmenuScrollspy);
+
+  /**
+   * Evidenziazione della voce "Contatti"
+   */
+  const contactLink = document.querySelector('#navmenu a[href="#footer"]');
+  const pageLink = document.querySelector('#navmenu a[aria-current="page"]');
+  const footer = document.querySelector('#footer');
+
+  if (contactLink && pageLink && footer) {
+    const highlightContact = (isContact) => {
+      contactLink.classList.toggle('active', isContact);
+      pageLink.classList.toggle('active', !isContact);
+    };
+
+    contactLink.addEventListener('click', () => highlightContact(true));
+
+    // Pagina aperta direttamente con #footer nell'indirizzo
+    if (window.location.hash === '#footer') highlightContact(true);
+
+    // Quando il footer esce dallo schermo, torna evidenziata la pagina corrente
+    let wasVisible = false;
+    new IntersectionObserver(([entry]) => {
+      if (wasVisible && !entry.isIntersecting) highlightContact(false);
+      wasVisible = entry.isIntersecting;
+    }).observe(footer);
+  }
 
 })();
