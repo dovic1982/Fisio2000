@@ -1361,7 +1361,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   display: flex;
   gap: 24px;
   align-items: center;
-  margin-top: 56px;
+  margin-top: 3rem;
 }
 
 .about .intro-content .cta-group a {
@@ -3619,5 +3619,16 @@ h6 {
 @media (max-width: 767px) {
   .services.section p {
     padding-inline: 0;
+  }
+}
+
+/* Mobile: distanza dal footer */
+@media (max-width: 767px) {
+  .about .row.mb-5 {
+    margin-bottom: 2.5rem !important;
+  }
+
+  .services .row {
+    margin-bottom: 2.5rem;
   }
 }
