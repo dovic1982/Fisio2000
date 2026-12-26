@@ -3596,3 +3596,28 @@ h6 {
     border-top: 2px solid color-mix(in srgb, var(--accent-color), transparent 85%);
   }
 }
+
+/* Servizi: testo allineato a sinistra */
+.services .section-title,
+.services .service-item {
+  text-align: left;
+}
+
+.services .section-title p {
+  margin-inline: 0;
+}
+
+/* Servizi: stessa distanza dal footer di "Chi sono" */
+.services .row {
+  margin-bottom: 3rem;
+}
+
+.services .service-item {
+  margin-bottom: 0;
+}
+
+@media (max-width: 767px) {
+  .services.section p {
+    padding-inline: 0;
+  }
+}
