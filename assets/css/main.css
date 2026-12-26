@@ -3548,3 +3548,13 @@ h6 {
     padding-inline: 30px;
   }
 }
+
+@media (max-width: 767px) {
+  .container {
+    padding-inline: 40px;
+  }
+
+  .about .intro-content p {
+    padding-inline: 0;
+  }
+}
