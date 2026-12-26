@@ -1,0 +1,69 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Regole mobile (va importato per ultimo)
+--------------------------------------------------------------*/
+$mobile-max: 767.98px;
+$stacked-max: 991.98px; // colonne impilate
+$gutter-mobile: 40px;
+
+@media (max-width: $mobile-max) {
+
+  // Margine laterale comune
+  .container {
+    padding-inline: $gutter-mobile;
+  }
+
+  // Chi sono
+  .about {
+    .section-title {
+      padding-inline: $gutter-mobile;
+    }
+
+    .personal-quote p,
+    .intro-content p {
+      padding-inline: 0;
+    }
+
+    .row.mb-5 {
+      margin-bottom: 2.5rem !important; // prevale su Bootstrap
+    }
+  }
+
+  // Percorso
+  .resume .section-title {
+    padding-inline: $gutter-mobile;
+
+    .cv-download {
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+  }
+
+  // Servizi
+  .services {
+    .row {
+      margin-bottom: 2.5rem;
+    }
+
+    &.section p {
+      padding-inline: 0;
+    }
+  }
+}
+
+// Percorso: separatore tra Formazione ed Esperienze lavorative
+@media (max-width: $stacked-max) {
+  .resume .experience-column {
+    position: relative;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: calc(var(--bs-gutter-x) * 0.5);
+      right: calc(var(--bs-gutter-x) * 0.5);
+      border-top: 2px solid color-mix(in srgb, var(--accent-color), transparent 85%);
+    }
+  }
+}

@@ -170,4 +170,21 @@
       justify-content: center;
     }
   }
+
+ .services {
+  .section-title,
+  .service-item {
+    text-align: left;
+  }
+
+  .section-title p {
+    margin-inline: 0;
+  }
+
+  .row {
+    margin-bottom: 3rem;
+  }
+} 
+  
 }
+
