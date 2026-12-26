@@ -1911,7 +1911,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .resume .resume-item {
-  margin-bottom: 3rem;
+  margin-bottom: 2rem;
 }
 
 .resume .resume-item .resume-title {
@@ -3556,5 +3556,43 @@ h6 {
 
   .about .intro-content p {
     padding-inline: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .about .section-title {
+    padding-inline: 40px;
+  }
+
+  .about .personal-quote p {
+    padding-inline: 0;
+  }
+}
+
+@media (max-width: 767px) {
+  .resume .section-title {
+    padding-inline: 40px;
+  }
+
+  .resume .section-title .cv-download {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}
+
+/* Percorso: separatore tra Formazione ed Esperienze lavorative */
+@media (max-width: 991.98px) {
+  .resume .experience-column {
+    position: relative;
+  }
+
+  .resume .experience-column::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: calc(var(--bs-gutter-x) * 0.5);
+    right: calc(var(--bs-gutter-x) * 0.5);
+    border-top: 2px solid color-mix(in srgb, var(--accent-color), transparent 85%);
   }
 }
