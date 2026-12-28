@@ -20,13 +20,13 @@
   .copyright p {
     margin-top: 10px;
     margin-bottom: 0;
-    font-size: 0.75rem;
+    font-size: 0.75rem !important;
     color: var(--default-color);
   }
 
   .legal p {
     margin-bottom: 0;
-    font-size: 0.8rem;
+    font-size: 0.8rem !important;
     color: var(--default-color);
   }
 
