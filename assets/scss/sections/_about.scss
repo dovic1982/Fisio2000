@@ -29,7 +29,7 @@
     }
 
     p {
-      font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
+      font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
       line-height: 1.5;
       margin-bottom: 24px;
       color: color-mix(in srgb, var(--default-color), transparent 30%);
@@ -44,12 +44,12 @@
       display: flex;
       gap: 24px;
       align-items: center;
-      margin-top: 56px;
+      margin-top: 3rem;
 
       a {
         text-decoration: none;
         transition: 0.3s ease-in-out;
-        font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.8rem);
+        font-size: clamp(0.875rem, calc(0.84rem + 0.12vw), 0.8rem);
       }
 
       .btn-ghost {

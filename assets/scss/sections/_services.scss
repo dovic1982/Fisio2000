@@ -89,6 +89,7 @@
     p {
       margin-bottom: 1.25rem;
       color: color-mix(in srgb, var(--default-color), transparent 20%);
+      font-size: 0.95rem;
     }
   }
 
@@ -171,7 +172,6 @@
     }
   }
 
- .services {
   .section-title,
   .service-item {
     text-align: left;
@@ -184,7 +184,8 @@
   .row {
     margin-bottom: 3rem;
   }
-} 
-  
-}
 
+  .service-item {
+    margin-bottom: 0;
+  }
+}

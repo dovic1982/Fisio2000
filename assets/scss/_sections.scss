@@ -18,12 +18,6 @@ section,
   }
 }
 
-@media (max-width: 767px) {
-  main .section p {
-    padding-inline: 1rem;
-  }
-}
-
 /*--------------------------------------------------------------
 # Global Section Titles
 --------------------------------------------------------------*/
@@ -53,12 +47,12 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .section-title p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+  font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
   line-height: 1.5;
   color: color-mix(in srgb, var(--default-color), transparent 25%);
-  max-width: 900px;
+  max-width: 1000px;
   margin: 0 auto;
-  text-wrap: balance;
+  text-wrap: auto;
 }
 
 @import './sections/_hero.scss';

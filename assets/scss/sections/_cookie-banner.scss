@@ -11,7 +11,7 @@
   border-radius: 0;
   display: none;
   color: var(--default-color);
-  background-color: color-mix(in srgb, var(--surface-color) 65%, transparent);
+  background-color: color-mix(in srgb, var(--surface-color) 70%, transparent);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);

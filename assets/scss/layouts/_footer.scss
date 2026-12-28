@@ -2,6 +2,14 @@
 /*--------------------------------------------------------------
 # Global Footer
 --------------------------------------------------------------*/
+#footer {
+  scroll-margin-top: 100px;
+
+  @media (max-width: 1199px) {
+    scroll-margin-top: 66px;
+  }
+}
+
 .footer {
   color: color-mix(in srgb, var(--default-color), transparent 30%);
   background-color: var(--background-color);
@@ -9,12 +17,23 @@
   padding: 20px 0;
   position: relative;
 
-  .copyright {
-    p {
-      margin-bottom: 0;
-      font-size: 0.825rem;
-      color: var(--default-color);
-    }
+  .copyright p {
+    margin-top: 10px;
+    margin-bottom: 0;
+    font-size: 0.75rem;
+    color: var(--default-color);
+  }
+
+  .legal p {
+    margin-bottom: 0;
+    font-size: 0.8rem;
+    color: var(--default-color);
+  }
+
+  .copyright p a,
+  .legal p a {
+    color: var(--default-color);
+    transition: color 0.3s, transform 0.3s;
   }
 }
 
@@ -42,7 +61,7 @@
 .footer-nap-professional,
 .footer-nap-location,
 .footer-nap-professional p {
-  font-size: 0.825rem;
+  font-size: 0.9rem;
   line-height: 1.5;
 }
 
@@ -92,7 +111,7 @@
 
   .credits {
     margin-top: 10px;
-    font-size: clamp(0.8125rem, 0.78rem + 0.12vw, 0.875rem);
+    font-size: clamp(0.8125rem, calc(0.78rem + 0.12vw), 0.875rem);
     text-align: center;
   }
 }
@@ -128,18 +147,5 @@
   .footer a:hover,
   .footer a:focus-visible {
     transform: none;
-  }
-}
-
-.footer .copyright p a {
-  color: var(--default-color);
-  transition: color 0.3s, transform 0.3s;
-}
-
-#footer {
-  scroll-margin-top: 100px;
-
-  @media (max-width: 1199px) {
-    scroll-margin-top: 66px;
   }
 }

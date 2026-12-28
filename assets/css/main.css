@@ -10,29 +10,35 @@
 }
 
 /* Global Colors - The following color variables are used throughout the website. Updating them here will change the color scheme of the entire website */
-:root { 
-  --background-color: #38565b; /* Background color for the entire website, including individual sections */
-  --default-color: #ffffff; /* Default color used for the majority of the text content across the entire website */
-  --heading-color: #ffffff; /* Color for headings, subheadings and title throughout the website */
+:root {
+  --background-color: #38565b;
+  /* Background color for the entire website, including individual sections */
+  --default-color: #ffffff;
+  /* Default color used for the majority of the text content across the entire website */
+  --heading-color: #ffffff;
+  /* Color for headings, subheadings and title throughout the website */
   --accent-color: #a4e8d8;
   --accent-strong-color: #eab696;
   --accent-button-text-color: #345158;
-  --surface-color: #3d6569; /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
-  --contrast-color: #ffffff; /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
+  --surface-color: #3d6569;
+  /* The surface color is used as a background of boxed elements within sections, such as cards, icon boxes, or other elements that require a visual separation from the global background. */
+  --contrast-color: #ffffff;
+  /* Contrast color for text, ensuring readability against backgrounds of accent, heading, or default colors. */
 }
 
 /* Nav Menu Colors - The following color variables are used specifically for the navigation menu. They are separate from the global colors to allow for more customization options */
 :root {
-  --nav-color: #ffffff;  /* The default color of the main navmenu links */
+  --nav-color: #ffffff;
+  /* The default color of the main navmenu links */
   --nav-hover-color: #a4e8d8;
   --nav-mobile-background-color: #38565b;
   --nav-dropdown-background-color: #3d6569;
-  --nav-dropdown-color: #ffffff; /* Used for navigation links of the dropdown items in the navigation menu. */
+  --nav-dropdown-color: #ffffff;
+  /* Used for navigation links of the dropdown items in the navigation menu. */
   --nav-dropdown-hover-color: #a4e8d8;
 }
 
 /* Color Presets - These classes override global colors when applied to any section or element, providing reuse of the sam color scheme. */
-
 .light-background {
   --background-color: #38565b;
   --surface-color: #5e929b;
@@ -79,21 +85,21 @@ body {
 }
 
 p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+  font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1.125rem);
   line-height: 1.5;
   font-weight: 400;
 }
 
 .btn,
 button {
-  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  font-size: clamp(0.9375rem, calc(0.9rem + 0.15vw), 1rem);
 }
 
 label,
 input,
 select,
 textarea {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
+  font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1.125rem);
 }
 
 a {
@@ -118,14 +124,13 @@ textarea:focus-visible {
 
 @media (prefers-reduced-motion: reduce) {
   *,
-  *::before,
-  *::after {
+*::before,
+*::after {
     scroll-behavior: auto !important;
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
   }
-
   [data-aos] {
     opacity: 1 !important;
     transform: none !important;
@@ -188,37 +193,30 @@ h6 {
   h1 {
     font-size: 1.75rem !important;
   }
-
   h2 {
     font-size: 1.625rem !important;
   }
-
   h3 {
     font-size: 1.375rem !important;
   }
-
   h4 {
     font-size: 1.125rem !important;
   }
-
   h5 {
     font-size: 1rem !important;
   }
-
   h6 {
     font-size: 0.875rem !important;
   }
-
   p,
-  li,
-  a,
-  label,
-  input,
-  select,
-  textarea {
+li,
+a,
+label,
+input,
+select,
+textarea {
     overflow-wrap: anywhere;
   }
-
   p {
     font-size: 0.9375rem !important;
   }
@@ -270,7 +268,6 @@ h6 {
   0% {
     transform: rotate(0deg);
   }
-
   100% {
     transform: rotate(360deg);
   }
@@ -342,8 +339,7 @@ h6 {
   transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
 }
 
-.header .header-social-links a:hover,
-.header .header-social-links a:focus-visible {
+.header .header-social-links a:hover, .header .header-social-links a:focus-visible {
   color: var(--accent-color);
   transform: translateY(-2px);
 }
@@ -356,7 +352,7 @@ h6 {
 .header .btn-getstarted:focus {
   color: var(--accent-button-text-color);
   background: var(--accent-strong-color);
-  font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem);
+  font-size: clamp(0.875rem, calc(0.84rem + 0.12vw), 0.9375rem);
   font-weight: 500;
   padding: 8px 20px;
   margin: 0 0 0 30px;
@@ -375,22 +371,18 @@ h6 {
   .header {
     padding-top: 0;
   }
-
   .header .header-container {
     margin-left: 10px;
     margin-right: 10px;
     padding: 14px 5px 14px 15px;
   }
-
   .header .logo {
     order: 1;
     padding-left: 12px;
   }
-
   .header .desktop-social-links {
     display: none;
   }
-
   .header .navmenu {
     order: 3;
   }
@@ -402,14 +394,12 @@ h6 {
     padding: 8px 10px;
     gap: 0.35rem;
   }
-
   .header .logo {
     min-width: 0;
     padding-left: 12px;
     padding-right: 12px;
     margin-right: auto !important;
   }
-
   .header .logo img {
     width: 156px;
     height: 48px;
@@ -417,11 +407,9 @@ h6 {
     margin-right: 0;
     object-fit: contain;
   }
-
   .header .navmenu {
     flex: 0 0 auto;
   }
-
   .header .mobile-nav-toggle {
     width: 40px;
     height: 40px;
@@ -439,7 +427,7 @@ h6 {
 
 @media (max-width: 1199px) {
   .header,
-  .scrolled .header {
+.scrolled .header {
     background-color: #38565b !important;
     transition: none;
   }
@@ -453,7 +441,6 @@ h6 {
   .navmenu {
     padding: 0;
   }
-
   .navmenu ul {
     margin: 0;
     padding: 0;
@@ -461,13 +448,11 @@ h6 {
     list-style: none;
     align-items: center;
   }
-
   .navmenu li {
     position: relative;
   }
-
   .navmenu a,
-  .navmenu a:focus {
+.navmenu a:focus {
     color: var(--nav-color);
     padding: 18px 15px;
     font-size: 1rem;
@@ -479,30 +464,25 @@ h6 {
     white-space: nowrap;
     transition: 0.3s;
   }
-
   .navmenu a i,
-  .navmenu a:focus i {
+.navmenu a:focus i {
     font-size: 12px;
     line-height: 0;
     margin-left: 5px;
     transition: 0.3s;
   }
-
   .navmenu li:last-child a {
     padding-right: 0;
   }
-
-  .navmenu li:hover>a,
-  .navmenu .active,
-  .navmenu .active:focus {
+  .navmenu li:hover > a,
+.navmenu .active,
+.navmenu .active:focus {
     color: var(--nav-hover-color);
   }
-
   .navmenu li:hover > a,
-  .navmenu a:focus-visible {
+.navmenu a:focus-visible {
     transform: translateY(-2px);
   }
-
   .navmenu .dropdown ul {
     margin: 0;
     padding: 10px 0;
@@ -518,45 +498,37 @@ h6 {
     z-index: 99;
     box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.1);
   }
-
   .navmenu .mobile-menu-social-item {
     display: none;
   }
-
   .navmenu .dropdown ul li {
     min-width: 200px;
   }
-
   .navmenu .dropdown ul a {
     padding: 10px 20px;
-    font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.9375rem);
+    font-size: clamp(0.875rem, calc(0.84rem + 0.12vw), 0.9375rem);
     text-transform: none;
     color: var(--nav-dropdown-color);
   }
-
   .navmenu .dropdown ul a i {
     font-size: 12px;
   }
-
   .navmenu .dropdown ul a:hover,
-  .navmenu .dropdown ul .active:hover,
-  .navmenu .dropdown ul li:hover>a {
+.navmenu .dropdown ul .active:hover,
+.navmenu .dropdown ul li:hover > a {
     color: var(--nav-dropdown-hover-color);
   }
-
-  .navmenu .dropdown:hover>ul {
+  .navmenu .dropdown:hover > ul {
     opacity: 1;
     top: 100%;
     visibility: visible;
   }
-
   .navmenu .dropdown .dropdown ul {
     top: 0;
     left: -90%;
     visibility: hidden;
   }
-
-  .navmenu .dropdown .dropdown:hover>ul {
+  .navmenu .dropdown .dropdown:hover > ul {
     opacity: 1;
     top: 0;
     left: -100%;
@@ -577,12 +549,10 @@ h6 {
     cursor: pointer;
     transition: color 0.3s;
   }
-
   .navmenu {
     padding: 0;
     z-index: 9997;
   }
-
   .navmenu ul {
     display: none;
     list-style: none;
@@ -600,9 +570,8 @@ h6 {
     z-index: 9998;
     box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.1);
   }
-
   .navmenu a,
-  .navmenu a:focus {
+.navmenu a:focus {
     color: var(--nav-dropdown-color);
     padding: 10px 20px;
     font-family: var(--nav-font);
@@ -614,9 +583,8 @@ h6 {
     white-space: nowrap;
     transition: 0.3s;
   }
-
   .navmenu a i,
-  .navmenu a:focus i {
+.navmenu a:focus i {
     font-size: 12px;
     line-height: 0;
     margin-left: 5px;
@@ -629,31 +597,26 @@ h6 {
     transition: 0.3s;
     background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
   }
-
   .navmenu a i:hover,
-  .navmenu a:focus i:hover {
+.navmenu a:focus i:hover {
     background-color: var(--accent-color);
     color: var(--accent-button-text-color);
   }
-
   .navmenu a:hover,
-  .navmenu .active,
-  .navmenu .active:focus {
+.navmenu .active,
+.navmenu .active:focus {
     color: var(--nav-dropdown-hover-color);
   }
-
   .navmenu a:hover,
-  .navmenu a:focus-visible {
+.navmenu a:focus-visible {
     transform: translateX(2px);
   }
-
   .navmenu .active i,
-  .navmenu .active:focus i {
+.navmenu .active:focus i {
     background-color: var(--accent-strong-color);
     color: var(--accent-button-text-color);
     transform: rotate(180deg);
   }
-
   .navmenu .dropdown ul {
     position: static;
     display: none;
@@ -663,22 +626,18 @@ h6 {
     background-color: var(--nav-dropdown-background-color);
     border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
     box-shadow: none;
-    transition: all 0.5s ease-in-out;
+    transition: all .5s ease-in-out;
   }
-
   .navmenu .dropdown ul ul {
     background-color: rgba(33, 37, 41, 0.1);
   }
-
-  .navmenu .dropdown>.dropdown-active {
+  .navmenu .dropdown > .dropdown-active {
     display: block;
     background-color: rgba(33, 37, 41, 0.03);
   }
-
   .mobile-nav-active {
     overflow: hidden;
   }
-
   .mobile-nav-active .mobile-nav-toggle {
     color: #fff;
     position: absolute;
@@ -694,7 +653,6 @@ h6 {
     margin-right: 0;
     z-index: 9999;
   }
-
   .mobile-nav-active .navmenu {
     position: fixed;
     overflow: hidden;
@@ -702,26 +660,22 @@ h6 {
     background: rgba(33, 37, 41, 0.8);
     transition: 0.3s;
   }
-
-  .mobile-nav-active .navmenu>ul {
+  .mobile-nav-active .navmenu > ul {
     display: flex;
     flex-direction: column;
     padding-top: 56px;
   }
-
   .mobile-nav-active .navmenu .mobile-menu-social-item {
     display: block;
     margin-top: auto;
     padding: 1rem 1.25rem 0.75rem;
     border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
   }
-
   .mobile-nav-active .navmenu .mobile-menu-social-item .header-social-links {
     display: flex;
     justify-content: center;
     gap: 1rem;
   }
-
   .mobile-nav-active .navmenu .mobile-menu-social-item .header-social-links a {
     display: inline-flex;
     align-items: center;
@@ -734,13 +688,10 @@ h6 {
     font-size: 1.25rem;
     transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
   }
-
-  .mobile-nav-active .navmenu .mobile-menu-social-item .header-social-links a:hover,
-  .mobile-nav-active .navmenu .mobile-menu-social-item .header-social-links a:focus-visible {
+  .mobile-nav-active .navmenu .mobile-menu-social-item .header-social-links a:hover, .mobile-nav-active .navmenu .mobile-menu-social-item .header-social-links a:focus-visible {
     color: var(--accent-color);
     transform: translateY(-2px);
   }
-
   .mobile-nav-active .navmenu .mobile-menu-social-item .header-social-links a i {
     display: block;
     width: auto;
@@ -756,8 +707,8 @@ h6 {
 
 @media (prefers-reduced-motion: reduce) {
   .navmenu a:hover,
-  .navmenu a:focus-visible,
-  .navmenu li:hover > a {
+.navmenu a:focus-visible,
+.navmenu li:hover > a {
     transform: none !important;
   }
 }
@@ -767,8 +718,10 @@ h6 {
 --------------------------------------------------------------*/
 #footer {
   scroll-margin-top: 100px;
+}
 
-  @media (max-width: 1199px) {
+@media (max-width: 1199px) {
+  #footer {
     scroll-margin-top: 66px;
   }
 }
@@ -788,17 +741,13 @@ h6 {
   color: var(--default-color);
 }
 
-.footer .copyright p a {
-  color: var(--default-color);
-  transition: color 0.3s, transform 0.3s;
-}
-
 .footer .legal p {
   margin-bottom: 0;
   font-size: 0.8rem;
   color: var(--default-color);
 }
 
+.footer .copyright p a,
 .footer .legal p a {
   color: var(--default-color);
   transition: color 0.3s, transform 0.3s;
@@ -826,32 +775,25 @@ h6 {
 }
 
 .footer-nap-professional,
-.footer-nap-location {
-  font-size: 0.9rem;
-  line-height: 1.5;
-}
-
-.footer-nap-professional p,
-.footer-nap-location {
+.footer-nap-location,
+.footer-nap-professional p {
   font-size: 0.9rem;
   line-height: 1.5;
 }
 
 @media (max-width: 576px) {
   .footer-nap-professional p,
-  .footer-nap-location {
+.footer-nap-location {
     font-size: 0.825rem !important;
   }
-
   .footer-nap-grid {
     grid-template-columns: 1fr;
     text-align: center;
     gap: 1rem;
   }
-
   .footer-nap-professional,
-  .footer-nap-professional p,
-  .footer-nap-location {
+.footer-nap-professional p,
+.footer-nap-location {
     font-size: 0.825rem;
     line-height: 1.5;
   }
@@ -882,7 +824,7 @@ h6 {
 
 .footer .credits {
   margin-top: 10px;
-  font-size: clamp(0.8125rem, 0.78rem + 0.12vw, 0.875rem);
+  font-size: clamp(0.8125rem, calc(0.78rem + 0.12vw), 0.875rem);
   text-align: center;
 }
 
@@ -913,7 +855,7 @@ h6 {
 
 @media (prefers-reduced-motion: reduce) {
   .footer a:hover,
-  .footer a:focus-visible {
+.footer a:focus-visible {
     transform: none;
   }
 }
@@ -932,8 +874,7 @@ h6 {
   height: 100vh;
 }
 
-#preloader:before,
-#preloader:after {
+#preloader:before, #preloader:after {
   content: "";
   position: absolute;
   border: 4px solid var(--accent-color);
@@ -953,7 +894,6 @@ h6 {
     left: calc(50% - 5px);
     opacity: 1;
   }
-
   100% {
     width: 72px;
     height: 72px;
@@ -1037,15 +977,15 @@ h6 {
   list-style: none;
   padding: 0;
   margin: 0;
-  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
+  font-size: clamp(0.9375rem, calc(0.9rem + 0.15vw), 1rem);
   font-weight: 400;
 }
 
-.page-title nav ol li+li {
+.page-title nav ol li + li {
   padding-left: 10px;
 }
 
-.page-title nav ol li+li::before {
+.page-title nav ol li + li::before {
   content: "/";
   display: inline-block;
   padding-right: 10px;
@@ -1065,9 +1005,8 @@ section,
 }
 
 @media (max-width: 1199px) {
-
   section,
-  .section {
+.section {
     scroll-margin-top: 66px;
   }
 }
@@ -1098,11 +1037,10 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   body:not(.about-page):not(.resume-page) .section-title h2 {
     padding-top: 3rem;
   }
-
 }
 
 .section-title p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
+  font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
   line-height: 1.5;
   color: color-mix(in srgb, var(--default-color), transparent 25%);
   max-width: 1000px;
@@ -1145,7 +1083,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   position: relative;
 }
 
-
 .hero .hero-content h2 {
   font-size: clamp(1.25rem, 2vw, 1.5rem);
   font-weight: 400;
@@ -1159,7 +1096,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .hero .hero-content p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
+  font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
   line-height: 1.5;
   text-align: left;
   margin-bottom: 1rem;
@@ -1187,8 +1124,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   display: inline-block;
 }
 
-.hero-locations-label a:hover,
-.hero-locations-label a:focus-visible {
+.hero-locations-label a:hover, .hero-locations-label a:focus-visible {
   color: var(--nav-hover-color);
   transform: translateY(-2px);
 }
@@ -1198,7 +1134,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 0.8rem);
+  font-size: clamp(0.9375rem, calc(0.9rem + 0.15vw), 0.8rem);
   padding: 12px 18px;
   border-radius: 50px;
   font-weight: 500;
@@ -1208,9 +1144,8 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .hero .hero-actions .btn.btn-primary {
-  background: color-mix(in srgb, var(--accent-color),transparent 92%);
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
   color: var(--accent-strong-color);
-  color-mix(in srgb, var(--accent-color), transparent 70%);  
   border-color: var(--accent-strong-color);
 }
 
@@ -1219,10 +1154,9 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   color: var(--accent-button-text-color);
 }
 
-.hero .hero-actions .btn.btn-outline { 
-  background: color-mix(in srgb, var(--accent-color),transparent 92%);
+.hero .hero-actions .btn.btn-outline {
+  background: color-mix(in srgb, var(--accent-color), transparent 92%);
   color: var(--accent-color);
-  color-mix(in srgb, var(--accent-color), transparent 70%);
   border-color: var(--accent-color);
 }
 
@@ -1236,11 +1170,9 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     flex-direction: column;
     margin-bottom: 0;
   }
-
   .hero .hero-actions .btn {
     text-align: center;
   }
-
   .hero-locations-label {
     text-align: center;
   }
@@ -1305,7 +1237,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .hero .hero-image .image-wrapper {
     max-width: 320px;
   }
-
   .hero .hero-image .image-wrapper img {
     height: 380px;
   }
@@ -1346,7 +1277,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .about .intro-content p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
+  font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
   line-height: 1.5;
   margin-bottom: 24px;
   color: color-mix(in srgb, var(--default-color), transparent 30%);
@@ -1367,7 +1298,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 .about .intro-content .cta-group a {
   text-decoration: none;
   transition: 0.3s ease-in-out;
-  font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.8rem);
+  font-size: clamp(0.875rem, calc(0.84rem + 0.12vw), 0.8rem);
 }
 
 .about .intro-content .cta-group .btn-ghost {
@@ -1382,8 +1313,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   transition: 0.3s ease-in-out;
 }
 
-.about .intro-content .cta-group .btn-ghost:hover,
-.about .intro-content .cta-group .btn-ghost:focus {
+.about .intro-content .cta-group .btn-ghost:hover, .about .intro-content .cta-group .btn-ghost:focus {
   color: var(--accent-button-text-color);
   background: var(--accent-color);
   border-color: var(--accent-color);
@@ -1414,14 +1344,12 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   transition: 0.3s ease-in-out;
 }
 
-.about .intro-content .cta-group .link-underline:hover,
-.about .intro-content .cta-group .link-underline:focus {
+.about .intro-content .cta-group .link-underline:hover, .about .intro-content .cta-group .link-underline:focus {
   color: var(--accent-color);
   outline: none;
 }
 
-.about .intro-content .cta-group .link-underline:hover::after,
-.about .intro-content .cta-group .link-underline:focus::after {
+.about .intro-content .cta-group .link-underline:hover::after, .about .intro-content .cta-group .link-underline:focus::after {
   transform: scaleX(1);
 }
 
@@ -1603,12 +1531,10 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .about .profile-figure {
     text-align: center !important;
   }
-
   .about .profile-figure .profile-photo {
     width: 380px;
     max-width: 100%;
   }
-
   .about .intro-content .cta-group {
     flex-wrap: wrap;
   }
@@ -1656,7 +1582,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   height: 100%;
   position: relative;
   border-radius: 50px;
-  transition: 0.9s;
+  transition: .9s;
   width: 1px;
 }
 
@@ -1702,24 +1628,19 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .stats .row {
     text-align: center;
   }
-
   .stats .avatars {
     justify-content: center;
     margin-bottom: 40px;
   }
-
   .stats .counters h2 {
     font-size: 36px;
   }
-
   .stats .counters p {
     font-size: 16px;
   }
-
   .stats .counters .col-md-4 {
     margin-bottom: 30px;
   }
-
   .stats .counters .col-md-4:last-child {
     margin-bottom: 0;
   }
@@ -1729,12 +1650,10 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .stats {
     padding: 60px 0;
   }
-
   .stats .avatars {
     flex-wrap: wrap;
     justify-content: center;
   }
-
   .stats .avatars img {
     margin: 0 -8px;
   }
@@ -1824,7 +1743,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
-
 .resume .section-title p {
   padding-inline: 0.35rem;
   text-align: left;
@@ -1847,9 +1765,8 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 .resume .section-title .cv-download a {
   text-decoration: none;
   transition: 0.3s ease-in-out;
-  font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.8rem);
+  font-size: clamp(0.875rem, calc(0.84rem + 0.12vw), 0.8rem);
 }
-
 
 .resume .section-title .cv-download .btn-ghost {
   display: inline-flex;
@@ -1863,8 +1780,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   transition: 0.3s ease-in-out;
 }
 
-.resume .section-title .cv-download .btn-ghost:hover,
-.resume .section-title .cv-download .btn-ghost:focus {
+.resume .section-title .cv-download .btn-ghost:hover, .resume .section-title .cv-download .btn-ghost:focus {
   color: var(--accent-button-text-color);
   background: var(--accent-color);
   border-color: var(--accent-color);
@@ -1872,13 +1788,12 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color), transparent 70%);
 }
 
-
 .resume .section-title .cv-download {
   display: flex;
   align-items: center;
   justify-content: flex-end;
   gap: 1.5rem;
-  min-height: 58px;  
+  min-height: 58px;
 }
 
 .resume .section-title .cv-download .link-underline {
@@ -1892,8 +1807,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   transition: color 0.3s ease;
 }
 
-.resume .section-title .cv-download .link-underline:hover,
-.resume .section-title .cv-download .link-underline:focus-visible {
+.resume .section-title .cv-download .link-underline:hover, .resume .section-title .cv-download .link-underline:focus-visible {
   color: color-mix(in srgb, var(--accent-color), white 15%);
 }
 
@@ -1901,8 +1815,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   transition: transform 0.3s ease;
 }
 
-.resume .section-title .cv-download .link-underline:hover i,
-.resume .section-title .cv-download .link-underline:focus-visible i {
+.resume .section-title .cv-download .link-underline:hover i, .resume .section-title .cv-download .link-underline:focus-visible i {
   transform: translateY(2px);
 }
 
@@ -2053,11 +1966,9 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .resume .resume-item {
     margin-bottom: 2rem;
   }
-
   .resume .experience-column {
     padding-top: 3rem;
   }
-
   .resume .section-title .cv-download {
     min-height: 0;
   }
@@ -2065,22 +1976,19 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 
 @media (max-width: 767.98px) {
   .resume .section-title p,
-  .resume .resume-content p,
-  .resume .resume-content li,
-  .resume .resume-content h4,
-  .resume .resume-content h5 {
+.resume .resume-content p,
+.resume .resume-content li,
+.resume .resume-content h4,
+.resume .resume-content h5 {
     padding-inline: 0.5rem;
   }
-
   .resume .resume-content {
     padding-left: 1rem !important;
   }
-
   .resume .resume-content > .education-item {
     width: 100%;
     margin-inline: 0;
   }
-
   .resume .resume-content > article::before {
     left: -1.5rem;
   }
@@ -2102,7 +2010,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .services .service-item::before {
-  content: "";
+  content: '';
   position: absolute;
   left: 0;
   top: 0;
@@ -2170,7 +2078,8 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 .services .service-content p {
   margin-bottom: 1.25rem;
   color: color-mix(in srgb, var(--default-color), transparent 20%);
-  font-size: 0.95rem;}
+  font-size: 0.95rem;
+}
 
 .services .service-link {
   display: inline-flex;
@@ -2198,22 +2107,18 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     padding: 1.5rem;
     margin-bottom: 1rem;
   }
-
   .services .service-icon {
     width: 60px;
     height: 60px;
     margin-right: 1rem;
   }
-
   .services .service-icon i {
     font-size: 1.5rem;
   }
-
   .services .service-content h3 {
     font-size: 1.2rem;
     margin-bottom: 0.75rem;
   }
-
   .services .service-content p {
     margin-bottom: 1rem;
     font-size: 0.95rem;
@@ -2225,26 +2130,39 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     flex-direction: column;
     text-align: center;
   }
-
   .services .service-item::before {
     width: 100%;
     height: 4px;
     transform: scaleX(0);
     transform-origin: left;
   }
-
   .services .service-item:hover::before {
     transform: scaleX(1);
   }
-
   .services .service-icon {
     margin-right: 0;
     margin-bottom: 1.25rem;
   }
-
   .services .service-link {
     justify-content: center;
   }
+}
+
+.services .section-title,
+.services .service-item {
+  text-align: left;
+}
+
+.services .section-title p {
+  margin-inline: 0;
+}
+
+.services .row {
+  margin-bottom: 3rem;
+}
+
+.services .service-item {
+  margin-bottom: 0;
 }
 
 /*--------------------------------------------------------------
@@ -2400,7 +2318,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .service-details .timeline-section .timeline::before {
-  content: "";
+  content: '';
   position: absolute;
   left: 30px;
   top: 0;
@@ -2656,9 +2574,9 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent-color), transparent 90%);
 }
 
-.service-details .consultation-form input[type=text],
-.service-details .consultation-form input[type=email],
-.service-details .consultation-form input[type=tel],
+.service-details .consultation-form input[type="text"],
+.service-details .consultation-form input[type="email"],
+.service-details .consultation-form input[type="tel"],
 .service-details .consultation-form select,
 .service-details .consultation-form textarea {
   color: var(--default-color);
@@ -2667,17 +2585,17 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   border-color: color-mix(in srgb, var(--default-color), transparent 80%);
 }
 
-.service-details .consultation-form input[type=text]:focus,
-.service-details .consultation-form input[type=email]:focus,
-.service-details .consultation-form input[type=tel]:focus,
+.service-details .consultation-form input[type="text"]:focus,
+.service-details .consultation-form input[type="email"]:focus,
+.service-details .consultation-form input[type="tel"]:focus,
 .service-details .consultation-form select:focus,
 .service-details .consultation-form textarea:focus {
   border-color: var(--accent-color);
 }
 
-.service-details .consultation-form input[type=text]::placeholder,
-.service-details .consultation-form input[type=email]::placeholder,
-.service-details .consultation-form input[type=tel]::placeholder,
+.service-details .consultation-form input[type="text"]::placeholder,
+.service-details .consultation-form input[type="email"]::placeholder,
+.service-details .consultation-form input[type="tel"]::placeholder,
 .service-details .consultation-form select::placeholder,
 .service-details .consultation-form textarea::placeholder {
   color: color-mix(in srgb, var(--default-color), transparent 70%);
@@ -2714,37 +2632,29 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .service-details .service-hero h1 {
     font-size: 2.5rem;
   }
-
   .service-details .service-hero .service-description {
     font-size: 1.1rem;
   }
-
   .service-details .service-visual img {
     height: 250px;
   }
-
   .service-details .benefits-grid {
     grid-template-columns: 1fr;
     gap: 2rem;
   }
-
   .service-details .timeline-section .timeline::before {
     left: 20px;
   }
-
   .service-details .timeline-section .timeline .timeline-item {
     padding-left: 60px;
   }
-
   .service-details .timeline-section .timeline .timeline-item .timeline-marker {
     width: 40px;
     height: 40px;
   }
-
   .service-details .timeline-section .timeline .timeline-item .timeline-marker span {
     font-size: 1rem;
   }
-
   .service-details .overview-card .overview-stats {
     grid-template-columns: 1fr;
     gap: 1rem;
@@ -3215,7 +3125,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .portfolio-details .portfolio-details-content {
     padding: 2rem 0 0 0;
   }
-
   .portfolio-details .portfolio-details-content .cta-buttons {
     margin-top: 2rem;
   }
@@ -3226,17 +3135,14 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     flex-direction: column;
     gap: 1rem;
   }
-
   .portfolio-details .project-meta .date-client {
     flex-direction: column;
     gap: 0.5rem;
   }
-
   .portfolio-details .cta-buttons {
     flex-direction: column;
     width: 100%;
   }
-
   .portfolio-details .cta-buttons a {
     width: 100%;
     text-align: center;
@@ -3303,7 +3209,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   flex-shrink: 0;
   transition: 0.3s;
 }
-*
+
 .contact .info-item .icon-box i {
   font-size: 1.25rem;
   color: var(--contrast-color);
@@ -3317,21 +3223,21 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   color: var(--accent-button-text-color);
 }
 
-.contact .info-item .content h4 {
-  color: var(--contrast-color);
-  font-size: clamp(1rem, 0.95rem + 0.5vw, 1.25rem);
-  margin-bottom: 0.5rem;
-  font-weight: 700;
-}
-
 .contact .info-item .content {
   flex: 1 1 0;
   min-width: 0;
 }
 
+.contact .info-item .content h4 {
+  color: var(--contrast-color);
+  font-size: clamp(1rem, calc(0.95rem + 0.5vw), 1.25rem);
+  margin-bottom: 0.5rem;
+  font-weight: 700;
+}
+
 .contact .info-item .content p {
   margin-bottom: 0.25rem;
-  font-size: clamp(0.875rem, 0.82rem + 0.25vw, 0.95rem);
+  font-size: clamp(0.875rem, calc(0.82rem + 0.25vw), 0.95rem);
   overflow-wrap: anywhere;
 }
 
@@ -3341,10 +3247,9 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 
 @media (max-width: 380px) {
   .contact .info-box,
-  .contact .contact-form {
+.contact .contact-form {
     padding: 1rem;
   }
-
   .contact .info-item .icon-box {
     width: 2.75rem;
     height: 2.75rem;
@@ -3426,21 +3331,20 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 /*--------------------------------------------------------------
 # Cookie Banner Section
 --------------------------------------------------------------*/
-
-#cb-cookie-banner { 
-  position: fixed; 
-  bottom: 0; 
-  left: 0; 
-  width: 100%; 
-  z-index: 999; 
-  border-radius: 0; 
+#cb-cookie-banner {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 999;
+  border-radius: 0;
   display: none;
-  color: var(--default-color);  
+  color: var(--default-color);
   background-color: color-mix(in srgb, var(--surface-color) 70%, transparent);
   backdrop-filter: blur(4px);
   -webkit-backdrop-filter: blur(4px);
   box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.1);
-  border:none;
+  border: none;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   padding: 1rem 2rem;
 }
@@ -3461,7 +3365,8 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   border: none;
   color: #ffffff;
   font-size: 0.7rem;
-  font-weight: 700; /* Rende la X in bold */
+  font-weight: 700;
+  /* Rende la X in bold */
   line-height: 1;
   padding: 0;
   margin-left: 0.35rem;
@@ -3470,8 +3375,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   transition: color 0.2s ease-in-out;
 }
 
-.cb-close-btn:hover,
-.cb-close-btn:focus {
+.cb-close-btn:hover, .cb-close-btn:focus {
   color: #a4e8d8;
 }
 
@@ -3542,51 +3446,43 @@ h6 {
   line-height: 1.5 !important;
 }
 
-/* Padding laterale dei contenitori su mobile */
-@media (max-width: 767px) {
-  .container {
-    padding-inline: 30px;
-  }
-}
-
-@media (max-width: 767px) {
+/*--------------------------------------------------------------
+# Regole mobile (va importato per ultimo)
+--------------------------------------------------------------*/
+@media (max-width: 767.98px) {
   .container {
     padding-inline: 40px;
   }
-
-  .about .intro-content p {
-    padding-inline: 0;
-  }
-}
-
-@media (max-width: 767px) {
   .about .section-title {
     padding-inline: 40px;
   }
-
-  .about .personal-quote p {
+  .about .personal-quote p,
+.about .intro-content p {
     padding-inline: 0;
   }
-}
-
-@media (max-width: 767px) {
+  .about .row.mb-5 {
+    margin-bottom: 2.5rem !important;
+  }
   .resume .section-title {
     padding-inline: 40px;
   }
-
   .resume .section-title .cv-download {
     justify-content: center;
     flex-wrap: wrap;
     gap: 1rem;
   }
+  .services .row {
+    margin-bottom: 2.5rem;
+  }
+  .services.section p {
+    padding-inline: 0;
+  }
 }
 
-/* Percorso: separatore tra Formazione ed Esperienze lavorative */
 @media (max-width: 991.98px) {
   .resume .experience-column {
     position: relative;
   }
-
   .resume .experience-column::before {
     content: "";
     position: absolute;
@@ -3594,41 +3490,5 @@ h6 {
     left: calc(var(--bs-gutter-x) * 0.5);
     right: calc(var(--bs-gutter-x) * 0.5);
     border-top: 2px solid color-mix(in srgb, var(--accent-color), transparent 85%);
-  }
-}
-
-/* Servizi: testo allineato a sinistra */
-.services .section-title,
-.services .service-item {
-  text-align: left;
-}
-
-.services .section-title p {
-  margin-inline: 0;
-}
-
-/* Servizi: stessa distanza dal footer di "Chi sono" */
-.services .row {
-  margin-bottom: 3rem;
-}
-
-.services .service-item {
-  margin-bottom: 0;
-}
-
-@media (max-width: 767px) {
-  .services.section p {
-    padding-inline: 0;
-  }
-}
-
-/* Mobile: distanza dal footer */
-@media (max-width: 767px) {
-  .about .row.mb-5 {
-    margin-bottom: 2.5rem !important;
-  }
-
-  .services .row {
-    margin-bottom: 2.5rem;
   }
 }
