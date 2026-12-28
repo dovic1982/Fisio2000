@@ -1,0 +1,30 @@
+// main: ../main.scss
+/*--------------------------------------------------------------
+# Breadcrumb
+--------------------------------------------------------------*/
+.fisio-breadcrumb-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 14px;
+  font-family: var(--heading-font, 'Outfit', sans-serif);
+  font-size: 0.78rem;
+  font-weight: 400;
+  letter-spacing: 0.3px;  
+  --bs-breadcrumb-divider: '›';
+  --bs-breadcrumb-divider-color: color-mix(in srgb, var(--default-color, #444444), transparent 50%);
+}
+
+.fisio-breadcrumb-pill .breadcrumb-item a {
+  color: color-mix(in srgb, var(--default-color, #444444), transparent 25%);
+  text-decoration: none;
+  transition: color 0.25s ease;
+}
+
+.fisio-breadcrumb-pill .breadcrumb-item a:hover {
+  color: var(--accent-color, #0d6efd);
+}
+
+.fisio-breadcrumb-pill .breadcrumb-item.active {
+  color: var(--heading-color, #222222);
+  font-weight: 500;
+}
