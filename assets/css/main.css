@@ -1422,6 +1422,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   font-style: italic;
   margin: 0 auto;
   max-width: 800px;
+  text-align: center;
 }
 .about .personal-quote cite {
   display: block;
