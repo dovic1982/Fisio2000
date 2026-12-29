@@ -1,89 +1,14 @@
-/*--------------------------------------------------------------
-# Global Sections
---------------------------------------------------------------*/
-section,
-.section {
-  color: var(--default-color);
-  background-color: var(--background-color);
-  padding: 0.2rem 0;
-  scroll-margin-top: 100px;
-  overflow: clip;
-}
-
-@media (max-width: 1199px) {
-
-  section,
-  .section {
-    scroll-margin-top: 66px;
-  }
-}
-
-/*--------------------------------------------------------------
-# Global Section Titles
---------------------------------------------------------------*/
-.section-title {
-  text-align: center;
-  padding-bottom: 60px;
-  position: relative;
-
-  h2 {
-    font-size: clamp(1.75rem, 3.2vw, 2.5rem);
-    font-weight: 400;
-    line-height: 1.2;
-    color: var(--heading-color);
-    margin-bottom: 1.5rem;
-    letter-spacing: -1px;
-  }
-}
-
-body:not(.about-page):not(.resume-page) .section-title h2 {
-  padding-top: 2.5rem;
-}
-
-@media (min-width: 1200px) {
-  body:not(.about-page):not(.resume-page) .section-title h2 {
-    padding-top: 3rem;
-  }
-}
-
-.section-title p {
-  font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
-  line-height: 1.5;
-  color: color-mix(in srgb, var(--default-color), transparent 25%);
-  max-width: 1000px;
-  margin: 0 auto;
-  text-wrap: auto;
-}
-
-.section-title .eyebrow {
-      display: inline-block;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      font-size: 14px;
-      color: color-mix(in srgb, var(--default-color), transparent 40%);
-      margin-bottom: 5px;
-    }
-
-.section-body .eyebrow {
-      display: inline-block;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      font-size: 14px;
-      color: color-mix(in srgb, var(--default-color), transparent 40%);
-      margin-bottom: 5px;
-    }
-    
-
-@import './sections/_hero.scss';
-@import './sections/_about.scss';
-@import './sections/_skills.scss';
-@import './sections/_stats.scss';
-@import './sections/_testimonials.scss';
-@import './sections/_resume.scss';
-@import './sections/_services.scss';
-@import './sections/_service-details.scss';
-@import './sections/_portfolio.scss';
-@import './sections/_portfolio-details.scss';
-@import './sections/_contact.scss';
-@import './sections/_cookie-banner.scss';
-@import './sections/_starter-section.scss';
+// main: main.scss
+@use './sections/_hero.scss';
+@use './sections/_about.scss';
+@use './sections/_skills.scss';
+@use './sections/_stats.scss';
+@use './sections/_testimonials.scss';
+@use './sections/_resume.scss';
+@use './sections/_services.scss';
+@use './sections/_service-details.scss';
+@use './sections/_portfolio.scss';
+@use './sections/_portfolio-details.scss';
+@use './sections/_contact.scss';
+@use './sections/_cookie-banner.scss';
+@use './sections/_starter-section.scss';
