@@ -21,8 +21,19 @@
       line-height: 1.2;
     }
 
-    .hero-subtitle {
+   .hero-title {
       font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+      line-height: 1.5;
+      margin-bottom: 2rem;
+
+      .highlight {
+        color: var(--accent-color);
+        position: relative;
+      }
+    }
+
+    .hero-subtitle {
+      font-size: clamp(1.05rem, 1.8vw, 1.1rem);
       line-height: 1.5;
       margin-bottom: 2rem;
 

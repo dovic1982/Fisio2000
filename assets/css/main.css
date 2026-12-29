@@ -1079,6 +1079,24 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   text-wrap: auto;
 }
 
+.section-title .eyebrow {
+  display: inline-block;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 14px;
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
+  margin-bottom: 5px;
+}
+
+.section-body .eyebrow {
+  display: inline-block;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  font-size: 14px;
+  color: color-mix(in srgb, var(--default-color), transparent 40%);
+  margin-bottom: 5px;
+}
+
 /*--------------------------------------------------------------
 # Hero Section
 --------------------------------------------------------------*/
@@ -1103,8 +1121,19 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   line-height: 1.2;
 }
 
-.hero .hero-content .hero-subtitle {
+.hero .hero-content .hero-title {
   font-size: clamp(1.05rem, 1.8vw, 1.3rem);
+  line-height: 1.5;
+  margin-bottom: 2rem;
+}
+
+.hero .hero-content .hero-title .highlight {
+  color: var(--accent-color);
+  position: relative;
+}
+
+.hero .hero-content .hero-subtitle {
+  font-size: clamp(1.05rem, 1.8vw, 1.1rem);
   line-height: 1.5;
   margin-bottom: 2rem;
 }
@@ -1283,21 +1312,12 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 /*--------------------------------------------------------------
 # About Section
 --------------------------------------------------------------*/
-.about .intro-content .eyebrow {
-  display: inline-block;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  font-size: 12px;
-  color: color-mix(in srgb, var(--default-color), transparent 40%);
-  margin-bottom: 5px;
-}
-
 .about .intro-content .headline {
   font-family: var(--heading-font);
   font-weight: 300;
   line-height: 1.2;
   font-size: clamp(22px, 2.5vw, 32px);
-  margin: 0 0 5px 0;
+  margin: 0 0 30px 0;
 }
 
 .about .intro-content .subheadline {
@@ -1508,8 +1528,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 
 @media (min-width: 1200px) {
   .about .section-title {
-    padding-top: 20px;
-    padding-bottom: 40px;
+    padding: 40px 0;
   }
 }
 
@@ -1928,7 +1947,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   color: var(--heading-color);
 }
 
-.resume .resume-item article h5 {
+.resume .resume-item article .resume-date {
   font-size: 1rem;
   background: color-mix(in srgb, var(--accent-color), transparent 92%);
   padding: 0.375rem 0.75rem;
@@ -2081,8 +2100,9 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   transform: rotateY(180deg);
 }
 
-.services .service-item:hover .service-link i {
-  transform: translateX(5px);
+.services .service-item:hover .service-link span {
+  opacity: 1;
+  transform: translateX(0);
 }
 
 .services .service-icon {
@@ -2108,7 +2128,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   flex-grow: 1;
 }
 
-.services .service-content h3 {
+.services .service-content h2 {
   font-size: 1.4rem;
   margin-bottom: 1rem;
   font-weight: 700;
@@ -2122,7 +2142,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .services .service-link {
-  display: inline-flex;
   align-items: center;
   color: var(--accent-color);
   font-weight: 600;
@@ -2131,6 +2150,9 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .services .service-link span {
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: opacity 0.3s ease, transform 0.3s ease;
   margin-right: 0.5rem;
 }
 
@@ -2155,7 +2177,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .services .service-icon i {
     font-size: 1.5rem;
   }
-  .services .service-content h3 {
+  .services .service-content h2 {
     font-size: 1.2rem;
     margin-bottom: 0.75rem;
   }
@@ -2188,13 +2210,19 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   }
 }
 
-.services .section-title,
-.services .service-item {
-  text-align: left;
+.services .section-title {
+  padding: 40px 0;
+}
+
+@media (max-width: 575.98px) {
+  .services .section-title {
+    text-align: center;
+  }
 }
 
 .services .section-title p {
-  margin-inline: 0;
+  padding: 20px 0;
+  text-align: left;
 }
 
 .services .row {
@@ -2203,6 +2231,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 
 .services .service-item {
   margin-bottom: 0;
+  text-align: left;
 }
 
 /*--------------------------------------------------------------
@@ -2245,11 +2274,16 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 .service-details .service-hero .service-description {
-  font-size: 1.25rem;
-  line-height: 1.5;
+  max-width: 800px;
+  margin-bottom: 2.2rem;
+}
+
+.service-details .service-hero .service-description p {
+  font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
+  line-height: 1.4;
   color: color-mix(in srgb, var(--default-color), transparent 25%);
-  font-weight: 300;
-  margin: 0;
+  margin-bottom: 0px;
+  text-wrap: auto;
 }
 
 .service-details .service-visual {
@@ -2699,6 +2733,21 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     grid-template-columns: 1fr;
     gap: 1rem;
   }
+}
+
+.service-details .section-title {
+  padding: 40px 0;
+}
+
+@media (max-width: 575.98px) {
+  .service-details .section-title {
+    text-align: center;
+  }
+}
+
+.service-details .section-title p {
+  padding: 20px 0;
+  text-align: left;
 }
 
 /*--------------------------------------------------------------

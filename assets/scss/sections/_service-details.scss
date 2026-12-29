@@ -38,12 +38,18 @@
       letter-spacing: -0.02em;
     }
 
+
     .service-description {
-      font-size: 1.25rem;
-      line-height: 1.5;
-      color: color-mix(in srgb, var(--default-color), transparent 25%);
-      font-weight: 300;
-      margin: 0;
+      max-width: 800px;
+      margin-bottom: 2.2rem;
+
+      p {
+        font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
+        line-height: 1.4;
+        color: color-mix(in srgb, var(--default-color), transparent 25%);
+        margin-bottom: 0px;
+        text-wrap: auto;
+      }
     }
   }
 
@@ -515,5 +521,18 @@
         gap: 1rem;
       }
     }
+  }
+
+  .section-title {
+    padding: 40px 0;
+
+    @media (max-width: 575.98px) {
+      text-align: center;
+    }
+  }
+
+  .section-title p {
+    padding: 20px 0;
+    text-align: left;
   }
 }

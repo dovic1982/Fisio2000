@@ -48,8 +48,9 @@
       }
 
       .service-link {
-        i {
-          transform: translateX(5px);
+        span {
+          opacity: 1;
+          transform: translateX(0);
         }
       }
     }
@@ -79,7 +80,7 @@
   .service-content {
     flex-grow: 1;
 
-    h3 {
+    h2 {
       font-size: 1.4rem;
       margin-bottom: 1rem;
       font-weight: 700;
@@ -95,7 +96,6 @@
 
   // Service link styling
   .service-link {
-    display: inline-flex;
     align-items: center;
     color: var(--accent-color);
     font-weight: 600;
@@ -103,6 +103,9 @@
     transition: color 0.3s ease;
 
     span {
+      opacity: 0;
+      transform: translateX(-10px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
       margin-right: 0.5rem;
     }
 
@@ -133,7 +136,7 @@
     }
 
     .service-content {
-      h3 {
+      h2 {
         font-size: 1.2rem;
         margin-bottom: 0.75rem;
       }
@@ -172,13 +175,17 @@
     }
   }
 
-  .section-title,
-  .service-item {
-    text-align: left;
+  .section-title {
+    padding: 40px 0;
+
+    @media (max-width: 575.98px) {
+      text-align: center;
+    }
   }
 
   .section-title p {
-    margin-inline: 0;
+    padding: 20px 0;
+    text-align: left;
   }
 
   .row {
@@ -187,5 +194,6 @@
 
   .service-item {
     margin-bottom: 0;
+    text-align: left;
   }
 }
