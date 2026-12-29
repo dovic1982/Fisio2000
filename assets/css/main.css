@@ -1647,6 +1647,9 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 /*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
+.resume .section-title {
+  padding: 40px 0;
+}
 .resume .section-title p {
   padding-inline: 0.35rem;
   text-align: left;
@@ -1712,9 +1715,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 .resume .section-title .cv-download .link-underline:hover i, .resume .section-title .cv-download .link-underline:focus-visible i {
   transform: translateY(2px);
-}
-.resume .section-title {
-  padding: 40px 0;
 }
 .resume .resume-item {
   margin-bottom: 2rem;
@@ -2005,7 +2005,10 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     justify-content: center;
   }
 }
-.services --- .section-title p {
+.services .section-title {
+  padding: 40px 0;
+}
+.services .section-title p {
   padding: 20px 0;
   text-align: left;
 }

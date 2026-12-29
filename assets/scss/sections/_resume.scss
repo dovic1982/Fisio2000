@@ -4,6 +4,8 @@
 --------------------------------------------------------------*/
 .resume {
   .section-title {
+    padding: 40px 0;
+
     p {
       padding-inline: 0.35rem;
       text-align: left;
@@ -85,10 +87,6 @@
         }
       }
     }
-  }
-
-  .section-title {
-    padding: 40px 0;
   }
 
   .resume-item {
@@ -246,6 +244,7 @@
   }
 
   @media (max-width: 767.98px) {
+
     .section-title p,
     .resume-content p,
     .resume-content li,
@@ -258,12 +257,12 @@
       padding-left: 1rem !important;
     }
 
-    .resume-content > .education-item {
+    .resume-content>.education-item {
       width: 100%;
       margin-inline: 0;
     }
 
-    .resume-content > article::before {
+    .resume-content>article::before {
       left: -1.5rem;
     }
   }
