@@ -13,6 +13,13 @@ $gutter-mobile: 40px;
     padding-inline: $gutter-mobile;
   }
 
+  // Home 
+  .hero {
+    .hero-title {
+      text-align: center;
+    }
+  }
+
   // Chi sono
   .about {
     .section-title {
@@ -42,6 +49,10 @@ $gutter-mobile: 40px;
 
   // Servizi
   .services {
+    .section-title {
+      padding-inline: $gutter-mobile;
+    }
+
     .row {
       margin-bottom: 2.5rem;
     }
