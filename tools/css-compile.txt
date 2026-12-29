@@ -1,0 +1,5 @@
+// Debug 
+ npx sass assets/scss/main.scss assets/css/main.css
+
+// Prod
+npx sass --no-source-map --style=compressed assets/scss/main.scss assets/css/main.css
