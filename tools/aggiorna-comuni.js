@@ -59,6 +59,8 @@ function aggiorna(html, pagina, blocchi) {
   const avvisi = [];
 
   for (const [nome, regex] of Object.entries(BLOCCHI)) {
+    // La 404 resta sempre noindex
+    if (nome === 'robots' && pagina === '404.html') continue;
     const nuovo = nome === 'header' ? voceAttiva(blocchi[nome], pagina) : blocchi[nome];
     if (regex.test(html)) {
       html = html.replace(regex, () => nuovo);

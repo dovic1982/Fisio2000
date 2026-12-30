@@ -4,165 +4,174 @@
 <head>
   <meta charset="utf-8" />
   <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-  <title>Dott.Antonello Viceconti | FISIO2000</title>
-  <meta name="description"
-    content="Dott. Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico a Genova e Savona. Riabilitazione muscoloscheletrica e sportiva." />
-  <meta name="keywords" content="fisioterapia, riabilitazione, ortopedia, genova, savona" />
   <meta name="robots" content="noindex, nofollow" />
   <!-- <meta name="robots" content="index, follow"> -->
-  <link rel="canonical" href="https://www.fisio2000.it/" />
 
+  <!-- SEO -->
+  <title>Fisioterapista a Genova e Savona | Antonello Viceconti</title>
+  <meta name="description" content="Dott. Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico a Genova e Savona. Riabilitazione muscoloscheletrica e sportiva.">
+  <link rel="canonical" href="https://www.fisio2000.it/">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="it_IT">
+  <meta property="og:site_name" content="FISIO2000">
+  <meta property="og:title" content="Fisioterapista a Genova e Savona | Antonello Viceconti">
+  <meta property="og:description" content="Dott. Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico a Genova e Savona. Riabilitazione muscoloscheletrica e sportiva.">
+  <meta property="og:url" content="https://www.fisio2000.it/">
+  <meta property="og:image" content="https://www.fisio2000.it/assets/img/profile/dott_antonello_viceconti.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="855">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:image:alt" content="Dott. Antonello Viceconti">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Fisioterapista a Genova e Savona | Antonello Viceconti">
+  <meta name="twitter:description" content="Dott. Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico a Genova e Savona. Riabilitazione muscoloscheletrica e sportiva.">
+  <meta name="twitter:image" content="https://www.fisio2000.it/assets/img/profile/dott_antonello_viceconti.webp">
+
+  <!-- JSON-LD -->
   <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
       {
-        "@context": "https://schema.org",
-        "@graph": [
+        "@type": "MedicalClinic",
+        "@id": "https://www.fisio2000.it/#clinic",
+        "name": "FISIO2000",
+        "url": "https://www.fisio2000.it/",
+        "telephone": "+393467643906",
+        "email": "info@fisio2000.it",
+        "priceRange": "€€",
+        "medicalSpecialty": "https://schema.org/Physiotherapy",
+        "founder": {
+          "@id": "https://www.fisio2000.it/#antonello-viceconti"
+        },
+        "sameAs": [
+          "https://x.com/Anto_Viceconti",
+          "https://www.linkedin.com/in/antonello-viceconti-35b17452/",
+          "https://www.facebook.com/dott.viceconti",
+          "https://www.instagram.com/dott.viceconti/"
+        ],
+        "department": [
           {
-            "@type": "MedicalClinic",
-            "@id": "https://www.fisio2000.it/#clinic",
-            "name": "FISIO2000",
-            "url": "https://www.fisio2000.it/",
-            "telephone": "+393467643906",
-            "email": "info@fisio2000.it",
-            "priceRange": "€€",
-            "medicalSpecialty": "https://schema.org/Physiotherapy",
-            "founder": {
-              "@id": "https://www.fisio2000.it/#antonello-viceconti"
-            },
-            "sameAs": [
-              "https://x.com/Anto_Viceconti",
-              "https://www.linkedin.com/in/antonello-viceconti-35b17452/",
-              "https://www.facebook.com/dott.viceconti",
-              "https://www.instagram.com/dott.viceconti/"
-            ],
-            "department": [
-              { "@id": "https://www.fisio2000.it/#clinic-genova" },
-              { "@id": "https://www.fisio2000.it/#clinic-savona" }
-            ]
+            "@id": "https://www.fisio2000.it/#clinic-genova"
           },
           {
-            "@type": "Person",
-            "@id": "https://www.fisio2000.it/#antonello-viceconti",
-            "name": "Antonello Viceconti",
-            "jobTitle": "Fisioterapista",
-            "worksFor": { "@id": "https://www.fisio2000.it/#clinic" }
+            "@id": "https://www.fisio2000.it/#clinic-savona"
+          }
+        ]
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.fisio2000.it/#antonello-viceconti",
+        "name": "Antonello Viceconti",
+        "jobTitle": "Fisioterapista",
+        "worksFor": {
+          "@id": "https://www.fisio2000.it/#clinic"
+        }
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": "https://www.fisio2000.it/#clinic-genova",
+        "name": "FISIO2000 Genova",
+        "url": "https://www.fisio2000.it/",
+        "telephone": "+393467643906",
+        "email": "info@fisio2000.it",
+        "parentOrganization": {
+          "@id": "https://www.fisio2000.it/#clinic"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via Trebisonda, 2/A",
+          "addressLocality": "Genova",
+          "addressRegion": "GE",
+          "postalCode": "16129",
+          "addressCountry": "IT"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.40096607813994,
+          "longitude": 8.954430314795774
+        },
+        "availableService": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "Riabilitazione sportiva"
           },
           {
-            "@type": "MedicalClinic",
-            "@id": "https://www.fisio2000.it/#clinic-genova",
-            "name": "FISIO2000 Genova",
-            "url": "https://www.fisio2000.it/",
-            "telephone": "+393467643906",
-            "email": "info@fisio2000.it",
-            "parentOrganization": { "@id": "https://www.fisio2000.it/#clinic" },
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "Via Trebisonda, 2/A",
-              "addressLocality": "Genova",
-              "addressRegion": "GE",
-              "postalCode": "16129",
-              "addressCountry": "IT"
-            },
-            "geo": {
-              "@type": "GeoCoordinates",
-              "latitude": 44.40096607813994,
-              "longitude": 8.954430314795774
-            },
-            "availableService": [
-              {
-                "@type": "MedicalTherapy",
-                "name": "Riabilitazione sportiva"
-              },
-              {
-                "@type": "MedicalTherapy",
-                "name": "Terapia manuale"
-              },
-              {
-                "@type": "MedicalTherapy",
-                "name": "Trattamento disturbi cranio-cervicali"
-              },
-              {
-                "@type": "MedicalTherapy",
-                "name": "Gestione del dolore persistente"
-              },
-              {
-                "@type": "MedicalTherapy",
-                "name": "Trattamento delle cefalee cervicali"
-              }
-            ]
+            "@type": "MedicalTherapy",
+            "name": "Terapia manuale"
           },
           {
-            "@type": "MedicalClinic",
-            "@id": "https://www.fisio2000.it/#clinic-savona",
-            "name": "FISIO2000 Savona",
-            "url": "https://www.fisio2000.it/",
-            "telephone": "+393467643906",
-            "email": "info@fisio2000.it",
-            "parentOrganization": { "@id": "https://www.fisio2000.it/#clinic" },
-            "address": {
-              "@type": "PostalAddress",
-              "streetAddress": "Via San Giovanni Bosco 3",
-              "addressLocality": "Savona",
-              "addressRegion": "SV",
-              "postalCode": "17100",
-              "addressCountry": "IT"
-            },
-            "geo": {
-              "@type": "GeoCoordinates",
-              "latitude": 44.3110003581204,
-              "longitude": 8.4769025
-            },
-            "availableService": [
-              {
-                "@type": "MedicalTherapy",
-                "name": "Riabilitazione sportiva"
-              },
-              {
-                "@type": "MedicalTherapy",
-                "name": "Terapia manuale"
-              },
-              {
-                "@type": "MedicalTherapy",
-                "name": "Trattamento disturbi cranio-cervicali"
-              },
-              {
-                "@type": "MedicalTherapy",
-                "name": "Gestione del dolore persistente"
-              },
-              {
-                "@type": "MedicalTherapy",
-                "name": "Trattamento delle cefalee cervicali"
-              }
-            ]
+            "@type": "MedicalTherapy",
+            "name": "Trattamento disturbi cranio-cervicali"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Gestione del dolore persistente"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Trattamento delle cefalee cervicali"
+          }
+        ]
+      },
+      {
+        "@type": "MedicalClinic",
+        "@id": "https://www.fisio2000.it/#clinic-savona",
+        "name": "FISIO2000 Savona",
+        "url": "https://www.fisio2000.it/",
+        "telephone": "+393467643906",
+        "email": "info@fisio2000.it",
+        "parentOrganization": {
+          "@id": "https://www.fisio2000.it/#clinic"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Via San Giovanni Bosco 3",
+          "addressLocality": "Savona",
+          "addressRegion": "SV",
+          "postalCode": "17100",
+          "addressCountry": "IT"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 44.3110003581204,
+          "longitude": 8.4769025
+        },
+        "availableService": [
+          {
+            "@type": "MedicalTherapy",
+            "name": "Riabilitazione sportiva"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Terapia manuale"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Trattamento disturbi cranio-cervicali"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Gestione del dolore persistente"
+          },
+          {
+            "@type": "MedicalTherapy",
+            "name": "Trattamento delle cefalee cervicali"
           }
         ]
       }
-    </script>
-
-  <!-- Open Graph -->
-  <meta property="og:type" content="website" />
-  <meta property="og:locale" content="it_IT" />
-  <meta property="og:site_name" content="FISIO2000" />
-  <meta property="og:title" content="Dott. Antonello Viceconti | FISIO2000" />
-  <meta property="og:description"
-    content="Dott. Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico a Genova e Savona. Riabilitazione muscoloscheletrica e sportiva." />
-  <meta property="og:url" content="https://www.fisio2000.it/" />
-  <meta property="og:image" content="https://www.fisio2000.it/assets/img/favicon/fisio2000-favicon.webp" />
-  <meta property="og:image:secure_url" content="https://www.fisio2000.it/assets/img/favicon/fisio2000-favicon.webp" />
-  <meta property="og:image:type" content="image/webp" />
-  <meta property="og:image:width" content="512" />
-  <meta property="og:image:height" content="256" />
-  <meta property="og:image:alt" content="FISIO2000" />
-
-  <!-- Twitter Card -->
-  <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Dott. Antonello Viceconti | FISIO2000" />
-  <meta name="twitter:description"
-    content="Dott. Antonello Viceconti, fisioterapista e terapista manipolativo ortopedico a Genova e Savona. Riabilitazione muscoloscheletrica e sportiva." />
-  <meta name="twitter:image" content="https://www.fisio2000.it/assets/img/favicon/fisio2000-favicon.webp" />
+    ]
+  }
+  </script>
+  <!-- /SEO -->
 
   <!-- Favicons -->
   <link href="assets/img/favicon/fisio2000-favicon.webp" rel="icon" type="image/webp" />
-  <link href="assets/img/apple-touch-icon/apple-touch-icon.webp" rel="apple-touch-icon" type="image/webp" />
+  <link href="assets/img/apple-touch-icon/apple-touch-icon.png" rel="apple-touch-icon" type="image/webp" />
 
   <!-- Fonts -->
   <link href="https://fonts.googleapis.com" rel="preconnect" />
@@ -170,6 +179,21 @@
   <link
     href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Outfit:wght@300;400;500;600;700&display=swap"
     rel="stylesheet" />
+
+  <!-- Noscript per casistica no js -->
+  <meta name="theme-color" content="#38565b">
+  <noscript>
+    <style>
+      #preloader {
+        display: none;
+      }
+
+      [data-aos] {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
@@ -187,7 +211,7 @@
       class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO2000 - Home">
         <div class="logo-lockup">
-          <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000" />
+          <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000" width="195" height="60" />
         </div>
       </a>
 
@@ -240,7 +264,7 @@
             <!-- Hero  Title -->
             <div class="hero-title" data-aos="fade-up" data-aos-delay="300">
               <h1 data-aos="fade-up" data-aos-delay="300">
-                Dott.Antonello Viceconti, PT, Ph.D.
+                Dott. Antonello Viceconti, PT, Ph.D.
               </h1>
             </div>
             <!-- End Hero Section Title -->
@@ -329,12 +353,14 @@
           </address>
         </div>
       </div>
-      <div class="legal text-center">
+
+      <nav class="legal text-center" aria-label="Informative">
         <p>
           <a href="cookie-policy.html">Cookie Policy</a> |
           <a href="privacy-policy.html">Privacy Policy</a>
         </p>
-      </div>
+      </nav>
+      
       <div class="copyright text-center">
         <p>
           ©
@@ -354,7 +380,7 @@
   <div id="preloader"></div>
 
   <!-- Cookie Banner -->
-  <div id="cb-cookie-banner" class="alert alert-dark text-center mb-0" role="alert">
+  <div id="cb-cookie-banner" class="alert alert-dark text-center mb-0" role="region" aria-label="Informativa cookie">
     <span>Questo sito utilizza unicamente cookie tecnici. Per saperne di più
       accedi alla
       <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
