@@ -265,7 +265,7 @@
    * Evidenziazione della voce "Contatti"
    */
   const contactLink = document.querySelector('#navmenu a[href="#footer"]');
-  const pageLink = document.querySelector('#navmenu a[aria-current="page"]');
+  const pageLink = document.querySelector('#navmenu a[aria-current="page"], #navmenu a.active');
   const footer = document.querySelector('#footer');
 
   if (contactLink && pageLink && footer) {

@@ -13,11 +13,11 @@ const path = require('path');
 
 const ROOT = path.resolve(__dirname, '..');
 const SORGENTE = 'index.html';
-// Pagine di dettaglio: quale voce di menu evidenziare
-const GENITORE = { 'service-details.html': 'services.html' };
 
 const BLOCCHI = {
+  'robots': /<meta name="robots"[^>]*>(\s*<!-- <meta name="robots"[^>]*> -->)?/,
   'favicon e font': /<!-- Favicons -->[\s\S]*?(?=<!-- Vendor CSS Files -->)/,
+  'css': /<!-- Vendor CSS Files -->[\s\S]*?<link href="assets\/css\/main\.css"[^>]*>/,
   'skip link': /<a class="skip-link"[\s\S]*?<\/a>/,
   'header': /<header id="header"[\s\S]*?<\/header>/,
   'footer': /<footer id="footer"[\s\S]*?<\/footer>/,
@@ -25,10 +25,13 @@ const BLOCCHI = {
   'preloader': /<div id="preloader">\s*<\/div>/,
   // il banner non deve contenere altri <div>
   'cookie banner': /<div id="cb-cookie-banner"[\s\S]*?<\/div>/,
+  'js': /<!-- Vendor JS Files -->[\s\S]*?<script src="assets\/js\/main\.js"[^>]*><\/script>/,
 };
 
-// Se la pagina non ha un blocco, viene inserito dopo questo riferimento
+// Se la pagina non ha un blocco, viene inserito dopo questo riferimento.
+// 'css' e 'js' non hanno riferimento: meglio un avviso che caricare due volte.
 const DOPO = {
+  'robots': /<meta[^>]*name="viewport"[^>]*>/,
   'skip link': /<body[^>]*>/,
   'header': BLOCCHI['skip link'],
   'footer': /<\/main>/,
@@ -46,7 +49,8 @@ function inserisciDopo(html, trovato, testo) {
 
 function voceAttiva(header, pagina) {
   const pulito = header.replaceAll(' class="active" aria-current="page"', '');
-  const voce = GENITORE[pagina] || pagina;
+  // Le pagine services-*.html evidenziano la voce "Servizi"
+  const voce = pagina.startsWith('services-') ? 'services.html' : pagina;
   const attributi = ' class="active"' + (voce === pagina ? ' aria-current="page"' : '');
   return pulito.replace(`<li><a href="${voce}">`, `<li><a href="${voce}"${attributi}>`);
 }
