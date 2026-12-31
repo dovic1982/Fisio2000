@@ -4,8 +4,8 @@
  * di ogni pagina, raccolti tra <!-- SEO --> e <!-- /SEO -->.
  * I testi si modificano QUI, poi si rilancia lo script.
  *
- *   node tools/genera-seo.js --prova   // mostra cosa cambierebbe
- *   node tools/genera-seo.js           // aggiorna i file
+ *   node scripts/genera-seo.js --prova   // mostra cosa cambierebbe
+ *   node scripts/genera-seo.js           // aggiorna i file
  */
 'use strict';
 

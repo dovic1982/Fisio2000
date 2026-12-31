@@ -3,8 +3,8 @@
  * Copia le parti comuni di index.html in tutte le altre pagine .html del sito.
  *
  * Uso (dalla radice del progetto):
- *   node tools/aggiorna-comuni.js --prova   // mostra cosa cambierebbe
- *   node tools/aggiorna-comuni.js           // aggiorna i file
+ *   node scripts/aggiorna-comuni.js --prova   // mostra cosa cambierebbe
+ *   node scripts/aggiorna-comuni.js           // aggiorna i file
  */
 'use strict';
 

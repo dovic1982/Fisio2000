@@ -2,8 +2,8 @@
 /*
  * Rigenera sitemap.xml con le pagine .html presenti nella radice del sito.
  *
- *   node tools/genera-sitemap.js --prova   // mostra il risultato senza scrivere
- *   node tools/genera-sitemap.js           // scrive sitemap.xml
+ *   node scripts/genera-sitemap.js --prova   // mostra il risultato senza scrivere
+ *   node scripts/genera-sitemap.js           // scrive sitemap.xml
  */
 'use strict';
 

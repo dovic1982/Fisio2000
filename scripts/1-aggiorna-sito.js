@@ -2,8 +2,8 @@
 /*
  * Lancia in sequenza gli script di manutenzione del sito.
  *
- *   node tools/aggiorna-sito.js --prova   // mostra cosa cambierebbe
- *   node tools/aggiorna-sito.js           // aggiorna i file
+ *   node scripts/1-aggiorna-sito.js --prova      // mostra cosa cambierebbe
+ *   node scripts/1-aggiorna-sito.js              // aggiorna i file
  */
 'use strict';
 
