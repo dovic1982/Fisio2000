@@ -2,16 +2,18 @@
 /*
  * Lancia in sequenza gli script di manutenzione del sito.
  *
- *   node scripts/1-aggiorna-sito.js --prova      // mostra cosa cambierebbe
- *   node scripts/1-aggiorna-sito.js              // aggiorna i file
+ *   node scripts/1-aggiorna-sito.js --prova   // mostra cosa cambierebbe
+ *   node scripts/1-aggiorna-sito.js           // aggiorna i file
  */
 'use strict';
 
 const { execFileSync } = require('child_process');
 const path = require('path');
 
-// L'ordine conta: la sitemap va generata per ultima
-const PASSI = ['aggiorna-comuni.js', 'genera-seo.js', 'genera-sitemap.js'];
+// L'ordine conta: sitemap e llms.txt leggono le pagine già aggiornate
+const PASSI = [
+  'aggiorna-comuni.js', 'genera-seo.js', 'genera-sitemap.js', 'genera-robots.js', 'genera-llms.js',
+];
 const opzioni = process.argv.slice(2);
 
 // Un refuso (es. --prva) non deve far partire l'aggiornamento vero
