@@ -90,7 +90,6 @@
     }
   }
 
-  @include mobile.contact-compact;
 
   .contact-form {
     background-color: var(--surface-color);
@@ -153,4 +152,6 @@
       }
     }
   }
+
+  @include mobile.contact-compact;
 }

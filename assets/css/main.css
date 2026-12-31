@@ -343,7 +343,7 @@ h6 {
   background: color-mix(in srgb, var(--accent-strong-color), black 10%);
   transform: translateY(-2px);
 }
-@media (max-width: 1200px) {
+@media (max-width: 1199px) {
   .header {
     padding-top: 0;
   }
@@ -1962,6 +1962,20 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 .services .service-link:hover {
   color: var(--accent-color);
 }
+.services .section-title {
+  padding: 40px 0;
+}
+.services .section-title p {
+  padding: 20px 0;
+  text-align: left;
+}
+.services .row {
+  margin-bottom: 3rem;
+}
+.services .service-item {
+  margin-bottom: 0;
+  text-align: left;
+}
 @media (max-width: 767.98px) {
   .services .service-item {
     padding: 1.5rem;
@@ -2005,20 +2019,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .services .service-link {
     justify-content: center;
   }
-}
-.services .section-title {
-  padding: 40px 0;
-}
-.services .section-title p {
-  padding: 20px 0;
-  text-align: left;
-}
-.services .row {
-  margin-bottom: 3rem;
-}
-.services .service-item {
-  margin-bottom: 0;
-  text-align: left;
 }
 
 /*--------------------------------------------------------------
@@ -2965,16 +2965,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 .contact .info-item .content p:last-child {
   margin-bottom: 0;
 }
-@media (max-width: 380px) {
-  .contact .info-box,
-  .contact .contact-form {
-    padding: 1rem;
-  }
-  .contact .info-item .icon-box {
-    width: 2.75rem;
-    height: 2.75rem;
-  }
-}
 .contact .contact-form {
   background-color: var(--surface-color);
   padding: 3rem;
@@ -3035,6 +3025,16 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   color: var(--accent-button-text-color);
   font-weight: 500;
   transform: translateY(-2px);
+}
+@media (max-width: 380px) {
+  .contact .info-box,
+  .contact .contact-form {
+    padding: 1rem;
+  }
+  .contact .info-item .icon-box {
+    width: 2.75rem;
+    height: 2.75rem;
+  }
 }
 
 /*--------------------------------------------------------------
