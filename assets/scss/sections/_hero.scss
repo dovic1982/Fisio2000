@@ -14,11 +14,8 @@
 
   .hero-content {
     h1 {
-      font-size: clamp(1.75rem, 3.2vw, 2.5rem);
-      font-weight: 400;
       margin-top: 0;
       margin-bottom: 2rem;
-      line-height: 1.2;
     }
 
    .hero-title {
@@ -33,8 +30,6 @@
     }
 
     .hero-subtitle {
-      font-size: clamp(1.05rem, 1.8vw, 1.1rem);
-      line-height: 1.5;
       margin-bottom: 2rem;
 
       .highlight {
@@ -44,8 +39,6 @@
     }
 
     h2 {
-      font-size: clamp(1.25rem, 2vw, 1.5rem);
-      font-weight: 400;
       margin-bottom: 2rem;
       color: color-mix(in srgb, var(--default-color), transparent 20%);
 
@@ -56,7 +49,7 @@
     }
 
     p {
-      font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
+      font-size: 1rem;
       line-height: 1.5;
       text-align: left;
       margin-bottom: 1rem;
@@ -99,7 +92,7 @@
       align-items: center;
       justify-content: center;
       gap: 0.5rem;
-      font-size: clamp(0.9375rem, calc(0.9rem + 0.15vw), 0.8rem);
+      font-size: 0.9375rem;
       padding: 12px 18px;
       border-radius: 50px;
       font-weight: 500;
@@ -124,7 +117,7 @@
         border-color: var(--accent-color);
 
         &:hover {
-          background: color-mix(in srgb, #a4e8d8, black 10%);
+          background: color-mix(in srgb, var(--accent-color), black 10%);
           color: var(--accent-button-text-color);
         }
       }

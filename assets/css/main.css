@@ -150,7 +150,7 @@ h1 {
 h2 {
   font-size: clamp(1.45rem, 1.5vw, 1.6rem);
   font-weight: 500;
-  line-height: 1.4;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 
@@ -164,12 +164,12 @@ h3 {
 h4 {
   font-size: clamp(1rem, 1vw, 1.025rem);
   font-weight: 300;
-  line-height: 1.4;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 
 h5 {
-  font-size: clamp(0.875rem, 0.9vw, 0.875rem);
+  font-size: 0.875rem;
   font-weight: 200;
   line-height: 1.5;
   overflow-wrap: anywhere;
@@ -183,24 +183,6 @@ h6 {
 }
 
 @media (max-width: 380px) {
-  h1 {
-    font-size: 1.75rem !important;
-  }
-  h2 {
-    font-size: 1.625rem !important;
-  }
-  h3 {
-    font-size: 1.375rem !important;
-  }
-  h4 {
-    font-size: 1.125rem !important;
-  }
-  h5 {
-    font-size: 1rem !important;
-  }
-  h6 {
-    font-size: 0.875rem !important;
-  }
   p,
   li,
   a,
@@ -298,9 +280,7 @@ h6 {
   object-fit: contain;
 }
 .header .logo h1 {
-  font-size: 24px;
   margin: 0;
-  font-weight: 400;
   color: var(--heading-color);
 }
 .header .header-social-links {
@@ -901,45 +881,6 @@ h6 {
   }
 }
 /*--------------------------------------------------------------
-# Global Page Titles & Breadcrumbs
---------------------------------------------------------------*/
-.page-title {
-  color: var(--default-color);
-  background-color: var(--background-color);
-  position: relative;
-}
-.page-title .heading {
-  padding: 80px 0;
-  border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
-}
-.page-title .heading h1 {
-  font-size: clamp(1.75rem, 4vw, 2.375rem);
-  font-weight: 700;
-}
-.page-title nav {
-  background-color: color-mix(in srgb, var(--default-color), transparent 96%);
-  padding: 20px 0;
-}
-.page-title nav ol {
-  display: flex;
-  flex-wrap: wrap;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 1rem);
-  font-weight: 400;
-}
-.page-title nav ol li + li {
-  padding-left: 10px;
-}
-.page-title nav ol li + li::before {
-  content: "/";
-  display: inline-block;
-  padding-right: 10px;
-  color: color-mix(in srgb, var(--default-color), transparent 70%);
-}
-
-/*--------------------------------------------------------------
 # Breadcrumb
 --------------------------------------------------------------*/
 .fisio-breadcrumb-pill {
@@ -996,9 +937,6 @@ section,
   position: relative;
 }
 .section-title h2 {
-  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
-  font-weight: 400;
-  line-height: 1.2;
   color: var(--heading-color);
   margin-bottom: 1.5rem;
   letter-spacing: -1px;
@@ -1014,7 +952,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   }
 }
 .section-title p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
+  font-size: 1rem;
   line-height: 1.5;
   color: color-mix(in srgb, var(--default-color), transparent 25%);
   max-width: 1000px;
@@ -1047,11 +985,8 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   }
 }
 .hero .hero-content h1 {
-  font-size: clamp(1.75rem, 3.2vw, 2.5rem);
-  font-weight: 400;
   margin-top: 0;
   margin-bottom: 2rem;
-  line-height: 1.2;
 }
 .hero .hero-content .hero-title {
   font-size: clamp(1.05rem, 1.8vw, 1.3rem);
@@ -1063,8 +998,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   position: relative;
 }
 .hero .hero-content .hero-subtitle {
-  font-size: clamp(1.05rem, 1.8vw, 1.1rem);
-  line-height: 1.5;
   margin-bottom: 2rem;
 }
 .hero .hero-content .hero-subtitle .highlight {
@@ -1072,8 +1005,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   position: relative;
 }
 .hero .hero-content h2 {
-  font-size: clamp(1.25rem, 2vw, 1.5rem);
-  font-weight: 400;
   margin-bottom: 2rem;
   color: color-mix(in srgb, var(--default-color), transparent 20%);
 }
@@ -1082,7 +1013,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   font-weight: 600;
 }
 .hero .hero-content p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
+  font-size: 1rem;
   line-height: 1.5;
   text-align: left;
   margin-bottom: 1rem;
@@ -1117,7 +1048,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   align-items: center;
   justify-content: center;
   gap: 0.5rem;
-  font-size: clamp(0.9375rem, 0.9rem + 0.15vw, 0.8rem);
+  font-size: 0.9375rem;
   padding: 12px 18px;
   border-radius: 50px;
   font-weight: 500;
@@ -1140,7 +1071,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   border-color: var(--accent-color);
 }
 .hero .hero-actions .btn.btn-outline:hover {
-  background: color-mix(in srgb, #a4e8d8, black 10%);
+  background: color-mix(in srgb, var(--accent-color), black 10%);
   color: var(--accent-button-text-color);
 }
 
@@ -1223,9 +1154,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 --------------------------------------------------------------*/
 .about .intro-content .headline {
   font-family: var(--heading-font);
-  font-weight: 300;
-  line-height: 1.2;
-  font-size: clamp(22px, 2.5vw, 32px);
   margin: 0 0 30px 0;
 }
 .about .intro-content .subheadline {
@@ -1242,7 +1170,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 24px;
 }
 .about .intro-content p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
+  font-size: 1rem;
   line-height: 1.5;
   margin-bottom: 24px;
   color: color-mix(in srgb, var(--default-color), transparent 30%);
@@ -1260,7 +1188,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 .about .intro-content .cta-group a {
   text-decoration: none;
   transition: 0.3s ease-in-out;
-  font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.8rem);
+  font-size: 0.875rem;
 }
 .about .intro-content .cta-group .btn-ghost {
   display: inline-flex;
@@ -1356,9 +1284,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   display: inline-block;
 }
 .about .skill-item h3 {
-  font-size: 16px;
   margin-bottom: 6px;
-  font-weight: 500;
 }
 .about .skill-item p {
   margin: 0;
@@ -1383,8 +1309,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 6px;
 }
 .about .timeline-item h4 {
-  font-size: 18px;
-  font-weight: 400;
   margin: 0 0 6px;
 }
 .about .timeline-item p {
@@ -1477,175 +1401,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 /*--------------------------------------------------------------
-# Skills Section
---------------------------------------------------------------*/
-.skills .skill-box {
-  background-color: var(--surface-color);
-  padding: 2rem;
-  border-radius: 8px;
-  box-shadow: 0 0 20px rgba(0, 0, 0, 0.05);
-}
-.skills .skill-box h3 {
-  font-size: 1.2rem;
-  margin-bottom: 1rem;
-  font-weight: 600;
-}
-.skills .skill-box p {
-  font-size: 0.9rem;
-  margin-bottom: 0.8rem;
-  opacity: 0.6;
-}
-.skills .skill-box .progress {
-  background-color: color-mix(in srgb, var(--accent-color), transparent 85%);
-  border-radius: 50px;
-  height: 8px;
-  margin-top: 5px;
-  overflow: hidden;
-}
-.skills .skill-box .progress .progress-bar {
-  background-color: var(--accent-color);
-  height: 100%;
-  position: relative;
-  border-radius: 50px;
-  transition: 0.9s;
-  width: 1px;
-}
-
-/*--------------------------------------------------------------
-# Stats Section
---------------------------------------------------------------*/
-.stats .avatars {
-  position: relative;
-}
-.stats .avatars img {
-  width: 60px;
-  height: 60px;
-  border: 3px solid var(--accent-color);
-  margin-right: -15px;
-  transition: transform 0.3s ease;
-}
-.stats .avatars img:hover {
-  transform: translateY(-5px);
-  z-index: 2;
-}
-.stats .counters h2 {
-  color: var(--heading-color);
-  font-size: 48px;
-  font-weight: 700;
-  margin-bottom: 10px;
-}
-.stats .counters h2 span {
-  display: inline-block;
-}
-.stats .counters p {
-  color: var(--default-color);
-  font-size: 18px;
-  margin: 0;
-  opacity: 0.9;
-}
-@media (max-width: 991px) {
-  .stats .row {
-    text-align: center;
-  }
-  .stats .avatars {
-    justify-content: center;
-    margin-bottom: 40px;
-  }
-  .stats .counters h2 {
-    font-size: 36px;
-  }
-  .stats .counters p {
-    font-size: 16px;
-  }
-  .stats .counters .col-md-4 {
-    margin-bottom: 30px;
-  }
-  .stats .counters .col-md-4:last-child {
-    margin-bottom: 0;
-  }
-}
-@media (max-width: 576px) {
-  .stats {
-    padding: 60px 0;
-  }
-  .stats .avatars {
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .stats .avatars img {
-    margin: 0 -8px;
-  }
-}
-
-/*--------------------------------------------------------------
-# Testimonials Section
---------------------------------------------------------------*/
-.testimonials .testimonials-carousel,
-.testimonials .testimonials-slider {
-  overflow: hidden;
-}
-.testimonials .testimonial-item .testimonial-content {
-  border-left: 3px solid var(--accent-color);
-  padding-left: 30px;
-}
-.testimonials .testimonial-item .testimonial-img {
-  border-radius: 50%;
-  border: 4px solid var(--background-color);
-  margin: 0 auto;
-}
-.testimonials .testimonial-item h3 {
-  font-size: 20px;
-  font-weight: bold;
-  margin: 10px 0 5px 0;
-}
-.testimonials .testimonial-item h4 {
-  font-size: 14px;
-  color: color-mix(in srgb, var(--default-color), transparent 40%);
-  margin: 0 0 10px 0;
-}
-.testimonials .testimonial-item .stars i {
-  color: #ffc107;
-  margin: 0 1px;
-}
-.testimonials .testimonial-item .quote-icon-left,
-.testimonials .testimonial-item .quote-icon-right {
-  color: color-mix(in srgb, var(--accent-color), transparent 50%);
-  font-size: 26px;
-  line-height: 0;
-}
-.testimonials .testimonial-item .quote-icon-left {
-  display: inline-block;
-  left: -5px;
-  position: relative;
-}
-.testimonials .testimonial-item .quote-icon-right {
-  display: inline-block;
-  right: -5px;
-  position: relative;
-  top: 10px;
-  transform: scale(-1, -1);
-}
-.testimonials .testimonial-item p {
-  font-style: italic;
-}
-.testimonials .swiper-wrapper {
-  height: auto;
-}
-.testimonials .swiper-pagination {
-  margin-top: 30px;
-  position: relative;
-}
-.testimonials .swiper-pagination .swiper-pagination-bullet {
-  width: 12px;
-  height: 12px;
-  background-color: color-mix(in srgb, var(--default-color), transparent 85%);
-  opacity: 1;
-}
-.testimonials .swiper-pagination .swiper-pagination-bullet-active {
-  background-color: var(--accent-color);
-}
-
-/*--------------------------------------------------------------
 # Resume Section
 --------------------------------------------------------------*/
 .resume .section-title {
@@ -1670,7 +1425,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 .resume .section-title .cv-download a {
   text-decoration: none;
   transition: 0.3s ease-in-out;
-  font-size: clamp(0.875rem, 0.84rem + 0.12vw, 0.8rem);
+  font-size: 0.875rem;
 }
 .resume .section-title .cv-download .btn-ghost {
   display: inline-flex;
@@ -1721,8 +1476,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 2rem;
 }
 .resume .resume-item .resume-title {
-  font-size: 1.75rem;
-  font-weight: 700;
   margin-bottom: 1.5rem;
   padding-bottom: 1.5rem;
   position: relative;
@@ -1768,8 +1521,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   border: 2px solid var(--accent-color);
 }
 .resume .resume-item article h4 {
-  font-size: 1.25rem;
-  font-weight: 600;
   margin-bottom: 0.5rem;
   color: var(--heading-color);
 }
@@ -1810,8 +1561,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 2rem;
 }
 .resume .skill-item h4 {
-  font-size: 1rem;
-  font-weight: 600;
   margin-bottom: 0.75rem;
   color: var(--heading-color);
 }
@@ -1933,9 +1682,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   flex-grow: 1;
 }
 .services .service-content h2 {
-  font-size: 1.4rem;
   margin-bottom: 1rem;
-  font-weight: 700;
   color: var(--heading-color);
 }
 .services .service-content p {
@@ -1990,7 +1737,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     font-size: 1.5rem;
   }
   .services .service-content h2 {
-    font-size: 1.2rem;
     margin-bottom: 0.75rem;
   }
   .services .service-content p {
@@ -2048,9 +1794,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   font-weight: 300;
 }
 .service-details .service-hero h1 {
-  font-size: 3.5rem;
-  font-weight: 300;
-  line-height: 1.2;
   margin-bottom: 1.5rem;
   color: var(--heading-color);
   letter-spacing: -0.02em;
@@ -2060,7 +1803,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 2.2rem;
 }
 .service-details .service-hero .service-description p {
-  font-size: clamp(1rem, 0.94rem + 0.25vw, 1rem);
+  font-size: 1rem;
   line-height: 1.4;
   color: color-mix(in srgb, var(--default-color), transparent 25%);
   margin-bottom: 0px;
@@ -2084,8 +1827,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 5rem;
 }
 .service-details .service-narrative h3 {
-  font-size: 2rem;
-  font-weight: 300;
   margin-bottom: 2rem;
   color: var(--heading-color);
   letter-spacing: -0.01em;
@@ -2130,8 +1871,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   color: var(--accent-button-text-color);
 }
 .service-details .benefits-grid .benefit-card h4 {
-  font-size: 1.2rem;
-  font-weight: 400;
   margin-bottom: 1rem;
   color: var(--heading-color);
 }
@@ -2145,8 +1884,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 4rem;
 }
 .service-details .timeline-section h3 {
-  font-size: 2rem;
-  font-weight: 300;
   margin-bottom: 3rem;
   color: var(--heading-color);
   letter-spacing: -0.01em;
@@ -2191,8 +1928,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   color: var(--accent-color);
 }
 .service-details .timeline-section .timeline .timeline-item .timeline-content h4 {
-  font-size: 1.3rem;
-  font-weight: 400;
   margin-bottom: 0.75rem;
   color: var(--heading-color);
 }
@@ -2232,8 +1967,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   border-color: var(--accent-color);
 }
 .service-details .overview-card .overview-header h4 {
-  font-size: 1.4rem;
-  font-weight: 400;
   margin-bottom: 2rem;
   color: var(--heading-color);
 }
@@ -2303,8 +2036,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   object-fit: cover;
 }
 .service-details .success-story .story-author .author-details h5 {
-  font-size: 1rem;
-  font-weight: 500;
   margin-bottom: 0.25rem;
   color: var(--heading-color);
 }
@@ -2345,8 +2076,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 2rem;
 }
 .service-details .consultation-form .form-header h4 {
-  font-size: 1.4rem;
-  font-weight: 400;
   margin-bottom: 0.75rem;
   color: var(--heading-color);
 }
@@ -2422,9 +2151,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   font-size: 0.9rem;
 }
 @media (max-width: 768px) {
-  .service-details .service-hero h1 {
-    font-size: 2.5rem;
-  }
   .service-details .service-hero .service-description {
     font-size: 1.1rem;
   }
@@ -2467,425 +2193,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 
 /*--------------------------------------------------------------
-# Portfolio Section
---------------------------------------------------------------*/
-.portfolio .portfolio-filters {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 30px;
-  padding: 0;
-  list-style: none;
-}
-.portfolio .portfolio-filters li {
-  padding: 8px 20px;
-  font-size: 0.95rem;
-  font-weight: 500;
-  border-radius: 30px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
-  color: var(--accent-color);
-}
-.portfolio .portfolio-filters li:hover {
-  background-color: var(--accent-color);
-  color: var(--accent-button-text-color);
-}
-.portfolio .portfolio-filters li.filter-active {
-  background-color: var(--accent-color);
-  color: var(--accent-button-text-color);
-}
-.portfolio .portfolio-card {
-  background-color: var(--surface-color);
-  border-radius: 10px;
-  overflow: hidden;
-  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
-  margin-bottom: 30px;
-  transition: all 0.3s ease;
-}
-.portfolio .portfolio-card:hover {
-  transform: translateY(-10px);
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
-}
-.portfolio .portfolio-card:hover .portfolio-img .portfolio-overlay {
-  opacity: 1;
-}
-.portfolio .portfolio-card:hover .portfolio-img img {
-  transform: scale(1.1);
-}
-.portfolio .portfolio-card .portfolio-img {
-  position: relative;
-  overflow: hidden;
-}
-.portfolio .portfolio-card .portfolio-img img {
-  width: 100%;
-  height: auto;
-  transition: transform 0.5s ease;
-}
-.portfolio .portfolio-card .portfolio-img .portfolio-overlay {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.6);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 15px;
-  opacity: 0;
-  transition: all 0.3s ease;
-}
-.portfolio .portfolio-card .portfolio-img .portfolio-overlay a {
-  width: 45px;
-  height: 45px;
-  background-color: var(--accent-strong-color);
-  color: var(--accent-button-text-color);
-  border-radius: 50%;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1.2rem;
-  transition: all 0.3s ease;
-}
-.portfolio .portfolio-card .portfolio-img .portfolio-overlay a:hover {
-  background-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
-  transform: translateY(-2px);
-}
-.portfolio .portfolio-card .portfolio-info {
-  padding: 20px;
-}
-.portfolio .portfolio-card .portfolio-info h4 {
-  font-size: 1.2rem;
-  font-weight: 700;
-  margin-bottom: 5px;
-  color: var(--heading-color);
-}
-.portfolio .portfolio-card .portfolio-info p {
-  font-size: 0.9rem;
-  color: var(--default-color);
-  margin-bottom: 10px;
-}
-.portfolio .portfolio-card .portfolio-info .portfolio-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-}
-.portfolio .portfolio-card .portfolio-info .portfolio-tags span {
-  font-size: 0.8rem;
-  padding: 4px 12px;
-  border-radius: 20px;
-  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
-  color: var(--accent-color);
-}
-.portfolio .btn-primary {
-  background-color: var(--accent-strong-color);
-  border-color: var(--accent-strong-color);
-  color: var(--accent-button-text-color);
-  padding: 12px 30px;
-  font-weight: 600;
-  border-radius: 5px;
-  transition: all 0.3s ease;
-}
-.portfolio .btn-primary:hover {
-  background-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
-  border-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
-  transform: translateY(-2px);
-}
-
-/*--------------------------------------------------------------
-# Portfolio Details Section
---------------------------------------------------------------*/
-.portfolio-details {
-  --section-spacing: 2.5rem;
-}
-.portfolio-details .portfolio-details-media {
-  position: relative;
-}
-.portfolio-details .portfolio-details-media .main-image {
-  margin-bottom: 1rem;
-  border-radius: 20px;
-  overflow: hidden;
-  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
-}
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider {
-  position: relative;
-}
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-wrapper {
-  height: auto !important;
-}
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-slide img {
-  aspect-ratio: 3 / 2;
-  object-fit: cover;
-  width: 100%;
-}
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-button-next,
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-button-prev {
-  background-color: var(--contrast-color);
-  width: 40px;
-  height: 40px;
-  border-radius: 50%;
-  transition: all 0.3s ease;
-}
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-button-next:after,
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-button-prev:after {
-  font-size: 16px;
-  color: var(--accent-color);
-  font-weight: bold;
-}
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-button-next:hover,
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-button-prev:hover {
-  background-color: var(--accent-color);
-}
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-button-next:hover:after,
-.portfolio-details .portfolio-details-media .main-image .portfolio-details-slider .swiper-button-prev:hover:after {
-  color: var(--accent-button-text-color);
-}
-.portfolio-details .portfolio-details-media .thumbnail-grid img {
-  height: 80px;
-  object-fit: cover;
-  border-radius: 8px;
-  cursor: pointer;
-  transition: all 0.3s ease;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
-}
-.portfolio-details .portfolio-details-media .thumbnail-grid img:hover {
-  transform: translateY(-5px);
-  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
-}
-.portfolio-details .portfolio-details-media .tech-stack-badges {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
-  margin-top: 1.5rem;
-}
-.portfolio-details .portfolio-details-media .tech-stack-badges span {
-  display: inline-block;
-  padding: 6px 12px;
-  font-size: 13px;
-  font-weight: 500;
-  border-radius: 20px;
-  background-color: color-mix(in srgb, var(--heading-color), transparent 85%);
-  color: var(--heading-color);
-  transition: all 0.3s ease;
-}
-.portfolio-details .portfolio-details-media .tech-stack-badges span:hover {
-  background-color: var(--accent-color);
-  color: var(--accent-button-text-color);
-  transform: translateY(-2px);
-}
-.portfolio-details .portfolio-details-content {
-  padding: 0 0 0 2rem;
-  height: 100%;
-  display: flex;
-  flex-direction: column;
-}
-.portfolio-details .portfolio-details-content .project-meta {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  margin-bottom: 1.5rem;
-}
-.portfolio-details .portfolio-details-content .project-meta .badge-wrapper .project-badge {
-  display: inline-block;
-  padding: 8px 16px;
-  background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
-  color: var(--accent-color);
-  border-radius: 30px;
-  font-weight: 600;
-  font-size: 14px;
-}
-.portfolio-details .portfolio-details-content .project-meta .date-client {
-  display: flex;
-  gap: 1.5rem;
-}
-.portfolio-details .portfolio-details-content .project-meta .date-client .meta-item {
-  display: flex;
-  align-items: center;
-  font-size: 14px;
-  color: color-mix(in srgb, var(--default-color), transparent 30%);
-}
-.portfolio-details .portfolio-details-content .project-meta .date-client .meta-item i {
-  margin-right: 6px;
-  color: var(--accent-color);
-}
-.portfolio-details .portfolio-details-content .project-title {
-  font-size: 2.2rem;
-  margin-bottom: 1rem;
-  font-weight: 700;
-  line-height: 1.2;
-  color: var(--heading-color);
-}
-.portfolio-details .portfolio-details-content .project-website {
-  display: flex;
-  align-items: center;
-  margin-bottom: 1.5rem;
-}
-.portfolio-details .portfolio-details-content .project-website i {
-  font-size: 22px;
-  color: var(--accent-color);
-  margin-right: 8px;
-}
-.portfolio-details .portfolio-details-content .project-website a {
-  font-weight: 500;
-  transition: all 0.3s;
-}
-.portfolio-details .portfolio-details-content .project-website a:hover {
-  letter-spacing: 0.5px;
-}
-.portfolio-details .portfolio-details-content .project-overview {
-  margin-bottom: var(--section-spacing);
-}
-.portfolio-details .portfolio-details-content .project-overview .lead {
-  font-size: 1.1rem;
-  line-height: 1.5;
-  color: color-mix(in srgb, var(--default-color), transparent 15%);
-  margin-bottom: 1.5rem;
-}
-.portfolio-details .portfolio-details-content .project-overview .project-accordion .accordion-item {
-  border: none;
-  background: none;
-  margin-bottom: 10px;
-}
-.portfolio-details .portfolio-details-content .project-overview .project-accordion .accordion-item .accordion-header .accordion-button {
-  padding: 1rem;
-  font-weight: 600;
-  font-size: 1rem;
-  color: var(--heading-color);
-  background-color: color-mix(in srgb, var(--surface-color), transparent 70%);
-  border-radius: 8px !important;
-  box-shadow: none;
-}
-.portfolio-details .portfolio-details-content .project-overview .project-accordion .accordion-item .accordion-header .accordion-button:not(.collapsed) {
-  background-color: var(--surface-color);
-  color: var(--accent-color);
-  border-bottom-left-radius: 0 !important;
-  border-bottom-right-radius: 0 !important;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.03);
-}
-.portfolio-details .portfolio-details-content .project-overview .project-accordion .accordion-item .accordion-header .accordion-button:not(.collapsed) i {
-  color: var(--accent-color);
-}
-.portfolio-details .portfolio-details-content .project-overview .project-accordion .accordion-item .accordion-header .accordion-button::after {
-  background-size: 14px;
-  width: 14px;
-  height: 14px;
-}
-.portfolio-details .portfolio-details-content .project-overview .project-accordion .accordion-item .accordion-header .accordion-button i {
-  font-size: 1.1rem;
-}
-.portfolio-details .portfolio-details-content .project-overview .project-accordion .accordion-item .accordion-body {
-  padding: 1rem;
-  background-color: var(--surface-color);
-  border-bottom-left-radius: 8px;
-  border-bottom-right-radius: 8px;
-}
-.portfolio-details .portfolio-details-content .project-overview .project-accordion .accordion-item .accordion-body p {
-  margin-bottom: 0;
-  color: color-mix(in srgb, var(--default-color), transparent 25%);
-  line-height: 1.5;
-}
-.portfolio-details .portfolio-details-content .project-features {
-  margin-bottom: var(--section-spacing);
-}
-.portfolio-details .portfolio-details-content .project-features h3 {
-  display: flex;
-  align-items: center;
-  font-size: 1.25rem;
-  margin-bottom: 1.2rem;
-}
-.portfolio-details .portfolio-details-content .project-features h3 i {
-  margin-right: 10px;
-  color: var(--accent-color);
-  font-size: 1.1em;
-}
-.portfolio-details .portfolio-details-content .project-features .feature-list {
-  list-style: none;
-  padding-left: 0;
-}
-.portfolio-details .portfolio-details-content .project-features .feature-list li {
-  display: flex;
-  align-items: center;
-  padding: 8px 0;
-  font-size: 15px;
-  color: color-mix(in srgb, var(--default-color), transparent 15%);
-}
-.portfolio-details .portfolio-details-content .project-features .feature-list li i {
-  color: var(--accent-color);
-  margin-right: 10px;
-  font-size: 1.1em;
-}
-.portfolio-details .portfolio-details-content .cta-buttons {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1rem;
-  margin-top: auto;
-}
-.portfolio-details .portfolio-details-content .cta-buttons .btn-view-project {
-  padding: 12px 28px;
-  background-color: var(--accent-strong-color);
-  color: var(--accent-button-text-color);
-  border-radius: 30px;
-  font-weight: 500;
-  transition: all 0.3s ease;
-}
-.portfolio-details .portfolio-details-content .cta-buttons .btn-view-project:hover {
-  background-color: color-mix(in srgb, var(--accent-strong-color), black 10%);
-  transform: translateY(-2px);
-}
-.portfolio-details .portfolio-details-content .cta-buttons .btn-next-project {
-  padding: 12px 28px;
-  background-color: #1F3438;
-  color: var(--accent-color);
-  border-radius: 30px;
-  font-weight: 500;
-  transition: all 0.3s ease;
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  border: 0;
-}
-.portfolio-details .portfolio-details-content .cta-buttons .btn-next-project i {
-  transition: transform 0.3s ease;
-}
-.portfolio-details .portfolio-details-content .cta-buttons .btn-next-project:hover {
-  background-color: color-mix(in srgb, #1F3438, black 10%);
-  transform: translateY(-2px);
-}
-@media (max-width: 1199.98px) {
-  .portfolio-details .portfolio-details-content {
-    padding-left: 1rem;
-  }
-}
-@media (max-width: 991.98px) {
-  .portfolio-details .portfolio-details-content {
-    padding: 2rem 0 0 0;
-  }
-  .portfolio-details .portfolio-details-content .cta-buttons {
-    margin-top: 2rem;
-  }
-}
-@media (max-width: 767.98px) {
-  .portfolio-details .project-meta {
-    flex-direction: column;
-    gap: 1rem;
-  }
-  .portfolio-details .project-meta .date-client {
-    flex-direction: column;
-    gap: 0.5rem;
-  }
-  .portfolio-details .cta-buttons {
-    flex-direction: column;
-    width: 100%;
-  }
-  .portfolio-details .cta-buttons a {
-    width: 100%;
-    text-align: center;
-  }
-}
-
-/*--------------------------------------------------------------
 # Contact Section
 --------------------------------------------------------------*/
 .contact .info-box {
@@ -2897,7 +2204,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 .contact .info-box h3 {
   color: var(--contrast-color);
-  font-size: 2rem;
   margin-bottom: 1rem;
   visibility: hidden;
 }
@@ -2953,9 +2259,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 .contact .info-item .content h4 {
   color: var(--contrast-color);
-  font-size: clamp(1rem, 0.95rem + 0.5vw, 1.25rem);
   margin-bottom: 0.5rem;
-  font-weight: 700;
 }
 .contact .info-item .content p {
   margin-bottom: 0.25rem;
@@ -2978,7 +2282,6 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   }
 }
 .contact .contact-form h3 {
-  font-size: 2rem;
   margin-bottom: 1rem;
 }
 @media (max-width: 768px) {
@@ -3081,7 +2384,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   transition: color 0.2s ease-in-out;
 }
 .cb-close-btn:hover, .cb-close-btn:focus {
-  color: #a4e8d8;
+  color: var(--accent-color);
 }
 
 /*--------------------------------------------------------------
@@ -3091,66 +2394,25 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   /* Add your styles here */
 }
 
-/* Global heading weight scale */
-h1 {
-  font-weight: 600 !important;
+@media (hover: none) {
+  .hero .hero-actions .btn.btn-primary {
+    background: color-mix(in srgb, var(--accent-strong-color), black 10%);
+    color: var(--accent-button-text-color);
+  }
+  .hero .hero-actions .btn.btn-outline {
+    background: color-mix(in srgb, var(--accent-color), black 10%);
+    color: var(--accent-button-text-color);
+  }
+  .services .service-link span {
+    opacity: 1;
+    transform: none;
+  }
+  .hero .hero-actions .btn:active,
+  .btn-ghost:active,
+  .btn-consultation:active {
+    transform: scale(0.97);
+  }
 }
-
-h2 {
-  font-weight: 500 !important;
-}
-
-h3 {
-  font-weight: 400 !important;
-}
-
-h4 {
-  font-weight: 300 !important;
-}
-
-h5 {
-  font-weight: 200 !important;
-}
-
-h6 {
-  font-weight: 100 !important;
-}
-
-.resume .resume-item article h4 {
-  font-weight: 500 !important;
-}
-
-/* Ensure heading sizes stay strictly hierarchical on desktop and mobile. */
-h1 {
-  font-size: clamp(1.75rem, 1.85vw, 2rem) !important;
-  line-height: 1.5 !important;
-}
-
-h2 {
-  font-size: clamp(1.45rem, 1.5vw, 1.6rem) !important;
-  line-height: 1.5 !important;
-}
-
-h3 {
-  font-size: clamp(1.2rem, 1.25vw, 1.28rem) !important;
-  line-height: 1.5 !important;
-}
-
-h4 {
-  font-size: clamp(1rem, 1vw, 1.025rem) !important;
-  line-height: 1.5 !important;
-}
-
-h5 {
-  font-size: 0.875rem !important;
-  line-height: 1.5 !important;
-}
-
-h6 {
-  font-size: 0.75rem !important;
-  line-height: 1.5 !important;
-}
-
 /*--------------------------------------------------------------
 # Regole mobile (va importato per ultimo)
 --------------------------------------------------------------*/

@@ -101,7 +101,7 @@ h1 {
 h2 {
   font-size: clamp(1.45rem, 1.5vw, 1.6rem);
   font-weight: 500;
-  line-height: 1.4;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 
@@ -115,12 +115,12 @@ h3 {
 h4 {
   font-size: clamp(1rem, 1vw, 1.025rem);
   font-weight: 300;
-  line-height: 1.4;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 
 h5 {
-  font-size: clamp(0.875rem, 0.9vw, 0.875rem);
+  font-size: 0.875rem;
   font-weight: 200;
   line-height: 1.5;
   overflow-wrap: anywhere;

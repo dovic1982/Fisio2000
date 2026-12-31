@@ -9,9 +9,6 @@
     
     .headline {
       font-family: var(--heading-font);
-      font-weight: 300;
-      line-height: 1.2;
-      font-size: clamp(22px, 2.5vw, 32px);
       margin: 0 0 30px 0;
     }
 
@@ -31,7 +28,7 @@
     }
 
     p {
-      font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1rem);
+      font-size: 1rem;
       line-height: 1.5;
       margin-bottom: 24px;
       color: color-mix(in srgb, var(--default-color), transparent 30%);
@@ -51,7 +48,7 @@
       a {
         text-decoration: none;
         transition: 0.3s ease-in-out;
-        font-size: clamp(0.875rem, calc(0.84rem + 0.12vw), 0.8rem);
+        font-size: 0.875rem;
       }
 
       .btn-ghost {
@@ -165,9 +162,7 @@
     }
 
     h3 {
-      font-size: 16px;
       margin-bottom: 6px;
-      font-weight: 500;
     }
 
     p {
@@ -197,8 +192,6 @@
     }
 
     h4 {
-      font-size: 18px;
-      font-weight: 400;
       margin: 0 0 6px;
     }
 

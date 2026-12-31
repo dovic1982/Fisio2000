@@ -14,7 +14,6 @@
 
     h3 {
       color: var(--contrast-color);
-      font-size: 2rem;
       margin-bottom: 1rem;
       visibility: hidden;
 
@@ -73,9 +72,7 @@
 
       h4 {
         color: var(--contrast-color);
-        font-size: clamp(1rem, calc(0.95rem + 0.5vw), 1.25rem);
         margin-bottom: 0.5rem;
-        font-weight: 700;
       }
 
       p {
@@ -101,7 +98,6 @@
     @include mobile.contact-form-padding;
 
     h3 {
-      font-size: 2rem;
       margin-bottom: 1rem;
 
       @include mobile.contact-form-title;

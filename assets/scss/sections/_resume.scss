@@ -31,7 +31,7 @@
       a {
         text-decoration: none;
         transition: 0.3s ease-in-out;
-        font-size: clamp(0.875rem, calc(0.84rem + 0.12vw), 0.8rem);
+        font-size: 0.875rem;
       }
 
       .btn-ghost {
@@ -95,8 +95,6 @@
     margin-bottom: 2rem;
 
     .resume-title {
-      font-size: 1.75rem;
-      font-weight: 700;
       margin-bottom: 1.5rem;
       padding-bottom: 1.5rem;
       position: relative;
@@ -148,8 +146,6 @@
       }
 
       h4 {
-        font-size: 1.25rem;
-        font-weight: 600;
         margin-bottom: 0.5rem;
         color: var(--heading-color);
       }
@@ -200,8 +196,6 @@
     margin-bottom: 2rem;
 
     h4 {
-      font-size: 1rem;
-      font-weight: 600;
       margin-bottom: 0.75rem;
       color: var(--heading-color);
     }

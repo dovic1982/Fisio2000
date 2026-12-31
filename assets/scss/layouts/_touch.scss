@@ -1,0 +1,25 @@
+// main: ../main.scss
+// Dispositivi senza hover (telefoni e tablet)
+@media (hover: none) {
+  .hero .hero-actions .btn.btn-primary {
+    background: color-mix(in srgb, var(--accent-strong-color), black 10%);
+    color: var(--accent-button-text-color);
+  }
+
+  .hero .hero-actions .btn.btn-outline {
+    background: color-mix(in srgb, var(--accent-color), black 10%);
+    color: var(--accent-button-text-color);
+  }
+
+  .services .service-link span {
+    opacity: 1;
+    transform: none;
+  }
+
+  // Risposta al tocco
+  .hero .hero-actions .btn:active,
+  .btn-ghost:active,
+  .btn-consultation:active {
+    transform: scale(0.97);
+  }
+}
