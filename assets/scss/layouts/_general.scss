@@ -1,4 +1,6 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # General Styling & Shared Classes
 --------------------------------------------------------------*/
@@ -131,45 +133,7 @@ h6 {
   overflow-wrap: anywhere;
 }
 
-@media (max-width: 380px) {
-  h1 {
-    font-size: 1.75rem !important;  
-  }
-
-  h2 {
-    font-size: 1.625rem !important;
-  }
-
-  h3 {
-    font-size: 1.375rem !important;
-  }
-
-  h4 {
-    font-size: 1.125rem !important;
-  }
-
-  h5 {
-    font-size: 1rem !important;
-  }
-
-  h6 {
-    font-size: 0.875rem !important;
-  }
-
-  p,
-  li,
-  a,
-  label,
-  input,
-  select,
-  textarea {
-    overflow-wrap: anywhere;
-  }
-
-  p {
-    font-size: 0.9375rem !important;
-  }
-}
+@include mobile.general-typography-compact;
 
 /* PHP Email Form Messages
 ------------------------------*/

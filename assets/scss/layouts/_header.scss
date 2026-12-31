@@ -1,4 +1,6 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # Global Header
 --------------------------------------------------------------*/
@@ -94,63 +96,9 @@
     }
   }
 
-  @media (max-width: 1200px) {
-    padding-top: 0;
+  @include mobile.header-layout;
 
-    .header-container {
-      margin-left: 10px;
-      margin-right: 10px;
-      padding: 14px 5px 14px 15px;
-    }
-
-    .logo {
-      order: 1;
-      padding-left: 12px;
-    }
-
-    .desktop-social-links {
-      display: none;
-    }
-
-    .navmenu {
-      order: 3;
-    }
-  }
-
-  @media (max-width: 380px) {
-    .header-container {
-      margin-inline: 8px;
-      padding: 8px 10px;
-      gap: 0.35rem;
-    }
-
-    .logo {
-      min-width: 0;
-      padding-left: 12px;
-      padding-right: 12px;
-      margin-right: auto !important;
-
-      img {
-        width: 156px;
-        height: 48px;
-        max-height: 48px;
-        margin-right: 0;
-        object-fit: contain;
-      }
-    }
-
-    .navmenu {
-      flex: 0 0 auto;
-    }
-
-    .mobile-nav-toggle {
-      width: 40px;
-      height: 40px;
-      margin: 0;
-      padding: 8px;
-      font-size: 25px;
-    }
-  }
+  @include mobile.header-compact;
 }
 
 /* Global Header on Scroll
@@ -159,10 +107,4 @@
   --background-color: #38565b;
 }
 
-@media (max-width: 1199px) {
-  .header,
-  .scrolled .header {
-    background-color: #38565b !important;
-    transition: none;
-  }
-}
+@include mobile.header-background;

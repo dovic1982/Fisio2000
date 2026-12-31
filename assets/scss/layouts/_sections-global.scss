@@ -1,4 +1,6 @@
 // main: main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # Global Sections
 --------------------------------------------------------------*/
@@ -11,13 +13,7 @@ section,
   overflow: clip;
 }
 
-@media (max-width: 1199px) {
-
-  section,
-  .section {
-    scroll-margin-top: 66px;
-  }
-}
+@include mobile.sections-scroll;
 
 /*--------------------------------------------------------------
 # Global Section Titles

@@ -1,4 +1,6 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # Service Details Section
 --------------------------------------------------------------*/
@@ -224,10 +226,7 @@
   .service-sidebar {
     padding-left: 2rem;
 
-    @media (max-width: 992px) {
-      padding-left: 0;
-      margin-top: 4rem;
-    }
+    @include mobile.service-details-sidebar;
   }
 
   .overview-card,
@@ -472,63 +471,12 @@
   }
 
   // Mobile Responsiveness
-  @media (max-width: 768px) {
-    .service-hero {
-      h1 {
-        font-size: 2.5rem;
-      }
-
-      .service-description {
-        font-size: 1.1rem;
-      }
-    }
-
-    .service-visual {
-      img {
-        height: 250px;
-      }
-    }
-
-    .benefits-grid {
-      grid-template-columns: 1fr;
-      gap: 2rem;
-    }
-
-    .timeline-section {
-      .timeline {
-        &::before {
-          left: 20px;
-        }
-
-        .timeline-item {
-          padding-left: 60px;
-
-          .timeline-marker {
-            width: 40px;
-            height: 40px;
-
-            span {
-              font-size: 1rem;
-            }
-          }
-        }
-      }
-    }
-
-    .overview-card {
-      .overview-stats {
-        grid-template-columns: 1fr;
-        gap: 1rem;
-      }
-    }
-  }
+  @include mobile.service-details-layout;
 
   .section-title {
     padding: 40px 0;
 
-    @media (max-width: 575.98px) {
-      text-align: center;
-    }
+    @include mobile.service-details-title;
   }
 
   .section-title p {

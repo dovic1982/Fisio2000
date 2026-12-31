@@ -1,4 +1,6 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # Hero Section
 --------------------------------------------------------------*/
@@ -8,9 +10,7 @@
   display: flex;
   align-items: flex-start;
 
-  @media (max-width: 767px) {
-    padding: 40px 0 0.25rem;
-  }
+  @include mobile.hero-padding;
 
   .hero-content {
     h1 {
@@ -132,20 +132,7 @@
   }
 }
 
-@media (max-width: 576px) {
-  .hero .hero-actions {
-    flex-direction: column;
-    margin-bottom: 0;
-
-    .btn {
-      text-align: center;
-    }
-  }
-
-  .hero-locations-label {
-    text-align: center;
-  }
-}
+@include mobile.hero-actions;
 
 .hero {
   .social-links {
@@ -176,9 +163,7 @@
   .hero-image {
     position: relative;
 
-    @media (max-width: 767px) {
-      padding-inline: 0.5rem;
-    }
+    @include mobile.hero-image-padding;
 
     .image-wrapper {
       position: relative;
@@ -199,20 +184,9 @@
         }
       }
 
-      @media (max-width: 576px) {
-        max-width: 320px;
-
-        img {
-          height: 380px;
-        }
-      }
+      @include mobile.hero-image-size;
     }
   }
 
-  @media (max-width: 992px) {
-    .hero-content {
-      text-align: center;
-      margin-bottom: 3rem;
-    }
-  }
+  @include mobile.hero-content;
 }

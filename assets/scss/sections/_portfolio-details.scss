@@ -1,4 +1,6 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # Portfolio Details Section
 --------------------------------------------------------------*/
@@ -310,41 +312,9 @@
     }
   }
 
-  @media (max-width: 1199.98px) {
-    .portfolio-details-content {
-      padding-left: 1rem;
-    }
-  }
+  @include mobile.portfolio-details-wide;
 
-  @media (max-width: 991.98px) {
-    .portfolio-details-content {
-      padding: 2rem 0 0 0;
+  @include mobile.portfolio-details-stacked;
 
-      .cta-buttons {
-        margin-top: 2rem;
-      }
-    }
-  }
-
-  @media (max-width: 767.98px) {
-    .project-meta {
-      flex-direction: column;
-      gap: 1rem;
-
-      .date-client {
-        flex-direction: column;
-        gap: 0.5rem;
-      }
-    }
-
-    .cta-buttons {
-      flex-direction: column;
-      width: 100%;
-
-      a {
-        width: 100%;
-        text-align: center;
-      }
-    }
-  }
+  @include mobile.portfolio-details-compact;
 }

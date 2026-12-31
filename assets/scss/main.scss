@@ -7,4 +7,10 @@
 
 // Deve restare l'ultimo import: sovrascrive le regole precedenti
 @use './layouts/_typography-scale.scss';
-@use './responsive/_mobile.scss';
+@use './responsive/_mobile.scss' as mobile;
+
+// Emette gli override mobile nella posizione originale, dopo tutti i moduli.
+@include mobile.final-overrides;
+
+
+

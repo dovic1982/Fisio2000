@@ -1,0 +1,16 @@
+VERIFICA STATICA - REFACTOR SCSS MOBILE
+
+29 file SCSS totali.
+17 file modificati (14 componenti con media query + _variables.scss + _mobile.scss + main.scss).
+12 file invariati byte per byte.
+35 mixin: 33 media query estratte singolarmente, 1 mixin per i 2 override finali originali, 1 per il colore del menu mobile.
+35 media query max-width, 3 min-width, 3 prefers-reduced-motion: stessi breakpoint e condizioni.
+Tutti i 35 mixin sono definiti e richiamati esattamente una volta.
+Tutti i riferimenti @use risolvono a file presenti nell'albero del progetto.
+Il modulo _mobile.scss non emette CSS autonomamente.
+Ricostruzione dei sorgenti originali a partire dai mixin salvati: coincidente (esclusi gli spazi delle righe vuote).
+Verifica dei file invariati: confronto byte per byte.
+
+LIMITE: compilatore Dart Sass non disponibile in ambiente e installazione bloccata dalla rete.
+Non e stato eseguito un confronto del CSS compilato o un test browser.
+Per il collaudo, compilare la versione originale e questa versione con lo stesso Sass e confrontare il CSS come descritto in LEGGIMI.md.

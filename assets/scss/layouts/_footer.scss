@@ -1,13 +1,13 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # Global Footer
 --------------------------------------------------------------*/
 #footer {
   scroll-margin-top: 100px;
 
-  @media (max-width: 1199px) {
-    scroll-margin-top: 66px;
-  }
+  @include mobile.footer-scroll;
 }
 
 .footer {
@@ -65,25 +65,7 @@
   line-height: 1.5;
 }
 
-@media (max-width: 576px) {
-  .footer-nap-professional p,
-  .footer-nap-location {
-    font-size: 0.825rem !important;
-  }
-
-  .footer-nap-grid {
-    grid-template-columns: 1fr;
-    text-align: center;
-    gap: 1rem;
-  }
-
-  .footer-nap-professional,
-  .footer-nap-professional p,
-  .footer-nap-location {
-    font-size: 0.825rem;
-    line-height: 1.5;
-  }
-}
+@include mobile.footer-nap-layout;
 
 .footer {
   .social-links {

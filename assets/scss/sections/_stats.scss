@@ -1,4 +1,6 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # Stats Section
 --------------------------------------------------------------*/
@@ -40,45 +42,7 @@
     }
   }
 
-  @media (max-width: 991px) {
-    .row {
-      text-align: center;
-    }
+  @include mobile.stats-tablet;
 
-    .avatars {
-      justify-content: center;
-      margin-bottom: 40px;
-    }
-
-    .counters {
-      h2 {
-        font-size: 36px;
-      }
-
-      p {
-        font-size: 16px;
-      }
-
-      .col-md-4 {
-        margin-bottom: 30px;
-
-        &:last-child {
-          margin-bottom: 0;
-        }
-      }
-    }
-  }
-
-  @media (max-width: 576px) {
-    padding: 60px 0;
-
-    .avatars {
-      flex-wrap: wrap;
-      justify-content: center;
-
-      img {
-        margin: 0 -8px;
-      }
-    }
-  }
+  @include mobile.stats-compact;
 }

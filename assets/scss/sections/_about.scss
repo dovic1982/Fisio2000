@@ -1,4 +1,6 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # About Section
 --------------------------------------------------------------*/
@@ -281,25 +283,7 @@
     }
   }
 
-  @media (max-width: 992px) {
-    .profile-figure {
-      text-align: center !important;
+  @include mobile.about-tablet;
 
-      .profile-photo {
-        width: 380px;
-        max-width: 100%;
-      }
-    }
-
-    .intro-content .cta-group {
-      flex-wrap: wrap;
-    }
-  }
-
-  @media (max-width: 576px) {
-    .profile-figure .profile-photo {
-      width: 320px;
-      height: 380px;
-    }
-  }
+  @include mobile.about-photo-compact;
 }

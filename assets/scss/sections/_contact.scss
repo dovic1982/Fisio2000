@@ -1,4 +1,6 @@
 // main: ../main.scss
+@use '../responsive/_mobile.scss' as mobile;
+
 /*--------------------------------------------------------------
 # Contact Section
 --------------------------------------------------------------*/
@@ -16,9 +18,7 @@
       margin-bottom: 1rem;
       visibility: hidden;
 
-      @media (max-width: 767.98px) {
-        font-size: 1.75rem;
-      }
+      @include mobile.contact-info-title;
     }
 
     p {
@@ -30,9 +30,7 @@
       color: var(--contrast-color);
     }
 
-    @media (max-width: 992px) {
-      padding: 1.5rem;
-    }
+    @include mobile.contact-info-padding;
   }
 
   .info-item {
@@ -92,17 +90,7 @@
     }
   }
 
-  @media (max-width: 380px) {
-    .info-box,
-    .contact-form {
-      padding: 1rem;
-    }
-
-    .info-item .icon-box {
-      width: 2.75rem;
-      height: 2.75rem;
-    }
-  }
+  @include mobile.contact-compact;
 
   .contact-form {
     background-color: var(--surface-color);
@@ -111,17 +99,13 @@
     height: 100%;
     box-shadow: 0 0 25px rgba(0, 0, 0, 0.05);
 
-    @media (max-width: 992px) {
-      padding: 1.5rem;
-    }
+    @include mobile.contact-form-padding;
 
     h3 {
       font-size: 2rem;
       margin-bottom: 1rem;
 
-      @media (max-width: 768px) {
-        font-size: 1.75rem;
-      }
+      @include mobile.contact-form-title;
     }
 
     p {

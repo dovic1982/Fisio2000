@@ -1,80 +1,909 @@
 // main: ../main.scss
-/*--------------------------------------------------------------
-# Regole mobile (va importato per ultimo)
---------------------------------------------------------------*/
+// Configurazioni mobile e tablet.
+// Questo modulo non genera CSS da solo: i mixin sono richiamati
+// nei punti originali della cascata, dai componenti e da main.scss.
+
 $mobile-max: 767.98px;
 $stacked-max: 991.98px; // colonne impilate
 $gutter-mobile: 40px;
 
-@media (max-width: $mobile-max) {
+// ------------------------------------------------------------
+// _variables.scss
+// ------------------------------------------------------------
 
-  // Margine laterale comune
-  .container {
-    padding-inline: $gutter-mobile;
-  }
+// Contesto di inclusione: :root
+@mixin navmenu-color {
+  --nav-mobile-background-color: #38565b;
+}
 
-  // Home 
-  .hero {
-    .hero-title {
-      text-align: center;
-    }
-  }
+// ------------------------------------------------------------
+// layouts/_general.scss
+// ------------------------------------------------------------
 
-  // Chi sono
-  .about {
-    .section-title {
-      padding-inline: $gutter-mobile;
-    }
-
-    .personal-quote p,
-    .intro-content p {
-      padding-inline: 0;
+// Contesto di inclusione: radice
+@mixin general-typography-compact {
+  @media (max-width: 380px) {
+    h1 {
+      font-size: 1.75rem !important;  
     }
 
-    .row.mb-5 {
-      margin-bottom: 2.5rem !important; // prevale su Bootstrap
-    }
-  }
-
-  // Percorso
-  .resume .section-title {
-    padding-inline: $gutter-mobile;
-
-    .cv-download {
-      justify-content: center;
-      flex-wrap: wrap;
-      gap: 1rem;
-    }
-  }
-
-  // Servizi
-  .services {
-    .section-title {
-      padding-inline: $gutter-mobile;
+    h2 {
+      font-size: 1.625rem !important;
     }
 
-    .row {
-      margin-bottom: 2.5rem;
+    h3 {
+      font-size: 1.375rem !important;
     }
 
-    &.section p {
-      padding-inline: 0;
+    h4 {
+      font-size: 1.125rem !important;
+    }
+
+    h5 {
+      font-size: 1rem !important;
+    }
+
+    h6 {
+      font-size: 0.875rem !important;
+    }
+
+    p,
+    li,
+    a,
+    label,
+    input,
+    select,
+    textarea {
+      overflow-wrap: anywhere;
+    }
+
+    p {
+      font-size: 0.9375rem !important;
     }
   }
 }
 
-// Percorso: separatore tra Formazione ed Esperienze lavorative
-@media (max-width: $stacked-max) {
-  .resume .experience-column {
-    position: relative;
+// ------------------------------------------------------------
+// layouts/_header.scss
+// ------------------------------------------------------------
 
-    &::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: calc(var(--bs-gutter-x) * 0.5);
-      right: calc(var(--bs-gutter-x) * 0.5);
-      border-top: 2px solid color-mix(in srgb, var(--accent-color), transparent 85%);
+// Contesto di inclusione: .header
+@mixin header-layout {
+  @media (max-width: 1200px) {
+    padding-top: 0;
+
+    .header-container {
+      margin-left: 10px;
+      margin-right: 10px;
+      padding: 14px 5px 14px 15px;
+    }
+
+    .logo {
+      order: 1;
+      padding-left: 12px;
+    }
+
+    .desktop-social-links {
+      display: none;
+    }
+
+    .navmenu {
+      order: 3;
+    }
+  }
+}
+
+// Contesto di inclusione: .header
+@mixin header-compact {
+  @media (max-width: 380px) {
+    .header-container {
+      margin-inline: 8px;
+      padding: 8px 10px;
+      gap: 0.35rem;
+    }
+
+    .logo {
+      min-width: 0;
+      padding-left: 12px;
+      padding-right: 12px;
+      margin-right: auto !important;
+
+      img {
+        width: 156px;
+        height: 48px;
+        max-height: 48px;
+        margin-right: 0;
+        object-fit: contain;
+      }
+    }
+
+    .navmenu {
+      flex: 0 0 auto;
+    }
+
+    .mobile-nav-toggle {
+      width: 40px;
+      height: 40px;
+      margin: 0;
+      padding: 8px;
+      font-size: 25px;
+    }
+  }
+}
+
+// Contesto di inclusione: radice
+@mixin header-background {
+  @media (max-width: 1199px) {
+    .header,
+    .scrolled .header {
+      background-color: #38565b !important;
+      transition: none;
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// layouts/_navmenu.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: radice
+@mixin navmenu-layout {
+  @media (max-width: 1199px) {
+    .mobile-nav-toggle {
+      color: var(--nav-color);
+      font-size: 28px;
+      line-height: 0;
+      margin-right: 10px;
+      padding: 12px;
+      border: 0;
+      background: transparent;
+      cursor: pointer;
+      transition: color 0.3s;
+    }
+
+    .navmenu {
+      padding: 0;
+      z-index: 9997;
+
+      ul {
+        display: none;
+        list-style: none;
+        position: absolute;
+        inset: 60px 20px auto;
+        height: #{"min(460px, calc(100vh - 80px))"};
+        height: #{"min(460px, calc(100dvh - 80px))"};
+        padding: 10px 0;
+        margin: 0;
+        border-radius: 6px;
+        background-color: var(--nav-mobile-background-color);
+        overflow-y: auto;
+        overflow-x: hidden;
+        transition: 0.3s;
+        z-index: 9998;
+        box-shadow: 0px 0px 30px rgba(0, 0, 0, 0.1);
+      }
+
+      a,
+      a:focus {
+        color: var(--nav-dropdown-color);
+        padding: 10px 20px;
+        font-family: var(--nav-font);
+        font-size: 1rem;
+        font-weight: 500;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        white-space: nowrap;
+        transition: 0.3s;
+
+        i {
+          font-size: 12px;
+          line-height: 0;
+          margin-left: 5px;
+          width: 30px;
+          height: 30px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          border-radius: 50%;
+          transition: 0.3s;
+          background-color: color-mix(in srgb, var(--accent-color), transparent 90%);
+
+          &:hover {
+            background-color: var(--accent-color);
+            color: var(--accent-button-text-color);
+          }
+        }
+      }
+
+      a:hover,
+      .active,
+      .active:focus {
+        color: var(--nav-dropdown-hover-color);
+      }
+
+      a:hover,
+      a:focus-visible {
+        transform: translateX(2px);
+      }
+
+      .active i,
+      .active:focus i {
+        background-color: var(--accent-strong-color);
+        color: var(--accent-button-text-color);
+        transform: rotate(180deg);
+      }
+
+      .dropdown {
+        ul {
+          position: static;
+          display: none;
+          z-index: 99;
+          padding: 10px 0;
+          margin: 10px 20px;
+          background-color: var(--nav-dropdown-background-color);
+          border: 1px solid color-mix(in srgb, var(--default-color), transparent 90%);
+          box-shadow: none;
+          transition: all .5s ease-in-out;
+
+          ul {
+            background-color: rgba(33, 37, 41, 0.1);
+          }
+        }
+
+        >.dropdown-active {
+          display: block;
+          background-color: rgba(33, 37, 41, 0.03);
+        }
+      }
+    }
+
+    .mobile-nav-active {
+      overflow: hidden;
+
+      .mobile-nav-toggle {
+        color: #fff;
+        position: absolute;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        font-size: 28px;
+        top: 70px;
+        right: 30px;
+        margin-right: 0;
+        z-index: 9999;
+      }
+
+      .navmenu {
+        position: fixed;
+        overflow: hidden;
+        inset: 0;
+        background: rgba(33, 37, 41, 0.8);
+        transition: 0.3s;
+
+        >ul {
+          display: flex;
+          flex-direction: column;
+          padding-top: 56px;
+        }
+
+        .mobile-menu-social-item {
+          display: block;
+          margin-top: auto;
+          padding: 1rem 1.25rem 0.75rem;
+          border-top: 1px solid color-mix(in srgb, var(--default-color), transparent 85%);
+
+          .header-social-links {
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+
+            a {
+              display: inline-flex;
+              align-items: center;
+              justify-content: center;
+              width: 44px;
+              height: 44px;
+              padding: 0;
+              border-radius: 50%;
+              color: var(--nav-dropdown-color);
+              font-size: 1.25rem;
+              transition: color 0.3s ease, background-color 0.3s ease, transform 0.3s ease;
+
+              &:hover,
+              &:focus-visible {
+                color: var(--accent-color);
+                transform: translateY(-2px);
+              }
+
+              i {
+                display: block;
+                width: auto;
+                height: auto;
+                margin: 0;
+                border-radius: 0;
+                background: transparent;
+                font-size: 1.25rem;
+                line-height: 1;
+                pointer-events: none;
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// layouts/_footer.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: #footer
+@mixin footer-scroll {
+  @media (max-width: 1199px) {
+    scroll-margin-top: 66px;
+  }
+}
+
+// Contesto di inclusione: radice
+@mixin footer-nap-layout {
+  @media (max-width: 576px) {
+    .footer-nap-professional p,
+    .footer-nap-location {
+      font-size: 0.825rem !important;
+    }
+
+    .footer-nap-grid {
+      grid-template-columns: 1fr;
+      text-align: center;
+      gap: 1rem;
+    }
+
+    .footer-nap-professional,
+    .footer-nap-professional p,
+    .footer-nap-location {
+      font-size: 0.825rem;
+      line-height: 1.5;
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// layouts/_aos.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: radice
+@mixin aos-animation {
+  @media screen and (max-width: 768px) {
+    [data-aos-delay] {
+      transition-delay: 0 !important;
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// layouts/_sections-global.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: radice
+@mixin sections-scroll {
+  @media (max-width: 1199px) {
+
+    section,
+    .section {
+      scroll-margin-top: 66px;
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// sections/_hero.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: .hero
+@mixin hero-padding {
+  @media (max-width: 767px) {
+    padding: 40px 0 0.25rem;
+  }
+}
+
+// Contesto di inclusione: radice
+@mixin hero-actions {
+  @media (max-width: 576px) {
+    .hero .hero-actions {
+      flex-direction: column;
+      margin-bottom: 0;
+
+      .btn {
+        text-align: center;
+      }
+    }
+
+    .hero-locations-label {
+      text-align: center;
+    }
+  }
+}
+
+// Contesto di inclusione: .hero .hero-image
+@mixin hero-image-padding {
+  @media (max-width: 767px) {
+    padding-inline: 0.5rem;
+  }
+}
+
+// Contesto di inclusione: .hero .hero-image .image-wrapper
+@mixin hero-image-size {
+  @media (max-width: 576px) {
+    max-width: 320px;
+
+    img {
+      height: 380px;
+    }
+  }
+}
+
+// Contesto di inclusione: .hero
+@mixin hero-content {
+  @media (max-width: 992px) {
+    .hero-content {
+      text-align: center;
+      margin-bottom: 3rem;
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// sections/_about.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: .about
+@mixin about-tablet {
+  @media (max-width: 992px) {
+    .profile-figure {
+      text-align: center !important;
+
+      .profile-photo {
+        width: 380px;
+        max-width: 100%;
+      }
+    }
+
+    .intro-content .cta-group {
+      flex-wrap: wrap;
+    }
+  }
+}
+
+// Contesto di inclusione: .about
+@mixin about-photo-compact {
+  @media (max-width: 576px) {
+    .profile-figure .profile-photo {
+      width: 320px;
+      height: 380px;
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// sections/_stats.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: .stats
+@mixin stats-tablet {
+  @media (max-width: 991px) {
+    .row {
+      text-align: center;
+    }
+
+    .avatars {
+      justify-content: center;
+      margin-bottom: 40px;
+    }
+
+    .counters {
+      h2 {
+        font-size: 36px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      .col-md-4 {
+        margin-bottom: 30px;
+
+        &:last-child {
+          margin-bottom: 0;
+        }
+      }
+    }
+  }
+}
+
+// Contesto di inclusione: .stats
+@mixin stats-compact {
+  @media (max-width: 576px) {
+    padding: 60px 0;
+
+    .avatars {
+      flex-wrap: wrap;
+      justify-content: center;
+
+      img {
+        margin: 0 -8px;
+      }
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// sections/_resume.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: .resume
+@mixin resume-stacked {
+  @media (max-width: 991.98px) {
+    .resume-item {
+      margin-bottom: 2rem;
+    }
+
+    .experience-column {
+      padding-top: 3rem;
+    }
+
+    .section-title .cv-download {
+      min-height: 0;
+    }
+  }
+}
+
+// Contesto di inclusione: .resume
+@mixin resume-compact {
+  @media (max-width: 767.98px) {
+
+    .section-title p,
+    .resume-content p,
+    .resume-content li,
+    .resume-content h4,
+    .resume-content h5 {
+      padding-inline: 0.5rem;
+    }
+
+    .resume-content {
+      padding-left: 1rem !important;
+    }
+
+    .resume-content>.education-item {
+      width: 100%;
+      margin-inline: 0;
+    }
+
+    .resume-content>article::before {
+      left: -1.5rem;
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// sections/_services.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: .services
+@mixin services-cards {
+  @media (max-width: 767.98px) {
+    .service-item {
+      padding: 1.5rem;
+      margin-bottom: 1rem;
+    }
+
+    .service-icon {
+      width: 60px;
+      height: 60px;
+      margin-right: 1rem;
+
+      i {
+        font-size: 1.5rem;
+      }
+    }
+
+    .service-content {
+      h2 {
+        font-size: 1.2rem;
+        margin-bottom: 0.75rem;
+      }
+
+      p {
+        margin-bottom: 1rem;
+        font-size: 0.95rem;
+      }
+    }
+  }
+}
+
+// Contesto di inclusione: .services
+@mixin services-cards-compact {
+  @media (max-width: 575.98px) {
+    .service-item {
+      flex-direction: column;
+      text-align: center;
+
+      &::before {
+        width: 100%;
+        height: 4px;
+        transform: scaleX(0);
+        transform-origin: left;
+      }
+
+      &:hover::before {
+        transform: scaleX(1);
+      }
+    }
+
+    .service-icon {
+      margin-right: 0;
+      margin-bottom: 1.25rem;
+    }
+
+    .service-link {
+      justify-content: center;
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// sections/_service-details.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: .service-details .service-sidebar
+@mixin service-details-sidebar {
+  @media (max-width: 992px) {
+    padding-left: 0;
+    margin-top: 4rem;
+  }
+}
+
+// Contesto di inclusione: .service-details
+@mixin service-details-layout {
+  @media (max-width: 768px) {
+    .service-hero {
+      h1 {
+        font-size: 2.5rem;
+      }
+
+      .service-description {
+        font-size: 1.1rem;
+      }
+    }
+
+    .service-visual {
+      img {
+        height: 250px;
+      }
+    }
+
+    .benefits-grid {
+      grid-template-columns: 1fr;
+      gap: 2rem;
+    }
+
+    .timeline-section {
+      .timeline {
+        &::before {
+          left: 20px;
+        }
+
+        .timeline-item {
+          padding-left: 60px;
+
+          .timeline-marker {
+            width: 40px;
+            height: 40px;
+
+            span {
+              font-size: 1rem;
+            }
+          }
+        }
+      }
+    }
+
+    .overview-card {
+      .overview-stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+      }
+    }
+  }
+}
+
+// Contesto di inclusione: .service-details .section-title
+@mixin service-details-title {
+  @media (max-width: 575.98px) {
+    text-align: center;
+  }
+}
+
+// ------------------------------------------------------------
+// sections/_portfolio-details.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: .portfolio-details
+@mixin portfolio-details-wide {
+  @media (max-width: 1199.98px) {
+    .portfolio-details-content {
+      padding-left: 1rem;
+    }
+  }
+}
+
+// Contesto di inclusione: .portfolio-details
+@mixin portfolio-details-stacked {
+  @media (max-width: 991.98px) {
+    .portfolio-details-content {
+      padding: 2rem 0 0 0;
+
+      .cta-buttons {
+        margin-top: 2rem;
+      }
+    }
+  }
+}
+
+// Contesto di inclusione: .portfolio-details
+@mixin portfolio-details-compact {
+  @media (max-width: 767.98px) {
+    .project-meta {
+      flex-direction: column;
+      gap: 1rem;
+
+      .date-client {
+        flex-direction: column;
+        gap: 0.5rem;
+      }
+    }
+
+    .cta-buttons {
+      flex-direction: column;
+      width: 100%;
+
+      a {
+        width: 100%;
+        text-align: center;
+      }
+    }
+  }
+}
+
+// ------------------------------------------------------------
+// sections/_contact.scss
+// ------------------------------------------------------------
+
+// Contesto di inclusione: .contact .info-box h3
+@mixin contact-info-title {
+  @media (max-width: 767.98px) {
+    font-size: 1.75rem;
+  }
+}
+
+// Contesto di inclusione: .contact .info-box
+@mixin contact-info-padding {
+  @media (max-width: 992px) {
+    padding: 1.5rem;
+  }
+}
+
+// Contesto di inclusione: .contact
+@mixin contact-compact {
+  @media (max-width: 380px) {
+    .info-box,
+    .contact-form {
+      padding: 1rem;
+    }
+
+    .info-item .icon-box {
+      width: 2.75rem;
+      height: 2.75rem;
+    }
+  }
+}
+
+// Contesto di inclusione: .contact .contact-form
+@mixin contact-form-padding {
+  @media (max-width: 992px) {
+    padding: 1.5rem;
+  }
+}
+
+// Contesto di inclusione: .contact .contact-form h3
+@mixin contact-form-title {
+  @media (max-width: 768px) {
+    font-size: 1.75rem;
+  }
+}
+
+// ------------------------------------------------------------
+// Override finali preesistenti (dopo typography-scale).
+// ------------------------------------------------------------
+
+@mixin final-overrides {
+  /*--------------------------------------------------------------
+  # Regole mobile (va importato per ultimo)
+  --------------------------------------------------------------*/
+  @media (max-width: $mobile-max) {
+
+    // Margine laterale comune
+    .container {
+      padding-inline: $gutter-mobile;
+    }
+
+    // Home 
+    .hero {
+      .hero-title {
+        text-align: center;
+      }
+    }
+
+    // Chi sono
+    .about {
+      .section-title {
+        padding-inline: $gutter-mobile;
+      }
+
+      .personal-quote p,
+      .intro-content p {
+        padding-inline: 0;
+      }
+
+      .row.mb-5 {
+        margin-bottom: 2.5rem !important; // prevale su Bootstrap
+      }
+    }
+
+    // Percorso
+    .resume .section-title {
+      padding-inline: $gutter-mobile;
+
+      .cv-download {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+    }
+
+    // Servizi
+    .services {
+      .section-title {
+        padding-inline: $gutter-mobile;
+      }
+
+      .row {
+        margin-bottom: 2.5rem;
+      }
+
+      &.section p {
+        padding-inline: 0;
+      }
+    }
+  }
+
+  // Percorso: separatore tra Formazione ed Esperienze lavorative
+  @media (max-width: $stacked-max) {
+    .resume .experience-column {
+      position: relative;
+
+      &::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: calc(var(--bs-gutter-x) * 0.5);
+        right: calc(var(--bs-gutter-x) * 0.5);
+        border-top: 2px solid color-mix(in srgb, var(--accent-color), transparent 85%);
+      }
     }
   }
 }
