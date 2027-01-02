@@ -233,7 +233,7 @@
       font-style: italic;
       margin: 0 auto;
       max-width: 800px;
-      text-align: center;
+      text-align: center !important;
     }
 
     cite {
@@ -242,6 +242,7 @@
       color: color-mix(in srgb, var(--default-color), transparent 20%);
       font-size: 0.75rem;
       font-style: normal;
+      text-align: center !important;
     }
   }
 
