@@ -352,6 +352,10 @@ $gutter-mobile: 40px;
       gap: 1rem;
     }
 
+    .footer-nap-title::after {
+      transform: translateY(-0.08em);
+    }
+
     .footer-nap-professional,
     .footer-nap-professional p,
     .footer-nap-location {
