@@ -96,6 +96,38 @@ textarea {
   font-size: clamp(1rem, 0.94rem + 0.25vw, 1.125rem);
 }
 
+body,
+body :is(div,
+section,
+main,
+article,
+aside,
+header,
+footer,
+form,
+nav,
+ul,
+ol,
+li,
+td,
+th,
+p,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+a,
+span,
+label,
+button,
+blockquote,
+cite,
+figcaption) {
+  text-align: left !important;
+}
+
 a {
   color: var(--accent-color);
   text-decoration: none;
@@ -1690,12 +1722,12 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     margin-bottom: 1rem;
   }
   .services .service-icon {
-    width: 60px;
-    height: 60px;
+    width: 48px;
+    height: 48px;
     margin-right: 1rem;
   }
   .services .service-icon i {
-    font-size: 1.5rem;
+    font-size: 1.25rem;
   }
   .services .service-content h2 {
     margin-bottom: 0.75rem;

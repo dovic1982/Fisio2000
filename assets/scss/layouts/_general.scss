@@ -45,6 +45,40 @@ textarea {
   font-size: clamp(1rem, calc(0.94rem + 0.25vw), 1.125rem);
 }
 
+body,
+body :is(
+  div,
+  section,
+  main,
+  article,
+  aside,
+  header,
+  footer,
+  form,
+  nav,
+  ul,
+  ol,
+  li,
+  td,
+  th,
+  p,
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6,
+  a,
+  span,
+  label,
+  button,
+  blockquote,
+  cite,
+  figcaption
+) {
+  text-align: left !important;
+}
+
 a {
   color: var(--accent-color);
   text-decoration: none;
