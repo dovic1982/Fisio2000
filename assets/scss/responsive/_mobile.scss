@@ -617,11 +617,29 @@ $gutter-mobile: 40px;
       .service-description {
         font-size: 1.1rem;
       }
+
+      > .container-fluid.container-xl {
+        justify-content: flex-start !important;
+      }
     }
 
     .service-visual {
       img {
         height: 250px;
+      }
+    }
+
+    .service-photo-figure {
+      overflow: hidden !important;
+      border-radius: 18px !important;
+
+      img {
+        width: 100% !important;
+        height: auto !important;
+        object-fit: contain !important;
+        border-radius: 18px !important;
+        overflow: hidden !important;
+        clip-path: inset(0 round 18px) !important;
       }
     }
 

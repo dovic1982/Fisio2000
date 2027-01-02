@@ -6,30 +6,7 @@
 --------------------------------------------------------------*/
 .service-details {
   .service-hero {
-    margin-bottom: 4rem;
-
-    .service-meta {
-      display: flex;
-      align-items: center;
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-
-      .service-category {
-        background: color-mix(in srgb, var(--accent-color), transparent 85%);
-        color: var(--accent-color);
-        padding: 0.5rem 1rem;
-        border-radius: 20px;
-        font-size: 0.85rem;
-        font-weight: 500;
-        letter-spacing: 0.5px;
-      }
-
-      .reading-time {
-        color: color-mix(in srgb, var(--default-color), transparent 50%);
-        font-size: 0.9rem;
-        font-weight: 300;
-      }
-    }
+    margin-bottom: 2rem;
 
     h1 {
       margin-bottom: 1.5rem;
@@ -52,6 +29,37 @@
     }
   }
 
+  .service-meta {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+
+    .service-category {
+      background: color-mix(in srgb, var(--accent-color), transparent 85%);
+      color: var(--accent-color);
+      padding: 0.5rem 1rem;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+    }
+
+    .reading-time {
+      color: color-mix(in srgb, var(--default-color), transparent 50%);
+      font-size: 0.9rem;
+      font-weight: 300;
+    }
+  }
+
+  .service-topbar {
+    gap: 1rem;
+
+    .service-meta {
+      margin-bottom: 0;
+    }
+  }
+
   .service-visual {
     margin-bottom: 4rem;
     overflow: hidden;
@@ -66,6 +74,28 @@
       &:hover {
         transform: scale(1.02);
       }
+    }
+  }
+
+  .service-visual--full-image {
+    img {
+      height: auto;
+      object-fit: contain;
+    }
+  }
+
+  .service-photo-figure {
+    width: 100%;
+    max-width: 440px;
+    margin: 0 auto 4rem;
+    overflow: visible;
+    border-radius: 0;
+
+    img {
+      display: block;
+      height: auto;
+      border-radius: 18px;
+      box-shadow: none;
     }
   }
 
@@ -456,8 +486,23 @@
   // Mobile Responsiveness
   @include mobile.service-details-layout;
 
+  @media (max-width: 768px) {
+    .service-topbar {
+      flex-wrap: wrap;
+
+      nav {
+        width: 100%;
+      }
+
+      .breadcrumb {
+        justify-content: flex-start;
+      }
+    }
+  }
+
   .section-title {
-    padding: 40px 0;
+    padding-top: 40px;
+    padding-bottom: 20px; 
 
     @include mobile.service-details-title;
   }

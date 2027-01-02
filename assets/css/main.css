@@ -1771,27 +1771,7 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 # Service Details Section
 --------------------------------------------------------------*/
 .service-details .service-hero {
-  margin-bottom: 4rem;
-}
-.service-details .service-hero .service-meta {
-  display: flex;
-  align-items: center;
-  gap: 1rem;
-  margin-bottom: 1.5rem;
-}
-.service-details .service-hero .service-meta .service-category {
-  background: color-mix(in srgb, var(--accent-color), transparent 85%);
-  color: var(--accent-color);
-  padding: 0.5rem 1rem;
-  border-radius: 20px;
-  font-size: 0.85rem;
-  font-weight: 500;
-  letter-spacing: 0.5px;
-}
-.service-details .service-hero .service-meta .reading-time {
-  color: color-mix(in srgb, var(--default-color), transparent 50%);
-  font-size: 0.9rem;
-  font-weight: 300;
+  margin-bottom: 2rem;
 }
 .service-details .service-hero h1 {
   margin-bottom: 1.5rem;
@@ -1809,6 +1789,32 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   margin-bottom: 0px;
   text-wrap: auto;
 }
+.service-details .service-meta {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+.service-details .service-meta .service-category {
+  background: color-mix(in srgb, var(--accent-color), transparent 85%);
+  color: var(--accent-color);
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.5px;
+}
+.service-details .service-meta .reading-time {
+  color: color-mix(in srgb, var(--default-color), transparent 50%);
+  font-size: 0.9rem;
+  font-weight: 300;
+}
+.service-details .service-topbar {
+  gap: 1rem;
+}
+.service-details .service-topbar .service-meta {
+  margin-bottom: 0;
+}
 .service-details .service-visual {
   margin-bottom: 4rem;
   overflow: hidden;
@@ -1822,6 +1828,23 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
 }
 .service-details .service-visual img:hover {
   transform: scale(1.02);
+}
+.service-details .service-visual--full-image img {
+  height: auto;
+  object-fit: contain;
+}
+.service-details .service-photo-figure {
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto 4rem;
+  overflow: visible;
+  border-radius: 0;
+}
+.service-details .service-photo-figure img {
+  display: block;
+  height: auto;
+  border-radius: 18px;
+  box-shadow: none;
 }
 .service-details .service-narrative {
   margin-bottom: 5rem;
@@ -2154,8 +2177,23 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
   .service-details .service-hero .service-description {
     font-size: 1.1rem;
   }
+  .service-details .service-hero > .container-fluid.container-xl {
+    justify-content: flex-start !important;
+  }
   .service-details .service-visual img {
     height: 250px;
+  }
+  .service-details .service-photo-figure {
+    overflow: hidden !important;
+    border-radius: 18px !important;
+  }
+  .service-details .service-photo-figure img {
+    width: 100% !important;
+    height: auto !important;
+    object-fit: contain !important;
+    border-radius: 18px !important;
+    overflow: hidden !important;
+    clip-path: inset(0 round 18px) !important;
   }
   .service-details .benefits-grid {
     grid-template-columns: 1fr;
@@ -2179,8 +2217,20 @@ body:not(.about-page):not(.resume-page) .section-title h2 {
     gap: 1rem;
   }
 }
+@media (max-width: 768px) {
+  .service-details .service-topbar {
+    flex-wrap: wrap;
+  }
+  .service-details .service-topbar nav {
+    width: 100%;
+  }
+  .service-details .service-topbar .breadcrumb {
+    justify-content: flex-start;
+  }
+}
 .service-details .section-title {
-  padding: 40px 0;
+  padding-top: 40px;
+  padding-bottom: 20px;
 }
 @media (max-width: 575.98px) {
   .service-details .section-title {
