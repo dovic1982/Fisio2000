@@ -73,13 +73,14 @@
 
   a {
     color: color-mix(in srgb, var(--default-color), transparent 25%);
-    text-decoration: none;
+    text-decoration: underline;
     transition: color 0.3s ease, transform 0.3s ease;
     display: inline-block;
 
     &:hover,
     &:focus-visible {
       color: var(--nav-hover-color);
+      text-decoration: none;
       transform: translateY(-2px);
     }
   }

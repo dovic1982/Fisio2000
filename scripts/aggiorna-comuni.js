@@ -22,7 +22,6 @@ const BLOCCHI = {
   'header': /<header id="header"[\s\S]*?<\/header>/,
   'footer': /<footer id="footer"[\s\S]*?<\/footer>/,
   'scroll top': /<a href="#" id="scroll-top"[\s\S]*?<\/a>/,
-  'preloader': /<div id="preloader">\s*<\/div>/,
   // il banner non deve contenere altri <div>
   'cookie banner': /<div id="cb-cookie-banner"[\s\S]*?<\/div>/,
   'js': /<!-- Vendor JS Files -->[\s\S]*?<script src="assets\/js\/main\.js"[^>]*><\/script>/,
@@ -36,8 +35,7 @@ const DOPO = {
   'header': BLOCCHI['skip link'],
   'footer': /<\/main>/,
   'scroll top': BLOCCHI['footer'],
-  'preloader': BLOCCHI['scroll top'],
-  'cookie banner': BLOCCHI['preloader'],
+  'cookie banner': BLOCCHI['scroll top'],
 };
 
 const SCRIPT_COOKIE = '<script src="assets/vendor/cookie-banner/cookie-banner.js"></script>';
@@ -83,6 +81,8 @@ function aggiorna(html, pagina, blocchi) {
   if (banner) html = inserisciDopo(html, banner, '\n  ' + SCRIPT_COOKIE);
 
   if (!/^\s*<!doctype/i.test(html)) html = '<!DOCTYPE html>\n' + html.trimStart();
+
+  html = html.replace(/[ \t]*(<!-- Preloader -->\s*)?<div id="preloader">\s*<\/div>\r?\n?/, '');
 
   return { html, avvisi };
 }

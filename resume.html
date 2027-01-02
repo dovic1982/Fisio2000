@@ -99,10 +99,6 @@
   <meta name="theme-color" content="#38565b">
   <noscript>
     <style>
-      #preloader {
-        display: none;
-      }
-
       [data-aos] {
         opacity: 1 !important;
         transform: none !important;
@@ -112,7 +108,11 @@
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" media="print"
+    onload="this.media='all'" />
+  <noscript>
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  </noscript>
   <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet" />
@@ -127,7 +127,9 @@
       class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO2000 - Home">
         <div class="logo-lockup">
-          <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000" width="195" height="60" />
+          <img src="assets/img/logo/fisio2000_light.png"
+            srcset="assets/img/logo/fisio2000_light_s.png 195w, assets/img/logo/fisio2000_light_m.png 390w, assets/img/logo/fisio2000_light_l.png 780w"
+            sizes="195px" alt="FISIO2000" width="195" height="60" />
         </div>
       </a>
 
@@ -180,7 +182,7 @@
       <div class="container section-title" data-aos="fade-up">
         <span class="eyebrow">Dott. Antonello Viceconti, PT, Ph.D.</span>
         <h1>Formazione universitaria, docenza e attività clinica</h1>
-        <div class="cv-download text-center" data-aos="zoom-in" data-aos-delay="300">
+        <div class="cv-download text-center" data-aos="zoom-in">
           <a href="assets/pdf/cv/CV_viceconti_antonello.pdf" class="btn-ghost" download>
             Italian CV <i class="bi bi-download" aria-hidden="true"></i>
           </a>
@@ -191,13 +193,13 @@
       </div><!-- End Section Title -->
 
       <!-- Section Body -->
-      <div class="container section-body" data-aos="fade-up" data-aos-delay="300">
+      <div class="container section-body" data-aos="fade-up">
 
         <div class="row">
           <div class="col-lg-6">
 
             <!-- Education Section -->
-            <div class="resume-item" data-aos="fade-right" data-aos-delay="300">
+            <div class="resume-item" data-aos="fade-right">
               <h2 class="resume-title">Formazione</h2>
               <div class="resume-content">
                 <article class="education-item">
@@ -412,8 +414,6 @@
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"
     aria-label="Torna all'inizio della pagina"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
 
   <!-- Cookie Banner -->
   <div id="cb-cookie-banner" class="alert alert-dark text-center mb-0" role="region" aria-label="Informativa cookie">
@@ -422,7 +422,7 @@
       <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
       oppure chiudi per proseguire la navigazione.</span>
     <button type="button" class="cb-close-btn" aria-label="Chiudi" onclick="window.cb_hideCookieBanner()">
-      ✕
+      X
     </button>
   </div>
   <script src="assets/vendor/cookie-banner/cookie-banner.js"></script>

@@ -99,10 +99,6 @@
   <meta name="theme-color" content="#38565b">
   <noscript>
     <style>
-      #preloader {
-        display: none;
-      }
-
       [data-aos] {
         opacity: 1 !important;
         transform: none !important;
@@ -112,7 +108,11 @@
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" media="print"
+    onload="this.media='all'" />
+  <noscript>
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  </noscript>
   <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet" />
@@ -126,7 +126,9 @@
       class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO2000 - Home">
         <div class="logo-lockup">
-          <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000" width="195" height="60" />
+          <img src="assets/img/logo/fisio2000_light.png"
+            srcset="assets/img/logo/fisio2000_light_s.png 195w, assets/img/logo/fisio2000_light_m.png 390w, assets/img/logo/fisio2000_light_l.png 780w"
+            sizes="195px" alt="FISIO2000" width="195" height="60" />
         </div>
       </a>
 
@@ -176,7 +178,7 @@
     <section id="about" class="about section">
       <!-- Section Title -->
       <div class="container section-title">
-        <blockquote class="personal-quote text-center mb-0" data-aos="fade-down" data-aos-delay="300">
+        <blockquote class="personal-quote text-center mb-0" data-aos="fade-down">
           <p>«La salute non è tutto,<br>
             ma senza salute tutto è niente»</p>
           <cite>(Arthur Schopenhauer)</cite>
@@ -184,9 +186,9 @@
       </div><!-- End Section Title -->
 
       <!-- Section Body -->
-      <div class="container section-body" data-aos="fade-up" data-aos-delay="300">
+      <div class="container section-body" data-aos="fade-up">
         <div class="row align-items-start justify-content-between gy-5 mb-5">
-          <div class="col-lg-7" data-aos="fade-right" data-aos-delay="300">
+          <div class="col-lg-7" data-aos="fade-right">
             <div class="intro-content">
               <span class="eyebrow">Dott. Antonello Viceconti, PT, Ph.D.</span>
               <h1 class="headline">
@@ -213,7 +215,7 @@
                 <strong>Autore</strong> di 17 pubblicazioni scientifiche su riviste indicizzate (h Index: 10).
               </p>
 
-              <div class="cta-group" data-aos="zoom-in" data-aos-delay="300">
+              <div class="cta-group" data-aos="zoom-in">
                 <a href="resume.html" class="btn-ghost">
                   Percorso <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
                 </a>
@@ -225,9 +227,11 @@
             </div>
           </div>
 
-          <div class="col-lg-5" data-aos="zoom-in" data-aos-delay="300">
+          <div class="col-lg-5" data-aos="zoom-in">
             <figure class="profile-figure text-center text-lg-end">
-              <img src="assets/img/profile/dott_antonello_viceconti.webp" alt="Antonello Viceconti"
+              <img src="assets/img/profile/dott_antonello_viceconti.webp"
+                srcset="assets/img/profile/dott_antonello_viceconti_s.webp 320w, assets/img/profile/dott_antonello_viceconti_m.webp 768w, assets/img/profile/dott_antonello_viceconti_l.webp 1200w"
+                sizes="(max-width: 991px) 100vw, 455px" alt="Antonello Viceconti"
                 class="img-fluid profile-photo" width="855" height="1024" loading="eager" fetchpriority="high"
                 decoding="async">
             </figure>
@@ -296,8 +300,6 @@
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"
     aria-label="Torna all'inizio della pagina"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
 
   <!-- Cookie Banner -->
   <div id="cb-cookie-banner" class="alert alert-dark text-center mb-0" role="region" aria-label="Informativa cookie">
@@ -306,7 +308,7 @@
       <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
       oppure chiudi per proseguire la navigazione.</span>
     <button type="button" class="cb-close-btn" aria-label="Chiudi" onclick="window.cb_hideCookieBanner()">
-      ✕
+      X
     </button>
   </div>
   <script src="assets/vendor/cookie-banner/cookie-banner.js"></script>

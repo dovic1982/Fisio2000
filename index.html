@@ -180,10 +180,6 @@
   <meta name="theme-color" content="#38565b">
   <noscript>
     <style>
-      #preloader {
-        display: none;
-      }
-
       [data-aos] {
         opacity: 1 !important;
         transform: none !important;
@@ -193,7 +189,11 @@
 
   <!-- Vendor CSS Files -->
   <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" media="print"
+    onload="this.media='all'" />
+  <noscript>
+    <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet" />
+  </noscript>
   <link href="assets/vendor/aos/aos.css" rel="stylesheet" />
   <!-- Main CSS File -->
   <link href="assets/css/main.css" rel="stylesheet" />
@@ -207,7 +207,9 @@
       class="header-container container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
       <a href="index.html" class="logo d-flex align-items-center me-auto me-xl-0" aria-label="FISIO2000 - Home">
         <div class="logo-lockup">
-          <img src="assets/img/logo/fisio2000_light.png" alt="FISIO2000" width="195" height="60" />
+          <img src="assets/img/logo/fisio2000_light.png"
+            srcset="assets/img/logo/fisio2000_light_s.png 195w, assets/img/logo/fisio2000_light_m.png 390w, assets/img/logo/fisio2000_light_l.png 780w"
+            sizes="195px" alt="FISIO2000" width="195" height="60" />
         </div>
       </a>
 
@@ -259,25 +261,25 @@
           <div class="col-lg-6 order-2 order-lg-1">
             <!-- Hero  Title -->
             <div class="hero-title">
-              <h1 data-aos="fade-up" data-aos-delay="300">
+              <h1 data-aos="fade-up">
                 Dott. Antonello Viceconti, PT, Ph.D.
               </h1>
             </div>
             <!-- End Hero Section Title -->
             <!-- HerSection Body -->
             <div class="hero-content">
-              <h2 class="hero-subtitle" data-aos="fade-up" data-aos-delay="300">
+              <h2 class="hero-subtitle" data-aos="fade-up">
                 <span class="highlight">Fisioterapista - Terapista Manipolativo Ortopedico
                   (OMT)</span>
               </h2>
-              <div class="hero-description" data-aos="fade-up" data-aos-delay="300">
+              <div class="hero-description" data-aos="fade-up">
                 <p>
                   Specialista in riabilitazione dei disturbi
                   muscoloscheletrici del rachide e in riabilitazione post
                   infortuni traumatici e da sovrauso nello sport.
                 </p>
               </div>
-              <p class="hero-locations-label" data-aos="fade-up" data-aos-delay="300">
+              <p class="hero-locations-label" data-aos="fade-up">
                 Riceve su appuntamento a
                 <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x12d343bb897818af:0x78f46cea760b5d74?sa=X&amp;ved=1t:8290&amp;ictx=111"
                   target="_blank" rel="noopener noreferrer">Genova</a>
@@ -285,7 +287,7 @@
                 <a href="https://www.google.com/maps/place//data=!4m2!3m1!1s0x12d2e3eed2ae6aa7:0x943fdc9b1f3111dc?sa=X&amp;ved=1t:8290&amp;ictx=111"
                   target="_blank" rel="noopener noreferrer">Savona</a>.
               </p>
-              <div class="hero-actions" data-aos="fade-up" data-aos-delay="300">
+              <div class="hero-actions" data-aos="fade-up">
                 <a href="tel:+393467643906" class="btn btn-primary">
                   <i class="bi bi-telephone-fill" aria-hidden="true"></i>
                   Chiama ora
@@ -300,9 +302,11 @@
             <!-- End Hero Section Body -->
           </div>
           <div class="col-lg-6 order-1 order-lg-2">
-            <div class="hero-image" data-aos="zoom-in" data-aos-delay="300">
+            <div class="hero-image" data-aos="zoom-in">
               <div class="image-wrapper">
                 <img src="assets/img/home/antonello_viceconti_fisioterapista.webp"
+                  srcset="assets/img/home/antonello_viceconti_fisioterapista_s.webp 320w, assets/img/home/antonello_viceconti_fisioterapista_m.webp 768w, assets/img/home/antonello_viceconti_fisioterapista_l.webp 1200w"
+                  sizes="(max-width: 991px) 100vw, 570px"
                   alt="Antonello Viceconti, fisioterapista" class="img-fluid" width="855" height="1024"
                   fetchpriority="high" decoding="async" />
               </div>
@@ -372,9 +376,6 @@
   <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center"
     aria-label="Torna all'inizio della pagina"><i class="bi bi-arrow-up-short" aria-hidden="true"></i></a>
 
-  <!-- Preloader -->
-  <div id="preloader"></div>
-
   <!-- Cookie Banner -->
   <div id="cb-cookie-banner" class="alert alert-dark text-center mb-0" role="region" aria-label="Informativa cookie">
     <span>Questo sito utilizza unicamente cookie tecnici. Per saperne di più
@@ -382,7 +383,7 @@
       <a href="privacy-policy.html" target="_blank" rel="noopener noreferrer">Privacy Policy</a>
       oppure chiudi per proseguire la navigazione.</span>
     <button type="button" class="cb-close-btn" aria-label="Chiudi" onclick="window.cb_hideCookieBanner()">
-      ✕
+      X
     </button>
   </div>
 
