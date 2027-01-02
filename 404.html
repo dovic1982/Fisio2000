@@ -11,7 +11,7 @@
 
   <!-- Favicons -->
   <link href="assets/img/favicon/fisio2000-favicon.webp" rel="icon" type="image/webp" />
-  <link href="assets/img/apple-touch-icon/apple-touch-icon.png" rel="apple-touch-icon" type="image/webp" />
+  <link href="assets/img/apple-touch-icon/apple-touch-icon.png" rel="apple-touch-icon" type="image/png" />
 
   <!-- Fonts -->
   <link href="assets/css/fonts.css" rel="stylesheet" />
@@ -92,11 +92,17 @@
   </header>
 
   <main id="main-content" class="main" tabindex="-1">
-    <section class="section">
-      <div class="container text-center py-5">
-        <h1>Pagina non trovata</h1>
-        <p>La pagina che cerchi non esiste o è stata spostata.</p>
-        <p><a href="index.html">Torna alla Home</a> | <a href="services.html">Vai ai Servizi</a></p>
+    <section class="error-page-section section">
+      <div class="container">
+        <div class="error-page-content text-center">
+          <p class="error-code" aria-hidden="true">404</p>
+          <h1>Pagina non trovata</h1>
+          <p>La pagina che cerchi non esiste o è stata spostata.</p>
+          <div class="error-actions">
+            <a class="btn error-btn error-btn-primary" href="index.html">Torna alla Home</a>
+            <a class="btn error-btn error-btn-secondary" href="services.html">Vai ai Servizi</a>
+          </div>
+        </div>
       </div>
     </section>
   </main>

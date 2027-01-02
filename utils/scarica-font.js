@@ -3,7 +3,7 @@
  * Scarica Roboto e Outfit in assets/fonts, crea assets/css/fonts.css
  * e sostituisce i link a Google Fonts nelle pagine. Richiede Node 18+.
  *
- *   node tools/scarica-font.js
+ *   node utils/scarica-font.js
  */
 'use strict';
 
